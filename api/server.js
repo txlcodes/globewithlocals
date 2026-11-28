@@ -6683,7 +6683,7 @@ app.post('/api/admin/tours/import', verifyAdmin, async (req, res) => {
       }
       const faqs = (Array.isArray(t.faqs) ? t.faqs : []).filter((f) => f && f.question && f.answer);
       const itinerary = Array.isArray(t.itinerary) ? t.itinerary : [];
-      const st = images.length < 4 ? 'draft' : status;
+      const st = images.length < 3 ? 'draft' : status;
       const data = {
         title: t.title, slug: t.slug, country: t.country, city: t.city, category: category(t.title),
         locations: JSON.stringify([t.city]), duration: hrs(t.durationHours), pricePerPerson: Number(t.priceFromUSD),
