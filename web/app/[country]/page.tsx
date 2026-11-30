@@ -1,3 +1,4 @@
+import { getLiveCitySlugs } from '@/lib/liveCities';
 import { PLACEHOLDER_IMG } from '@/lib/placeholder';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -249,8 +250,11 @@ export default async function CountryPage({ params }: Props) {
     notFound();
   }
 
+  const live = await getLiveCitySlugs();
+  const liveCities = live ? meta.cities.filter((ci: any) => live.has(`${c}/${ci.slug}`)) : meta.cities;
+
   // Only fetch tours for featured cities (first 3) to keep SSR fast
-  const featuredCities = meta.cities.slice(0, 3);
+  const featuredCities = liveCities.slice(0, 3);
   const cityTours: Record<string, any[]> = {};
   const cityTourCounts: Record<string, number> = {};
   try {
@@ -342,7 +346,7 @@ export default async function CountryPage({ params }: Props) {
       <CountryPageClient
         country={countryName}
         countrySlug={c}
-        cities={meta.cities}
+        cities={liveCities}
         cityTours={cityTours}
         cityTourCounts={cityTourCounts}
       />
