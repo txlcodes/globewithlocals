@@ -69,7 +69,7 @@ const EXPLORATION_DATA: Record<string, ExploreItem[]> = {
   ]
 };
 
-const ExplorationFooter: React.FC = () => {
+const ExplorationFooter: React.FC<{ isLive?: (url: string) => boolean }> = ({ isLive = () => true }) => {
   const [activeTab, setActiveTab] = useState<string>('attractions');
   const scrollRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
@@ -170,6 +170,7 @@ const ExplorationFooter: React.FC = () => {
               if (mapping) href = `/${mapping.country}/${mapping.city}`;
             }
 
+            if (!isLive(href)) return null;
             return (
               <Link
                 key={`${activeTab}-${idx}`}
@@ -770,7 +771,7 @@ export default function HomepageClient({ liveCityPaths }: { liveCityPaths?: stri
         </section>
 
         {/* Exploration Footer */}
-        <ExplorationFooter />
+        <ExplorationFooter isLive={isLiveUrl} />
 
         {/* Testimonials Section */}
         {TESTIMONIALS.length > 0 && <section className="bg-white py-24 border-t border-gray-100">
