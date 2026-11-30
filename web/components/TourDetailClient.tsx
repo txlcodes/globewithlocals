@@ -1320,6 +1320,11 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
 
     // Fallback generic FAQs for tours without specific ones
     const cityLower = tour?.city?.toLowerCase() || '';
+    // City FAQ blocks below used to match city names anywhere in the title, so
+    // 'Gallery' pulled in Galle (Sri Lanka) FAQs and 'Cappella' pulled in Ella.
+    // Match whole words only, and never on European tours.
+    const EU_COUNTRIES = ['italy','france','spain','portugal','greece','germany','netherlands','united kingdom','turkey','austria','croatia','czechia','hungary'];
+    const titleHas = (k: string) => !EU_COUNTRIES.includes((tour?.country || '').toLowerCase()) && new RegExp(`\\b${k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(tourTitle);
     const countryLower = tour?.country?.toLowerCase() || '';
     const citySlug = cityLower.replace(/\s+/g, '-');
     const countrySlug = countryLower.replace(/\s+/g, '-');
@@ -1339,7 +1344,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     ];
 
     // Add Agra-specific FAQs
-    if (cityLower === 'agra' || tourTitle.toLowerCase().includes('taj mahal')) {
+    if (cityLower === 'agra' || titleHas('taj mahal')) {
       faqs.push(
         { question: 'How much are Taj Mahal tickets and how do I book?', answer: 'Foreign tourists pay ₹1,100 (plus ₹200 for mausoleum access), and booking online in advance means you skip the ticket-window queues entirely. You can get [Taj Mahal tickets](/india/agra/taj-mahal-entry-ticket) with skip-the-line entry directly through us, or read the full [ticket price breakdown](/india/agra/taj-mahal-ticket-price-2026) covering every category and gate.' },
         { question: 'Is the Taj Mahal closed on Friday?', answer: 'Yes, the [Taj Mahal is strictly closed](/india/agra/is-taj-mahal-closed-on-friday) to the general public every Friday for religious prayers at the mosque within the complex. Plan your [Agra itinerary](/india/agra/1-day-agra-itinerary) accordingly. On Fridays, we recommend visiting [Agra Fort](/india/agra/agra-fort), Itmad-ud-Daulah (Baby Taj), or Mehtab Bagh for a stunning sunset view of the Taj.' },
@@ -1351,7 +1356,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Phuket-specific FAQs
-    if (cityLower === 'phuket' || tourTitle.toLowerCase().includes('phuket') || tourTitle.toLowerCase().includes('phi phi') || tourTitle.toLowerCase().includes('phang nga')) {
+    if (cityLower === 'phuket' || titleHas('phuket') || titleHas('phi phi') || titleHas('phang nga')) {
       faqs.push(
         { question: 'When is the best time to visit Phuket?', answer: 'The dry season from **November to April** offers the best weather for [island-hopping tours](/thailand/phuket/phuket-island-hopping) and beach activities. December to March is peak season with calm seas, perfect for [Phi Phi](/thailand/phuket/phi-phi-islands) and [Phang Nga Bay](/thailand/phuket/phang-nga-bay) boat trips. May to October (monsoon) is quieter and cheaper but some boat tours may be affected by rough seas. See our [Phuket travel guide](/thailand/phuket/phuket-travel-guide-2026) for detailed month-by-month advice.' },
         { question: 'Is Phuket safe for tourists?', answer: 'Phuket is one of Southeast Asia\'s safest tourist destinations with excellent infrastructure, friendly locals, and a strong tourist police presence. Standard precautions apply: use reputable transport, stay aware in crowded areas, and book [verified tours](/thailand/phuket/things-to-do-in-phuket) through trusted platforms. For water activities, all our tours include safety equipment and experienced crew.' },
@@ -1362,7 +1367,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Delhi-specific FAQs
-    if (cityLower === 'delhi' || tourTitle.toLowerCase().includes('delhi') || tourTitle.toLowerCase().includes('red fort')) {
+    if (cityLower === 'delhi' || titleHas('delhi') || titleHas('red fort')) {
       faqs.push(
         { question: 'What are the must-visit monuments in Delhi?', answer: 'Delhi\'s top heritage sites include the [Red Fort](/india/delhi/red-fort), [Qutub Minar](/india/delhi/qutub-minar), [Humayun\'s Tomb](/india/delhi/humayuns-tomb), [India Gate](/india/delhi/india-gate), and the bustling lanes of Old Delhi. See our [things to do in Delhi](/india/delhi/things-to-do-in-delhi) guide for a comprehensive list with insider tips from local guides.' },
         { question: 'How many days should I spend in Delhi?', answer: 'We recommend **2–3 days** to cover Delhi\'s major highlights comfortably. Use our [Delhi 1-day itinerary](/india/delhi/delhi-1-day-itinerary) if you\'re short on time. Many travelers combine Delhi with a day trip to Agra for the Taj Mahal and then continue to Jaipur for the Golden Triangle circuit.' },
@@ -1371,7 +1376,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Bangkok-specific FAQs
-    if (cityLower === 'bangkok' || tourTitle.toLowerCase().includes('bangkok')) {
+    if (cityLower === 'bangkok' || titleHas('bangkok')) {
       faqs.push(
         { question: 'What are the top things to do in Bangkok?', answer: 'Bangkok\'s must-see experiences include the Grand Palace and Wat Phra Kaew, the reclining Buddha at Wat Pho, canal (khlong) boat tours, Chatuchak Weekend Market, and legendary street food tours in Chinatown (Yaowarat). Visit our [Bangkok tours](/thailand/bangkok) page for curated local experiences.' },
         { question: 'Can I combine Bangkok with Phuket?', answer: 'Absolutely! Direct flights take just 1 hour 20 minutes. We recommend 2–3 days in Bangkok for temples and culture, then 3–4 days in [Phuket](/thailand/phuket) for beaches and [island tours](/thailand/phuket/phuket-island-hopping). Our local guides operate in both cities.' }
@@ -1379,7 +1384,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Tokyo-specific FAQs
-    if (cityLower === 'tokyo' || tourTitle.toLowerCase().includes('tokyo')) {
+    if (cityLower === 'tokyo' || titleHas('tokyo')) {
       faqs.push(
         { question: 'When is the best time to visit Tokyo?', answer: 'Late March to early April for cherry blossom, or late October to early December for autumn colour and the clearest skies. Contrary to most advice, **October is Tokyo\'s wettest month** (234.8 mm), not the June rainy season. Full month-by-month figures are in our [best time to visit Tokyo guide](/japan/tokyo/best-time-to-visit-tokyo).' },
         { question: 'How do I get around Tokyo?', answer: 'Get a **Suica or Pasmo IC card** and budget ¥1,000–¥1,400 a day. Do **not** buy a JR Pass for a Tokyo-only trip — it costs ¥50,000 and excludes Tokyo Metro and Toei entirely. Note JR East raised Tokyo fares on 14 March 2026, so Metro is now cheaper than JR on several routes. See [getting around Tokyo](/japan/tokyo/getting-around-tokyo).' },
@@ -1393,7 +1398,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Kyoto-specific FAQs
-    if (cityLower === 'kyoto' || tourTitle.toLowerCase().includes('kyoto')) {
+    if (cityLower === 'kyoto' || titleHas('kyoto')) {
       faqs.push(
         { question: 'When is the best time to visit Kyoto?', answer: 'Late March to early April for cherry blossom, or mid-to-late November for peak autumn foliage. Kyoto sits in a basin and runs hotter in summer and colder in winter than Tokyo, even at a similar latitude. Full month-by-month figures are in our [best time to visit Kyoto guide](/japan/kyoto/best-time-to-visit-kyoto).' },
         { question: 'How do I get around Kyoto?', answer: 'Kyoto never built an extensive subway — just two lines (Karasuma and Tozai) — so the **city bus network does most of the work**, especially for Higashiyama, Kinkaku-ji and Ginkakuji. Fushimi Inari and Arashiyama are best reached by JR rail instead. See [getting around Kyoto](/japan/kyoto/getting-around-kyoto).' },
@@ -1406,7 +1411,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Sapporo-specific FAQs
-    if (cityLower === 'sapporo' || tourTitle.toLowerCase().includes('sapporo') || tourTitle.toLowerCase().includes('hokkaido') || tourTitle.toLowerCase().includes('otaru')) {
+    if (cityLower === 'sapporo' || titleHas('sapporo') || titleHas('hokkaido') || titleHas('otaru')) {
       faqs.push(
         { question: 'When is the best time to visit Sapporo?', answer: 'February for deep snow and the Snow Festival, or late June to mid-July for Furano\'s lavender. Note that Sapporo\'s **cumulative** snowfall of 4.7–5 m is often misread — actual ground depth peaks around 80–100 cm in February. Full month-by-month detail in our [best time to visit Sapporo guide](/japan/sapporo/best-time-to-visit-sapporo).' },
         { question: 'When is the Sapporo Snow Festival?', answer: 'The 2027 festival runs **4–11 February** across Odori, Susukino and Tsudome, and entry to all three sites is **free**. Hotels sell out 6–9 months ahead and rates run 2–3× normal — our [Snow Festival guide](/japan/sapporo/sapporo-snow-festival-guide) covers whether that premium is worth paying.' },
@@ -1419,7 +1424,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Nara-specific FAQs
-    if (cityLower === 'nara' || tourTitle.toLowerCase().includes('nara') || tourTitle.toLowerCase().includes('todai-ji') || tourTitle.toLowerCase().includes('deer')) {
+    if (cityLower === 'nara' || titleHas('nara') || titleHas('todai-ji') || titleHas('deer')) {
       faqs.push(
         { question: 'When is the best time to visit Nara?', answer: 'Late March to early April for cherry blossom in Nara Park, or mid-to-late November for autumn colour around Todai-ji — our pick for the best overall balance of weather and crowds. Full season breakdown in our [best time to visit Nara guide](/japan/nara/best-time-to-visit-nara).' },
         { question: 'Are the deer in Nara Park safe to feed?', answer: 'Yes, generally — they\'re unusually tame from centuries of protected contact with visitors. Buy **shika senbei** crackers (~¥200) from a licensed vendor, and be extra cautious during **October-December rutting season**, when Nara city issues an annual warning about more assertive bucks. Full etiquette in our [Nara deer park guide](/japan/nara/nara-deer-park-guide).' },
@@ -1430,7 +1435,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Nagoya-specific FAQs
-    if (cityLower === 'nagoya' || tourTitle.toLowerCase().includes('nagoya')) {
+    if (cityLower === 'nagoya' || titleHas('nagoya')) {
       faqs.push(
         { question: 'When is the best time to visit Nagoya?', answer: 'Late March to early April for cherry blossom at Nagoya Castle, or mid-to-late November for autumn colour at Korankei Gorge. **Summer (July-August) is hot and humid**, often mid-30s°C. Full breakdown in our [best time to visit Nagoya guide](/japan/nagoya/best-time-to-visit-nagoya).' },
         { question: 'Why is Nagoya Castle concrete instead of wood?', answer: 'The original 1612 castle was destroyed in **1945 bombing raids**; the current keep was rebuilt in **1959 in concrete**, though the Honmaru Palace was faithfully reconstructed in traditional wood, finishing in 2018. Full history in our [Nagoya Castle guide](/japan/nagoya/nagoya-castle-guide).' },
@@ -1454,7 +1459,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Nuwara Eliya / tea country FAQs
-    if (cityLower === 'nuwara eliya' || cityLower === 'nuwara-eliya' || tourTitle.toLowerCase().includes('nuwara eliya')) {
+    if (cityLower === 'nuwara eliya' || cityLower === 'nuwara-eliya' || titleHas('nuwara eliya')) {
       faqs.push(
         { question: 'What time should I go to Horton Plains?', answer: 'Be at the gate for the **6am opening**, so leave Nuwara Eliya around 5am. World\'s End faces south and **clouds over by nine or ten** as warm air rises off the plain — arrive at eleven and you see a white wall. See our [Horton Plains guide](/sri-lanka/nuwara-eliya/horton-plains-guide).' },
         { question: 'How cold does it get in Nuwara Eliya?', answer: 'The town sits at about **1,900 m** and drops to around 10°C at night, and few hotels have heating. Horton Plains at 2,300 m regularly sits near freezing before dawn, with ground frost from December to February. Bring a genuine warm layer — most visitors underestimate this.' },
@@ -1466,7 +1471,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Negombo / airport-area FAQs
-    if (cityLower === 'negombo' || tourTitle.toLowerCase().includes('negombo')) {
+    if (cityLower === 'negombo' || titleHas('negombo')) {
       faqs.push(
         { question: 'Should I stay in Negombo or Colombo when I arrive?', answer: '**Negombo**, if you land in the evening, land tired, or fly out early — it is **10 km from the airport** against Colombo\'s 35, which in bad traffic is 90 minutes. Give Colombo a proper day later in the trip instead of a jet-lagged half one. See our [Negombo airport guide](/sri-lanka/negombo/negombo-airport-guide).' },
         { question: 'What time is the Negombo fish market?', answer: 'From about **5am**, finished by eight. It is a working auction rather than an attraction — boats landing, the catch on the sand, and everything packed up before the heat. Jet lag makes the early start easy.' },
@@ -1478,7 +1483,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Galle / south coast FAQs
-    if (cityLower === 'galle' || cityLower === 'mirissa' || cityLower === 'bentota' || tourTitle.toLowerCase().includes('galle')) {
+    if (cityLower === 'galle' || cityLower === 'mirissa' || cityLower === 'bentota' || titleHas('galle')) {
       faqs.push(
         { question: 'Is there an entrance fee for Galle Fort?', answer: 'No. It is a **living town** of about four hundred families, not a heritage site with a gate — you walk in. Go **late afternoon**: the ramparts face west, so that is both the light and the sea breeze, and the day-trippers leave around five. See our [Galle Fort guide](/sri-lanka/galle/galle-fort-guide).' },
         { question: 'When can you swim on the south coast?', answer: 'Roughly **November to April**. From May to September the southwest monsoon builds the sea and strengthens rip currents, and swimming becomes genuinely dangerous even on calm-looking days. The **east coast is the reverse** — dry and calm May to September. See our [south coast beaches guide](/sri-lanka/galle/south-coast-beaches-guide).' },
@@ -1491,7 +1496,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Ella / hill-country FAQs
-    if (cityLower === 'ella' || tourTitle.toLowerCase().includes('ella')) {
+    if (cityLower === 'ella' || titleHas('ella')) {
       faqs.push(
         { question: 'How do I get to the Nine Arch Bridge?', answer: 'A **20-25 minute walk downhill** from Ella town through tea and jungle — uphill on the way back. A tuk-tuk to the Demodara side is quieter and saves the climb. It is **free**, with no ticket and no official viewing area. See our [Nine Arch Bridge guide](/sri-lanka/ella/nine-arch-bridge-guide).' },
         { question: 'What time does the train cross the Nine Arch Bridge?', answer: 'Roughly **every two hours**, but Sri Lanka Railways runs 30-90 minutes late routinely, so any blog quoting exact times is quoting a timetable rather than reality. **Ask at Ella station** on the morning — staff will tell you what is expected and how late it is running.' },
@@ -1504,7 +1509,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Sigiriya / cultural triangle FAQs
-    if (cityLower === 'sigiriya' || cityLower === 'dambulla' || tourTitle.toLowerCase().includes('sigiriya')) {
+    if (cityLower === 'sigiriya' || cityLower === 'dambulla' || titleHas('sigiriya')) {
       faqs.push(
         { question: 'How many steps is the Sigiriya climb and what does it cost?', answer: 'Roughly **1,200 steps**, about 180 m above the plain, with handrails the whole way. Entry is around **USD 30-35** for foreign adults — one of South Asia\'s priciest tickets — paid in cash. Climb at the **7am opening**: there is no shade above the frescoes. Full detail in our [Sigiriya rock guide](/sri-lanka/sigiriya/sigiriya-rock-guide).' },
         { question: 'Is Pidurangala better than Sigiriya?', answer: 'It is cheaper and has the better view — **of** Sigiriya. What it does not have is the water gardens, frescoes, mirror wall, lion\'s paws or summit palace. For the photograph, take Pidurangala. For the site, take Sigiriya. Compared properly in our [Sigiriya rock guide](/sri-lanka/sigiriya/sigiriya-rock-guide).' },
@@ -1517,7 +1522,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Kandy-specific FAQs
-    if (cityLower === 'kandy' || tourTitle.toLowerCase().includes('kandy')) {
+    if (cityLower === 'kandy' || titleHas('kandy')) {
       faqs.push(
         { question: 'What time should I visit the Temple of the Tooth?', answer: 'Time it for a **puja** — 5.30am, 9.30am or **6.30pm**. Those are the only windows when the upper relic chamber opens and the hevisi drummers play; outside them you are visiting a beautiful building rather than a ceremony. Take **socks**: shoes come off at the gate and the stone courtyard gets painfully hot. Full detail in our [Temple of the Tooth guide](/sri-lanka/kandy/temple-of-the-tooth-guide).' },
         { question: 'When is the best time to visit Kandy?', answer: '**February** for the clearest weather, or **July-August**, which is drier here than most people expect and covers the Esala Perahera. Kandy sits between Sri Lanka\'s *two* monsoons and catches some of both, so it has no long dry season — but it also never has a season that is a write-off. See [best time to visit Kandy](/sri-lanka/kandy/best-time-to-visit-kandy).' },
@@ -1530,7 +1535,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Colombo / Sri Lanka-specific FAQs
-    if (cityLower === 'colombo' || tourTitle.toLowerCase().includes('colombo')) {
+    if (cityLower === 'colombo' || titleHas('colombo')) {
       faqs.push(
         { question: 'When is the best time to visit Colombo?', answer: '**December to March** is the driest stretch. Colombo sits on the west coast, so it gets the southwest monsoon roughly **May to September** — the northeast monsoon (October to January) hits the *other* side of the island instead. Any guide describing one national "rainy season" is only describing half the country. Full breakdown in our [best time to visit Colombo guide](/sri-lanka/colombo/best-time-to-visit-colombo).' },
         { question: 'How do I get around Colombo?', answer: 'Tuk-tuks are everywhere — insist on the meter or agree the fare first. **PickMe** is the local ride-hailing app and usually cheaper than flagging one down, with no fare argument. The coastal railway south toward Galle runs along the sea and costs very little. See [getting around Colombo](/sri-lanka/colombo/getting-around-colombo).' },
@@ -1542,7 +1547,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Hakone / Mt. Fuji-specific FAQs
-    if (cityLower === 'hakone' || tourTitle.toLowerCase().includes('hakone') || tourTitle.toLowerCase().includes('fuji')) {
+    if (cityLower === 'hakone' || titleHas('hakone') || titleHas('fuji')) {
       faqs.push(
         { question: 'When can you actually climb Mount Fuji?', answer: 'Only during the official season, **roughly early July to early September** — exact dates are announced each year per route. Outside it the mountain huts close, and climbing becomes a serious mountaineering proposition rather than a hike. A mandatory climbing fee and a daily cap now apply on the Yoshida route, with the other routes following. Full detail in our [guide to climbing Mount Fuji](/japan/hakone/climbing-mount-fuji-guide).' },
         { question: 'When is Mount Fuji most likely to be visible?', answer: 'Counterintuitively, **winter** — the cold, dry air gives the clearest views, while humid summer haze often hides the mountain entirely. That means the climbing season is also the worst viewing season. Where and when to look is covered in our [Mount Fuji viewpoints guide](/japan/hakone/mount-fuji-viewpoints).' },
@@ -1555,7 +1560,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Hiroshima-specific FAQs
-    if (cityLower === 'hiroshima' || tourTitle.toLowerCase().includes('hiroshima') || tourTitle.toLowerCase().includes('miyajima')) {
+    if (cityLower === 'hiroshima' || titleHas('hiroshima') || titleHas('miyajima')) {
       faqs.push(
         { question: 'When is the best time to visit Hiroshima?', answer: 'Late March to early April for cherry blossom (2026 full bloom landed around March 29-31), or October-November for autumn color and oyster season. August 6 brings the Peace Memorial Ceremony — moving, but the city is at its most crowded. See our [best time to visit Hiroshima guide](/japan/hiroshima/best-time-to-visit-hiroshima).' },
         { question: 'How do I get around Hiroshima?', answer: 'The **Hiroden streetcar** (flat ¥240) covers most sights, and the meipuru-pu loop bus is free with a JR Pass. Miyajima is a ¥200 ferry ride plus the ¥100 visitor tax. Full fares and passes in [getting around Hiroshima](/japan/hiroshima/getting-around-hiroshima).' },
@@ -1568,7 +1573,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Osaka-specific FAQs
-    if (cityLower === 'osaka' || tourTitle.toLowerCase().includes('osaka')) {
+    if (cityLower === 'osaka' || titleHas('osaka')) {
       faqs.push(
         { question: 'When is the best time to visit Osaka?', answer: 'April for cherry blossom around Osaka Castle, or November for peak autumn foliage and the year\'s lowest rainfall. Both are the most crowded and most expensive months, so book hotels 3+ months ahead. See our [best time to visit Osaka guide](/japan/osaka/best-time-to-visit-osaka).' },
         { question: 'How do I get around Osaka?', answer: 'Get an **ICOCA IC card** (works interchangeably with Suica/Pasmo) and tap on/off the subway and buses. The **Osaka Amazing Pass** bundles transit with free entry to Osaka Castle and dozens of attractions if you\'re sightseeing hard for a day. See [getting around Osaka](/japan/osaka/getting-around-osaka).' },
@@ -1581,7 +1586,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Jaipur-specific FAQs (ported 2026-08-29 from the removed duplicate builder)
-    if (cityLower === 'jaipur' || tourTitle.toLowerCase().includes('jaipur') || tourTitle.toLowerCase().includes('amber fort')) {
+    if (cityLower === 'jaipur' || titleHas('jaipur') || titleHas('amber fort')) {
       faqs.push(
         {
                                 question: "How do I get to Amber Fort from Jaipur city?",
@@ -1599,7 +1604,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Mumbai-specific FAQs
-    if (cityLower === 'mumbai' || tourTitle.toLowerCase().includes('mumbai')) {
+    if (cityLower === 'mumbai' || titleHas('mumbai')) {
       faqs.push(
         { question: 'What are the must-see attractions in Mumbai?', answer: 'Mumbai\'s highlights include the Gateway of India, Elephanta Caves (UNESCO World Heritage Site), Marine Drive, Chhatrapati Shivaji Terminus, Colaba Causeway, and the vibrant street food scene. Visit our [Mumbai tours](/india/mumbai) page for expert-led local experiences.' },
         { question: 'How many days do I need in Mumbai?', answer: 'We recommend **2–3 days** for Mumbai\'s core highlights. This allows time for the iconic south Mumbai heritage walk, an Elephanta Caves half-day trip, a Dharavi community tour, and an evening Marine Drive sunset experience.' }
@@ -1607,7 +1612,7 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
     }
 
     // Add Goa-specific FAQs
-    if (cityLower === 'goa' || tourTitle.toLowerCase().includes('goa')) {
+    if (cityLower === 'goa' || titleHas('goa')) {
       faqs.push(
         { question: 'When is the best time to visit Goa?', answer: 'The peak season from **November to February** offers the best weather with sunny skies and comfortable temperatures. Visit our [Goa tours](/india/goa) page for curated local experiences including beach tours, Portuguese heritage walks, and spice plantation visits.' },
         { question: 'Is Goa only about beaches?', answer: 'Not at all! Beyond the famous beaches, Goa offers rich Portuguese colonial heritage (Old Goa churches are UNESCO sites), spice plantations, wildlife sanctuaries, vibrant night markets, and one of India\'s most unique culinary scenes blending Indian and Portuguese flavors.' }
