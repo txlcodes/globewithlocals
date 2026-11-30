@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { getLiveCitySlugs } from '@/lib/liveCities';
 import HomepageClient from '@/components/HomepageClient';
 
 // The homepage was fully static with no revalidate, so it shipped a build-time
@@ -15,7 +16,8 @@ export const metadata: Metadata = {
   },
 };
 
-export default function HomePage() {
+export default async function HomePage() {
+  const live = await getLiveCitySlugs();
   // Server-side JSON-LD — guaranteed in raw HTML for all crawlers (Googlebot, ChatGPT, Perplexity, Gemini)
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -68,7 +70,7 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <HomepageClient />
+      <HomepageClient liveCityPaths={live ? [...live] : null} />
     </>
   );
 }

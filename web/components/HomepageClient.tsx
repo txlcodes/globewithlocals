@@ -255,7 +255,14 @@ const TESTIMONIALS: { name: string; text: string; tour: string; link: string }[]
 
 // ── Main Homepage Component ──────────────────────────────────────────
 
-export default function HomepageClient() {
+export default function HomepageClient({ liveCityPaths }: { liveCityPaths?: string[] | null } = {}) {
+  // Only link cities that have live tours: empty city pages are noindexed, and
+  // linking them filled Search Console with "Excluded by noindex tag".
+  const liveSet = liveCityPaths ? new Set(liveCityPaths) : null;
+  const isLiveUrl = (url: string) => !liveSet || url === '#' || liveSet.has(url.replace(/^\//, '')) ||
+    (!url.slice(1).includes('/') && [...liveSet].some((p) => p.startsWith(url.slice(1) + '/')));
+  const LIVE_CITIES = CITIES.filter((c) => isLiveUrl(getCityUrl(c.name, c.id)));
+  const LIVE_GUIDES = CITY_GUIDES.filter((c) => isLiveUrl(getCityUrl(c.name, CITY_GUIDE_ID_MAP[c.name] || c.name.toLowerCase().replace(/\s+/g, '-'))));
   const { t } = useLanguage();
   const router = useRouter();
 
@@ -375,7 +382,7 @@ export default function HomepageClient() {
                 <div className="absolute top-full left-0 pt-2 z-50 opacity-0 -translate-y-2 pointer-events-none group-hover/places:opacity-100 group-hover/places:translate-y-0 group-hover/places:pointer-events-auto transition-[opacity,transform] duration-100 ease-out">
                   <div className="bg-white rounded-xl shadow-2xl border border-gray-100 p-4 xl:p-5 w-[90vw] max-w-[800px] max-h-[70vh] overflow-y-auto no-scrollbar">
                     <div className="grid grid-cols-3 gap-1">
-                      {CITIES.map((city) => {
+                      {LIVE_CITIES.map((city) => {
                         const url = getCityUrl(city.name, city.id);
                         return (
                           <div key={city.id}>
@@ -415,7 +422,7 @@ export default function HomepageClient() {
                         <p className="text-gray-500 text-xs mb-4">Explore all</p>
                       </div>
                       <div className="flex-1 grid grid-cols-3 gap-3 max-h-[400px] overflow-y-auto no-scrollbar">
-                        {CITY_GUIDES.map((city, idx) => {
+                        {LIVE_GUIDES.map((city, idx) => {
                           const cityId = CITY_GUIDE_ID_MAP[city.name] || city.name.toLowerCase().replace(/\s+/g, '-');
                           const url = getCityUrl(city.name, cityId);
                           return (
@@ -485,7 +492,7 @@ export default function HomepageClient() {
         {/* City Chips Row - Hidden on small mobile */}
         <div className="hidden md:block px-3 sm:px-4 pb-3 overflow-x-auto scroll-smooth scrollbar-hide" style={{ WebkitOverflowScrolling: 'touch' }}>
           <div className="flex items-center gap-2 min-w-max">
-            {CITIES.slice(0, 12).map((city) => {
+            {LIVE_CITIES.slice(0, 12).map((city) => {
               const url = getCityUrl(city.name, city.id);
               return (
                 <Link
@@ -516,7 +523,7 @@ export default function HomepageClient() {
               </div>
               <div className="p-4">
                 <div className="grid grid-cols-1 gap-3">
-                  {CITIES.map((city) => {
+                  {LIVE_CITIES.map((city) => {
                     const url = getCityUrl(city.name, city.id);
                     return (
                       <div key={city.id} className="space-y-2">
@@ -567,7 +574,7 @@ export default function HomepageClient() {
                   <p className="text-gray-500 text-xs">Explore all</p>
                 </div>
                 <div className="grid grid-cols-3 gap-4">
-                  {CITY_GUIDES.map((city, idx) => {
+                  {LIVE_GUIDES.map((city, idx) => {
                     const cityId = CITY_GUIDE_ID_MAP[city.name] || city.name.toLowerCase().replace(/\s+/g, '-');
                     const url = getCityUrl(city.name, cityId);
                     return (
@@ -694,7 +701,7 @@ export default function HomepageClient() {
                   setCanScrollRight(container.scrollLeft < container.scrollWidth - container.clientWidth - 10);
                 }}
               >
-                {CITIES.map((city) => {
+                {LIVE_CITIES.map((city) => {
                   const url = getCityUrl(city.name, city.id);
                   return (
                     <Link
