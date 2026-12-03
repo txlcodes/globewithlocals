@@ -6,6 +6,7 @@ import { EUROPE_GUIDES } from '@/lib/guides';
 import { getAuthorityPage } from '@/lib/authority';
 import AuthorityPageView from '@/components/AuthorityPage';
 import { getTourReviews } from '@/lib/tourReviews';
+import { FR_BASE, getFrTour } from '@/lib/frTours';
 import Link from 'next/link';
 import TourDetailClient from '@/components/TourDetailClient';
 import CityInfoClient from '@/components/CityInfoClient';
@@ -169,6 +170,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           description,
           alternates: {
             canonical: `https://www.globewithlocals.com/${canonicalCountry}/${city.toLowerCase()}/${canonicalSlug}`,
+            ...(city.toLowerCase() === 'florence' && getFrTour(slug)
+              ? { languages: {
+                  en: `https://www.globewithlocals.com/italy/florence/${slug}`,
+                  fr: `https://www.globewithlocals.com${FR_BASE}/${slug}`,
+                  'x-default': `https://www.globewithlocals.com/italy/florence/${slug}`,
+                } }
+              : {}),
           },
           openGraph: {
             title: titleTag,
@@ -529,6 +537,11 @@ export default async function SlugPage({ params }: Props) {
       />
       {/* SEO: visible H1 with city name is rendered by TourDetailClient. No duplicate hidden H1. */}
       <TourDetailClient tour={tour} city={cityName} country={countryName} specificFaqs={tourFaqs || []} hardcodedReviews={tourReviewData} />
+      {citySlug === 'florence' && getFrTour(slug) && (
+        <p className="max-w-7xl mx-auto px-6 pb-6 text-sm">
+          <Link href={`${FR_BASE}/${slug}`} hrefLang="fr" lang="fr" className="underline">Lire cette visite en français</Link>
+        </p>
+      )}
 
       {/* Server-rendered internal links — visible to Google crawler in raw HTML */}
       {otherTourLinks.length > 0 && (

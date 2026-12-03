@@ -22,6 +22,7 @@ const RESERVED_TOP_LEVEL = new Set([
   'booking',
   'booking-confirmation',
   'email-verification-waiting',
+  'fr',
   'payment-callback',
   'privacy-policy',
   'review',
