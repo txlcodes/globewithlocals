@@ -9,7 +9,7 @@ const SITE = 'https://www.globewithlocals.com';
 
 const cap = (s: string) => s.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
 
-async function fetchTours(country: string, city: string, terms: string[], topRated = false) {
+export async function fetchTours(country: string, city: string, terms: string[], topRated = false) {
   try {
     const q = terms.length ? `&q=${encodeURIComponent(terms.join(','))}` : '';
     const limit = topRated ? 300 : 24;

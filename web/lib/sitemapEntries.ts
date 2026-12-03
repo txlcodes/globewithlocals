@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { CITY_URL_MAP, VALID_COUNTRIES } from '@/lib/cityCountryMap';
 import { EUROPE_GUIDES } from '@/lib/guides';
-import { FR_BASE, getFrSlugs } from '@/lib/frTours';
+import { LANGS, langBase, listSlugs } from '@/lib/i18nTours';
 import { ITINERARY_COUNTRIES, getItinerarySlugs } from '@/lib/itineraries';
 
 const BASE_URL = 'https://www.globewithlocals.com';
@@ -116,17 +116,20 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     })),
   ]);
 
-  // French pages: only translated tours that are also in the live tour list.
+  // Translated Florence pages: tours that are also live in English, plus guide pages.
   const liveUrls = new Set(tourPages.map(t => t.url));
-  const frSlugs = getFrSlugs().filter(s => liveUrls.has(`${BASE_URL}/italy/florence/${s}`));
-  const frPages = (frSlugs.length ? ['', ...frSlugs.map(s => `/${s}`)] : []).map(p => ({
-    url: `${BASE_URL}${FR_BASE}${p}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly' as const,
-    priority: 0.7,
-  }));
+  const langPages = LANGS.flatMap(l => {
+    const tours = listSlugs(l, 'tours').filter(s => liveUrls.has(`${BASE_URL}/italy/florence/${s}`));
+    if (!tours.length) return [];
+    return ['', ...[...tours, ...listSlugs(l, 'pages')].map(s => `/${s}`)].map(p => ({
+      url: `${BASE_URL}${langBase(l)}${p}`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.7,
+    }));
+  });
 
-  return [...staticPages, ...countryPages, ...cityPages, ...guidePages, ...itineraryPages, ...tourPages, ...frPages];
+  return [...staticPages, ...countryPages, ...cityPages, ...guidePages, ...itineraryPages, ...tourPages, ...langPages];
 }
 
 // The index and every chunk call this within seconds of each other, and each call

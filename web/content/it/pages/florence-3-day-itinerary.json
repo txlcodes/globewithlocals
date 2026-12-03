@@ -1,0 +1,45 @@
+{
+ "slug": "florence-3-day-itinerary",
+ "title": "Firenze in 3 giorni: l'itinerario",
+ "seoTitle": "Firenze in 3 giorni: musei, Duomo, Oltrarno e Toscana",
+ "description": "Un itinerario pratico di tre giorni: Uffizi, David e Duomo, l'Oltrarno e Piazzale Michelangelo, e un giorno nel Chianti, a Siena o a Pisa.",
+ "intro": [
+  "Tre giorni sono la durata giusta per Firenze: bastano per i grandi musei, una giornata più lenta al di là del fiume e un'uscita in Toscana.",
+  "Prenota prima gli Uffizi, l'Accademia e la salita sulla cupola, poi costruisci ogni giornata intorno a quegli orari."
+ ],
+ "sections": [
+  {
+   "h": "Giorno 1: il centro storico e il David",
+   "p": [
+    "Inizia dall'Accademia per vedere il David di Michelangelo. Raggiungi a piedi il Duomo, visita la cattedrale e il Battistero e sali sulla cupola o sul campanile. Nel pomeriggio passeggia da Piazza della Repubblica a Piazza della Signoria e Ponte Vecchio. Cena vicino a Santa Croce."
+   ]
+  },
+  {
+   "h": "Giorno 2: gli Uffizi e l'Oltrarno",
+   "p": [
+    "Dedica la mattina agli Uffizi. Dopo pranzo attraversa Ponte Vecchio verso l'Oltrarno per Palazzo Pitti e il Giardino di Boboli, o semplicemente per le vie degli artigiani intorno a Santo Spirito. Concludi a Piazzale Michelangelo per il tramonto."
+   ]
+  },
+  {
+   "h": "Giorno 3: alla scoperta della Toscana",
+   "p": [
+    "Fai una gita di un giorno: nel Chianti per il vino, a Siena e San Gimignano per le città medievali, oppure a Pisa e Lucca. Se preferisci restare in città, aggiungi le Cappelle Medicee, il Bargello o un corso di cucina."
+   ]
+  }
+ ],
+ "choose": [
+  "Prenota gli orari dei musei prima di ogni altra cosa.",
+  "Programma un solo museo per mezza giornata.",
+  "Lascia le serate al cibo e alle passeggiate."
+ ],
+ "faqs": [
+  {
+   "q": "Tre giorni bastano per Firenze?",
+   "a": "Sì, per le attrazioni principali più una gita di un giorno. Con due giorni, rinuncia alla gita."
+  },
+  {
+   "q": "Posso visitare gli Uffizi e l'Accademia nello stesso giorno?",
+   "a": "Sì, e alcuni tour li abbinano, ma è stancante. Dividerli in due giorni è più comodo."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "getting-around-florence-guide",
+ "title": "Come muoversi a Firenze",
+ "seoTitle": "Come muoversi a Firenze: a piedi, tram, bus, taxi e treni",
+ "description": "Come muoversi a Firenze: il centro a piedi, il tram per l'aeroporto, i bus per Fiesole, i taxi, la ZTL e i treni per le gite di un giorno.",
+ "intro": [
+  "Il centro di Firenze è piccolo e si visita al meglio a piedi. Alla maggior parte dei visitatori i mezzi pubblici servono solo per arrivare, raggiungere le colline o partire per una gita.",
+  "Ecco come funziona ogni opzione."
+ ],
+ "sections": [
+  {
+   "h": "A piedi",
+   "p": [
+    "Dal Duomo a Ponte Vecchio è una breve passeggiata, e la maggior parte delle attrazioni principali si trova nella stessa area compatta. Le strade sono lastricate in pietra, quindi le scarpe comode sono importanti."
+   ]
+  },
+  {
+   "h": "Tram e autobus",
+   "p": [
+    "Il tram collega l'aeroporto di Firenze (Amerigo Vespucci, a Peretola) con la città nei pressi della stazione di Santa Maria Novella. Gli autobus urbani raggiungono le colline, comprese Fiesole e Piazzale Michelangelo. Convalida il biglietto quando sali."
+   ]
+  },
+  {
+   "h": "Taxi e auto",
+   "p": [
+    "I taxi aspettano nei posteggi, per esempio alla stazione, e si possono chiamare per telefono o tramite app. Di solito non si fermano se chiamati per strada. La circolazione in centro è limitata dalla ZTL, la zona a traffico limitato controllata da telecamere, e le multe sono frequenti per le auto a noleggio."
+   ]
+  },
+  {
+   "h": "Treni per le gite",
+   "p": [
+    "Santa Maria Novella è la stazione principale, con treni regionali per Pisa, Lucca e Siena e treni ad alta velocità per Roma, Bologna, Milano e Venezia. Anche l'aeroporto di Pisa è collegato a Firenze in treno."
+   ]
+  }
+ ],
+ "choose": [
+  "Visita il centro a piedi e usa i mezzi solo per le colline e le gite.",
+  "Non entrare in auto nella ZTL.",
+  "Per i borghi collinari, un tour guidato è spesso più semplice dei mezzi pubblici."
+ ],
+ "faqs": [
+  {
+   "q": "Come si arriva dall'aeroporto di Firenze al centro?",
+   "a": "Il tram va dall'aeroporto in città, nei pressi della stazione di Santa Maria Novella. Fuori dagli arrivi sono disponibili anche i taxi."
+  },
+  {
+   "q": "Serve l'auto a Firenze?",
+   "a": "No. In città l'auto è un intralcio a causa della ZTL. Noleggiala solo per girare in campagna."
+  },
+  {
+   "q": "Firenze si gira a piedi?",
+   "a": "Sì. Il centro storico è compatto e in gran parte pedonale."
+  }
+ ]
+}

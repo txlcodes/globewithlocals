@@ -1,0 +1,45 @@
+{
+ "slug": "florence-3-day-itinerary",
+ "title": "Itinéraire de 3 jours à Florence",
+ "seoTitle": "Florence en 3 jours : musées, Duomo, Oltrarno et Toscane",
+ "description": "Un itinéraire pratique de trois jours à Florence : Offices, David et Duomo, Oltrarno et Piazzale Michelangelo, puis Chianti, Sienne ou Pise.",
+ "intro": [
+  "Trois jours, c'est une bonne durée pour Florence : assez pour les grands musées, une journée plus tranquille de l'autre côté du fleuve et une escapade en Toscane.",
+  "Réservez d'abord les Offices, l'Accademia et la montée de la coupole, puis construisez chaque journée autour de ces créneaux."
+ ],
+ "sections": [
+  {
+   "h": "Jour 1 : le centre historique et le David",
+   "p": [
+    "Commencez par l'Accademia pour voir le David de Michel-Ange. Rejoignez à pied le Duomo, visitez la cathédrale et le baptistère, puis montez à la coupole ou au campanile. L'après-midi, passez par la Piazza della Repubblica jusqu'à la Piazza della Signoria et au Ponte Vecchio. Dîner près de Santa Croce."
+   ]
+  },
+  {
+   "h": "Jour 2 : les Offices et l'Oltrarno",
+   "p": [
+    "Passez la matinée aux Offices. Après le déjeuner, traversez le Ponte Vecchio vers l'Oltrarno pour le palais Pitti et les jardins de Boboli, ou simplement les rues d'artisans autour de Santo Spirito. Terminez au Piazzale Michelangelo pour le coucher du soleil."
+   ]
+  },
+  {
+   "h": "Jour 3 : escapade en Toscane",
+   "p": [
+    "Partez en excursion à la journée : le Chianti pour le vin, Sienne et San Gimignano pour les villes médiévales, ou Pise et Lucques. Si vous préférez rester en ville, ajoutez les chapelles des Médicis, le Bargello ou un cours de cuisine."
+   ]
+  }
+ ],
+ "choose": [
+  "Réservez les créneaux des musées avant tout le reste.",
+  "Limitez-vous à un musée par demi-journée.",
+  "Gardez les soirées pour la bonne cuisine et la promenade."
+ ],
+ "faqs": [
+  {
+   "q": "Trois jours suffisent-ils pour Florence ?",
+   "a": "Oui pour les principaux sites et une excursion à la journée. Avec deux jours, supprimez l'excursion."
+  },
+  {
+   "q": "Peut-on faire les Offices et l'Accademia le même jour ?",
+   "a": "Oui, et certaines visites les réunissent, mais c'est fatigant. Les répartir sur deux jours est plus confortable."
+  }
+ ]
+}

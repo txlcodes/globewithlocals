@@ -1,0 +1,55 @@
+{
+ "slug": "getting-around-florence-guide",
+ "title": "Cómo moverse por Florencia",
+ "seoTitle": "Cómo moverse por Florencia: a pie, tranvía, bus, taxi y tren",
+ "description": "Cómo moverse por Florencia: el centro a pie, tranvía al aeropuerto, autobuses a Fiesole, taxis, la zona ZTL y trenes para excursiones.",
+ "intro": [
+  "El centro de Florencia es pequeño y se disfruta mejor a pie. La mayoría de los visitantes solo necesita transporte público para llegar, subir a las colinas o salir de excursión.",
+  "Así funciona cada opción."
+ ],
+ "sections": [
+  {
+   "h": "A pie",
+   "p": [
+    "Del Duomo al Ponte Vecchio hay un corto paseo, y la mayoría de los grandes monumentos están en la misma zona compacta. Las calles están pavimentadas con piedra, así que el calzado cómodo es importante."
+   ]
+  },
+  {
+   "h": "Tranvía y autobús",
+   "p": [
+    "El tranvía une el aeropuerto de Florencia (Amerigo Vespucci, en Peretola) con la ciudad, junto a la estación de Santa Maria Novella. Los autobuses urbanos llegan a las colinas, incluidas Fiesole y Piazzale Michelangelo. Valida el billete al subir."
+   ]
+  },
+  {
+   "h": "Taxis y coche",
+   "p": [
+    "Los taxis esperan en paradas, como la de la estación, y se pueden pedir por teléfono o aplicación. No suelen parar si les haces señas en la calle. La circulación en el centro está restringida por la ZTL, una zona de tráfico limitado controlada con cámaras, y las multas son frecuentes en coches de alquiler."
+   ]
+  },
+  {
+   "h": "Trenes para excursiones",
+   "p": [
+    "Santa Maria Novella es la estación principal, con trenes regionales a Pisa, Lucca y Siena y trenes de alta velocidad a Roma, Bolonia, Milán y Venecia. El aeropuerto de Pisa también conecta con Florencia en tren."
+   ]
+  }
+ ],
+ "choose": [
+  "Recorre el centro a pie y usa el transporte solo para las colinas y las excursiones.",
+  "No entres en coche en la ZTL.",
+  "Para los pueblos de las colinas, un tour guiado suele ser más fácil que el transporte público."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cómo llego del aeropuerto de Florencia al centro?",
+   "a": "El tranvía va del aeropuerto a la ciudad, junto a la estación de Santa Maria Novella. También hay taxis a la salida de llegadas."
+  },
+  {
+   "q": "¿Necesito coche en Florencia?",
+   "a": "No. En la ciudad el coche es un estorbo por la ZTL. Alquila uno solo para recorrer el campo."
+  },
+  {
+   "q": "¿Se puede recorrer Florencia a pie?",
+   "a": "Sí. El centro histórico es compacto y gran parte es peatonal."
+  }
+ ]
+}

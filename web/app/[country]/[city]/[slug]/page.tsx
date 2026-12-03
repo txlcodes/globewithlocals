@@ -6,7 +6,8 @@ import { EUROPE_GUIDES } from '@/lib/guides';
 import { getAuthorityPage } from '@/lib/authority';
 import AuthorityPageView from '@/components/AuthorityPage';
 import { getTourReviews } from '@/lib/tourReviews';
-import { FR_BASE, getFrTour } from '@/lib/frTours';
+import { langBase, languageAlternates, translatedLangs } from '@/lib/i18nTours';
+import { UI } from '@/lib/i18nUi';
 import Link from 'next/link';
 import TourDetailClient from '@/components/TourDetailClient';
 import CityInfoClient from '@/components/CityInfoClient';
@@ -103,7 +104,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       title: `${authPage.seoTitle} | GlobeWithLocals`,
       description: authPage.description,
-      alternates: { canonical: u },
+      alternates: { canonical: u, ...(authPage.city === 'florence' ? { languages: languageAlternates(authPage.slug) } : {}) },
       openGraph: { title: authPage.seoTitle, description: authPage.description, url: u, siteName: 'GlobeWithLocals', type: 'article' },
     };
   }
@@ -170,13 +171,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           description,
           alternates: {
             canonical: `https://www.globewithlocals.com/${canonicalCountry}/${city.toLowerCase()}/${canonicalSlug}`,
-            ...(city.toLowerCase() === 'florence' && getFrTour(slug)
-              ? { languages: {
-                  en: `https://www.globewithlocals.com/italy/florence/${slug}`,
-                  fr: `https://www.globewithlocals.com${FR_BASE}/${slug}`,
-                  'x-default': `https://www.globewithlocals.com/italy/florence/${slug}`,
-                } }
-              : {}),
+            ...(city.toLowerCase() === 'florence' ? { languages: languageAlternates(slug) } : {}),
           },
           openGraph: {
             title: titleTag,
@@ -537,9 +532,9 @@ export default async function SlugPage({ params }: Props) {
       />
       {/* SEO: visible H1 with city name is rendered by TourDetailClient. No duplicate hidden H1. */}
       <TourDetailClient tour={tour} city={cityName} country={countryName} specificFaqs={tourFaqs || []} hardcodedReviews={tourReviewData} />
-      {citySlug === 'florence' && getFrTour(slug) && (
-        <p className="max-w-7xl mx-auto px-6 pb-6 text-sm">
-          <Link href={`${FR_BASE}/${slug}`} hrefLang="fr" lang="fr" className="underline">Lire cette visite en français</Link>
+      {citySlug === 'florence' && translatedLangs(slug).length > 0 && (
+        <p className="max-w-7xl mx-auto px-6 pb-6 text-sm flex gap-4">
+          {translatedLangs(slug).map(l => <Link key={l} href={`${langBase(l)}/${slug}`} hrefLang={l} lang={l} className="underline">{UI[l].read}</Link>)}
         </p>
       )}
 

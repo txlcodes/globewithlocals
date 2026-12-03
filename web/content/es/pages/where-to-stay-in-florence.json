@@ -1,0 +1,62 @@
+{
+ "slug": "where-to-stay-in-florence",
+ "title": "Dónde alojarse en Florencia: guía de barrios",
+ "seoTitle": "Dónde alojarse en Florencia: los mejores barrios",
+ "description": "Dónde alojarse en Florencia: la zona del Duomo, Santa Maria Novella, Santa Croce, el Oltrarno y las colinas, y para quién es cada barrio.",
+ "intro": [
+  "Florencia es pequeña, así que casi cualquier punto del centro histórico te deja a poca distancia a pie de los principales monumentos. La elección depende más del ambiente, el ruido y la comodidad.",
+  "Estas son las principales zonas y para quién son."
+ ],
+ "sections": [
+  {
+   "h": "Alrededor del Duomo",
+   "p": [
+    "La opción más céntrica para una primera visita. Todo queda cerca, pero las calles están concurridas y las habitaciones que dan a ellas pueden ser ruidosas."
+   ]
+  },
+  {
+   "h": "Santa Maria Novella",
+   "p": [
+    "Cerca de la principal estación de tren, Firenze Santa Maria Novella, lo que la hace práctica para excursiones en tren y para llegar con equipaje."
+   ]
+  },
+  {
+   "h": "Santa Croce",
+   "p": [
+    "Al este del centro, alrededor de la basílica de Santa Croce. Animada por las noches, con muchos restaurantes y bares, y aun así a un corto paseo de todo."
+   ]
+  },
+  {
+   "h": "El Oltrarno",
+   "p": [
+    "Al otro lado del río, alrededor de Santo Spirito y San Frediano. Tiene un aire más local, con talleres artesanos, buenos restaurantes y vida nocturna en las plazas. San Niccolò, bajo Piazzale Michelangelo, es más tranquilo."
+   ]
+  },
+  {
+   "h": "Fiesole y las colinas",
+   "p": [
+    "Para una estancia más tranquila y con vistas, las colinas que rodean la ciudad y la localidad de Fiesole son una opción, pero dependerás de autobuses o taxis para llegar al centro."
+   ]
+  }
+ ],
+ "choose": [
+  "Primera visita: alrededor del Duomo o Santa Croce.",
+  "Excursiones en tren: Santa Maria Novella.",
+  "Ambiente local y gastronomía: el Oltrarno.",
+  "Recuerda que la tasa turística de la ciudad se cobra por noche en tu alojamiento."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuál es la mejor zona para alojarse en Florencia en una primera visita?",
+   "a": "La zona del Duomo o Santa Croce, porque los principales monumentos están a poca distancia a pie."
+  },
+  {
+   "q": "¿Merece la pena alojarse en el Oltrarno?",
+   "a": "Sí, si buscas un ambiente más local. El centro está a un corto paseo cruzando el río."
+  },
+  {
+   "q": "¿Puedo ir en coche hasta mi hotel en Florencia?",
+   "a": "El centro histórico es una zona de tráfico limitado (ZTL) con acceso controlado por cámaras. Pregunta en tu hotel antes de entrar en coche."
+  }
+ ]
+}

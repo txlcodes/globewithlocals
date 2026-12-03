@@ -1,0 +1,45 @@
+{
+ "slug": "florence-3-day-itinerary",
+ "title": "Itinerario de 3 días en Florencia",
+ "seoTitle": "Florencia en 3 días: museos, Duomo, Oltrarno y la Toscana",
+ "description": "Un itinerario práctico de tres días en Florencia: Uffizi, David y Duomo, el Oltrarno y Piazzale Michelangelo, y un día en Chianti, Siena o Pisa.",
+ "intro": [
+  "Tres días son una buena duración para Florencia: suficientes para los grandes museos, un día más tranquilo al otro lado del río y una jornada por la Toscana.",
+  "Reserva primero los Uffizi, la Academia y la subida a la cúpula, y después organiza cada día en torno a esas franjas horarias."
+ ],
+ "sections": [
+  {
+   "h": "Día 1: el centro histórico y el David",
+   "p": [
+    "Empieza por la Academia para ver el David de Miguel Ángel. Camina hasta el Duomo, visita la catedral y el Baptisterio y sube a la cúpula o al campanario. Por la tarde, pasea por la Piazza della Repubblica hasta la Piazza della Signoria y el Ponte Vecchio. Cena cerca de Santa Croce."
+   ]
+  },
+  {
+   "h": "Día 2: los Uffizi y el Oltrarno",
+   "p": [
+    "Dedica la mañana a los Uffizi. Después de comer, cruza el Ponte Vecchio hacia el Oltrarno para ver el Palacio Pitti y los Jardines de Boboli, o simplemente las calles de artesanos alrededor de Santo Spirito. Termina en Piazzale Michelangelo para ver el atardecer."
+   ]
+  },
+  {
+   "h": "Día 3: excursión por la Toscana",
+   "p": [
+    "Haz una excursión de un día: Chianti para el vino, Siena y San Gimignano para las ciudades medievales, o Pisa y Lucca. Si prefieres quedarte en la ciudad, añade las Capillas Mediceas, el Bargello o una clase de cocina."
+   ]
+  }
+ ],
+ "choose": [
+  "Reserva las horas de los museos antes que nada.",
+  "Limítate a un museo por cada medio día.",
+  "Deja las tardes-noches para comer y pasear."
+ ],
+ "faqs": [
+  {
+   "q": "¿Son suficientes tres días para Florencia?",
+   "a": "Sí, para los principales monumentos y una excursión de un día. Con dos días, prescinde de la excursión."
+  },
+  {
+   "q": "¿Puedo ver los Uffizi y la Academia el mismo día?",
+   "a": "Sí, y algunos tours los combinan, pero cansa. Repartirlos en dos días es más cómodo."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "getting-around-florence-guide",
+ "title": "Unterwegs in Florenz",
+ "seoTitle": "Unterwegs in Florenz: zu Fuß, Tram, Bus, Taxi und Zug",
+ "description": "So kommen Sie in Florenz voran: zu Fuß durchs Zentrum, Tram zum Flughafen, Busse nach Fiesole, Taxis, die ZTL-Zone und Züge für Tagesausflüge.",
+ "intro": [
+  "Das Zentrum von Florenz ist klein und lässt sich am besten zu Fuß erkunden. Die meisten Besucher brauchen öffentliche Verkehrsmittel nur für die Anreise, für die Hügel oder für den Start eines Tagesausflugs.",
+  "So funktioniert jede Möglichkeit."
+ ],
+ "sections": [
+  {
+   "h": "Zu Fuß",
+   "p": [
+    "Vom Dom zum Ponte Vecchio ist es ein kurzer Spaziergang, und die meisten großen Sehenswürdigkeiten liegen im selben kompakten Bereich. Die Straßen sind mit Stein gepflastert, bequeme Schuhe sind also wichtig."
+   ]
+  },
+  {
+   "h": "Tram und Bus",
+   "p": [
+    "Die Tram verbindet den Flughafen Florenz (Amerigo Vespucci in Peretola) mit der Stadt nahe dem Bahnhof Santa Maria Novella. Stadtbusse fahren in die Hügel, auch nach Fiesole und zur Piazzale Michelangelo. Entwerten Sie Ihr Ticket beim Einsteigen."
+   ]
+  },
+  {
+   "h": "Taxis und Autofahren",
+   "p": [
+    "Taxis warten an Standplätzen, etwa am Bahnhof, und können per Telefon oder App gerufen werden. Auf Handzeichen am Straßenrand halten sie normalerweise nicht. Das Fahren im Zentrum ist durch die ZTL eingeschränkt, eine kameraüberwachte verkehrsbeschränkte Zone, und Bußgelder sind bei Mietwagen häufig."
+   ]
+  },
+  {
+   "h": "Züge für Tagesausflüge",
+   "p": [
+    "Santa Maria Novella ist der Hauptbahnhof, mit Regionalzügen nach Pisa, Lucca und Siena und Hochgeschwindigkeitszügen nach Rom, Bologna, Mailand und Venedig. Auch der Flughafen Pisa ist per Zug mit Florenz verbunden."
+   ]
+  }
+ ],
+ "choose": [
+  "Gehen Sie im Zentrum zu Fuß und nutzen Sie Verkehrsmittel nur für die Hügel und Tagesausflüge.",
+  "Fahren Sie nicht in die ZTL.",
+  "Zu den Hügelstädten ist eine geführte Tour oft einfacher als der öffentliche Verkehr."
+ ],
+ "faqs": [
+  {
+   "q": "Wie komme ich vom Flughafen Florenz ins Zentrum?",
+   "a": "Die Tram fährt vom Flughafen in die Stadt bis nahe zum Bahnhof Santa Maria Novella. Vor der Ankunftshalle stehen auch Taxis."
+  },
+  {
+   "q": "Brauche ich in Florenz ein Auto?",
+   "a": "Nein. Wegen der ZTL ist ein Auto in der Stadt hinderlich. Mieten Sie nur für Touren aufs Land eines."
+  },
+  {
+   "q": "Kann man Florenz zu Fuß erkunden?",
+   "a": "Ja. Das historische Zentrum ist kompakt und größtenteils Fußgängerzone."
+  }
+ ]
+}

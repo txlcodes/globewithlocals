@@ -1,0 +1,28 @@
+import type { Lang } from './i18nTours';
+
+export const UI: Record<Lang, Record<string, string>> = {
+  fr: { locale: 'fr-FR', og: 'fr_FR', name: 'français', read: 'Lire en français', hubLink: 'Visites à Florence',
+    hubTitle: 'Meilleures visites à Florence : billets, visites guidées et excursions', hubH1: 'Les meilleures visites à Florence',
+    hubDesc: 'Les visites de Florence les plus commentées : galerie de l’Académie, Offices, Duomo, Chianti et excursions, avec les prix à jour.',
+    hubIntro: 'Ces visites sont classées selon le nombre d’avis laissés par des voyageurs sur une autre plateforme de réservation. GlobeWithLocals est un site récent : ces avis ne proviennent pas de réservations faites chez nous. La réservation se fait sur les pages en anglais.',
+    guides: 'Guides de Florence', rating: 'Note {r} sur 5 ({n} avis publiés sur une autre plateforme)', from: 'À partir de {p} $US', perPerson: 'par personne', duration: 'Durée', book: 'Voir les disponibilités et réserver', bookNote: 'La réservation se fait sur la page en anglais.',
+    description: 'Description', highlights: 'Les points forts', itinerary: 'Itinéraire', included: 'Inclus', excluded: 'Non inclus', meeting: 'Point de rendez-vous', faq: 'Questions fréquentes', choose: 'Comment choisir', tours: 'Visites', whatsapp: 'Écrivez-nous sur WhatsApp' },
+  de: { locale: 'de-DE', og: 'de_DE', name: 'Deutsch', read: 'Auf Deutsch lesen', hubLink: 'Touren in Florenz',
+    hubTitle: 'Die besten Touren in Florenz: Tickets, Führungen und Ausflüge', hubH1: 'Die besten Touren in Florenz',
+    hubDesc: 'Die meistbewerteten Touren in Florenz: Accademia, Uffizien, Dom, Chianti und Tagesausflüge, mit aktuellen Preisen.',
+    hubIntro: 'Diese Touren sind nach der Anzahl der Bewertungen sortiert, die Reisende auf einer anderen Buchungsplattform abgegeben haben. GlobeWithLocals ist neu: Die Bewertungen stammen nicht aus Buchungen bei uns. Gebucht wird auf den englischen Seiten.',
+    guides: 'Florenz-Ratgeber', rating: 'Bewertung {r} von 5 ({n} Bewertungen auf einer anderen Plattform)', from: 'Ab {p} US$', perPerson: 'pro Person', duration: 'Dauer', book: 'Verfügbarkeit prüfen und buchen', bookNote: 'Die Buchung erfolgt auf der englischen Seite.',
+    description: 'Beschreibung', highlights: 'Höhepunkte', itinerary: 'Ablauf', included: 'Inbegriffen', excluded: 'Nicht inbegriffen', meeting: 'Treffpunkt', faq: 'Häufige Fragen', choose: 'So wählen Sie aus', tours: 'Touren', whatsapp: 'Schreiben Sie uns auf WhatsApp' },
+  es: { locale: 'es-ES', og: 'es_ES', name: 'español', read: 'Leer en español', hubLink: 'Tours en Florencia',
+    hubTitle: 'Los mejores tours en Florencia: entradas, visitas guiadas y excursiones', hubH1: 'Los mejores tours en Florencia',
+    hubDesc: 'Los tours de Florencia con más opiniones: Academia, Uffizi, Duomo, Chianti y excursiones, con precios actualizados.',
+    hubIntro: 'Estos tours están ordenados según el número de opiniones que los viajeros han dejado en otra plataforma de reservas. GlobeWithLocals es un sitio nuevo: esas opiniones no proceden de reservas hechas con nosotros. La reserva se realiza en las páginas en inglés.',
+    guides: 'Guías de Florencia', rating: 'Valoración {r} de 5 ({n} opiniones en otra plataforma)', from: 'Desde {p} US$', perPerson: 'por persona', duration: 'Duración', book: 'Ver disponibilidad y reservar', bookNote: 'La reserva se realiza en la página en inglés.',
+    description: 'Descripción', highlights: 'Lo más destacado', itinerary: 'Itinerario', included: 'Incluido', excluded: 'No incluido', meeting: 'Punto de encuentro', faq: 'Preguntas frecuentes', choose: 'Cómo elegir', tours: 'Tours', whatsapp: 'Escríbenos por WhatsApp' },
+  it: { locale: 'it-IT', og: 'it_IT', name: 'italiano', read: 'Leggi in italiano', hubLink: 'Tour a Firenze',
+    hubTitle: 'I migliori tour a Firenze: biglietti, visite guidate ed escursioni', hubH1: 'I migliori tour a Firenze',
+    hubDesc: 'I tour di Firenze con più recensioni: Accademia, Uffizi, Duomo, Chianti ed escursioni, con prezzi aggiornati.',
+    hubIntro: 'Questi tour sono ordinati in base al numero di recensioni lasciate dai viaggiatori su un’altra piattaforma di prenotazione. GlobeWithLocals è un sito nuovo: le recensioni non provengono da prenotazioni fatte con noi. La prenotazione avviene sulle pagine in inglese.',
+    guides: 'Guide di Firenze', rating: 'Voto {r} su 5 ({n} recensioni su un’altra piattaforma)', from: 'Da {p} US$', perPerson: 'a persona', duration: 'Durata', book: 'Controlla la disponibilità e prenota', bookNote: 'La prenotazione avviene sulla pagina in inglese.',
+    description: 'Descrizione', highlights: 'Punti salienti', itinerary: 'Itinerario', included: 'Incluso', excluded: 'Non incluso', meeting: 'Punto d’incontro', faq: 'Domande frequenti', choose: 'Come scegliere', tours: 'Tour', whatsapp: 'Scrivici su WhatsApp' },
+};

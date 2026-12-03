@@ -1,0 +1,55 @@
+{
+ "slug": "getting-around-florence-guide",
+ "title": "Se déplacer à Florence",
+ "seoTitle": "Se déplacer à Florence : à pied, tram, bus, taxis et trains",
+ "description": "Se déplacer à Florence : le centre à pied, le tram de l'aéroport, les bus pour Fiesole, les taxis, la zone ZTL et les trains pour les excursions.",
+ "intro": [
+  "Le centre de Florence est petit et se découvre au mieux à pied. La plupart des visiteurs n'ont besoin des transports en commun que pour arriver, rejoindre les collines ou partir en excursion.",
+  "Voici comment fonctionne chaque option."
+ ],
+ "sections": [
+  {
+   "h": "À pied",
+   "p": [
+    "Du Duomo au Ponte Vecchio, il n'y a qu'une courte marche, et la plupart des grands sites se trouvent dans le même secteur compact. Les rues sont pavées de pierre : des chaussures confortables sont importantes."
+   ]
+  },
+  {
+   "h": "Tram et bus",
+   "p": [
+    "Le tram relie l'aéroport de Florence (Amerigo Vespucci, à Peretola) à la ville près de la gare Santa Maria Novella. Les bus urbains desservent les collines, dont Fiesole et le Piazzale Michelangelo. Validez votre ticket en montant."
+   ]
+  },
+  {
+   "h": "Taxis et voiture",
+   "p": [
+    "Les taxis attendent aux stations, par exemple à la gare, et peuvent être appelés par téléphone ou via une application. Ils ne s'arrêtent généralement pas quand on les hèle dans la rue. La circulation dans le centre est restreinte par la ZTL, une zone à trafic limité contrôlée par caméras, et les amendes sont fréquentes pour les voitures de location."
+   ]
+  },
+  {
+   "h": "Les trains pour les excursions",
+   "p": [
+    "Santa Maria Novella est la gare principale, avec des trains régionaux vers Pise, Lucques et Sienne et des trains à grande vitesse vers Rome, Bologne, Milan et Venise. L'aéroport de Pise est aussi relié à Florence par train."
+   ]
+  }
+ ],
+ "choose": [
+  "Parcourez le centre à pied et réservez les transports aux collines et aux excursions.",
+  "N'entrez pas en voiture dans la ZTL.",
+  "Pour les villages perchés, une visite guidée est souvent plus simple que les transports en commun."
+ ],
+ "faqs": [
+  {
+   "q": "Comment aller de l'aéroport de Florence au centre ?",
+   "a": "Le tram relie l'aéroport à la ville près de la gare Santa Maria Novella. Des taxis sont aussi disponibles à la sortie des arrivées."
+  },
+  {
+   "q": "Faut-il une voiture à Florence ?",
+   "a": "Non. Une voiture est un handicap en ville à cause de la ZTL. N'en louez une que pour visiter la campagne."
+  },
+  {
+   "q": "Florence se visite-t-elle à pied ?",
+   "a": "Oui. Le centre historique est compact et en grande partie piétonnier."
+  }
+ ]
+}
