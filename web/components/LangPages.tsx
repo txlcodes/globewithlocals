@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { EN_BASE, SITE, Lang, LANGS, getLiveTour, hubAlternates, langBase, languageAlternates, listSlugs, readContent } from '@/lib/i18nTours';
+import { EN_BASE, SITE, Lang, LANGS, getLiveTour, getCityTours, hubAlternates, langBase, languageAlternates, listSlugs, readContent } from '@/lib/i18nTours';
 import { UI } from '@/lib/i18nUi';
 import { AUTHORITY_PAGES } from '@/lib/authority';
 import { fetchTours } from '@/components/AuthorityPage';
@@ -168,7 +168,9 @@ async function GuideView({ lang, slug }: { lang: Lang; slug: string }) {
 export async function HubView({ lang }: { lang: Lang }) {
   const u = UI[lang];
   if (!listSlugs(lang, 'tours').length) notFound();
-  const rows = (await Promise.all(listSlugs(lang, 'tours').map(s => getLiveTour(s).catch(() => null)))).filter(Boolean) as any[];
+  // One or two list calls, not one request per translated tour.
+  const have = new Set(listSlugs(lang, 'tours'));
+  const rows = (await getCityTours()).filter(t => have.has(t.slug));
   rows.sort((a, b) => (b.reviewCount || 0) - (a.reviewCount || 0));
   const pages = listSlugs(lang, 'pages');
   return (

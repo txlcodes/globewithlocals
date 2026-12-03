@@ -27,6 +27,31 @@ process.env.EMBEDDED = 'true';
 const nextApp = next({ dev, dir: __dirname });
 const handleNextRequest = nextApp.getRequestHandler();
 
+// The app has one root layout with <html lang="en">. For translated pages, rewrite that
+// attribute on the way out (a per-request layout would make every page dynamic).
+function setHtmlLang(req, res, lang) {
+  delete req.headers['accept-encoding']; // need plain text to edit; Cloudflare compresses for visitors
+  const chunks = [];
+  const end = res.end.bind(res);
+  const writeHead = res.writeHead.bind(res);
+  let head = null;
+  res.writeHead = (...args) => { head = args; return res; };
+  const keep = (c, enc) => { if (c && typeof c !== 'function') chunks.push(Buffer.from(c, typeof enc === 'string' ? enc : undefined)); };
+  res.write = (c, enc, cb) => { keep(c, enc); const done = typeof enc === 'function' ? enc : cb; if (done) done(); return true; };
+  res.end = (c, enc, cb) => {
+    keep(c, enc);
+    let body = Buffer.concat(chunks);
+    const headers = head && typeof head[head.length - 1] === 'object' ? head[head.length - 1] : null;
+    if (String(res.getHeader('content-type') || headers?.['content-type'] || '').startsWith('text/html')) {
+      body = Buffer.from(body.toString('utf8').replace('<html lang="en"', `<html lang="${lang}"`), 'utf8');
+      res.removeHeader('content-length');
+      if (headers) { delete headers['content-length']; delete headers['Content-Length']; }
+    }
+    if (head) writeHead(...head);
+    return end(body, typeof c === 'function' ? c : typeof enc === 'function' ? enc : cb);
+  };
+}
+
 async function main() {
   await nextApp.prepare();
 
@@ -37,7 +62,11 @@ async function main() {
   // module runs its route-registration code top-to-bottom as a side effect of
   // being imported. Adding the Next.js handler as a wildcard LAST means it only
   // ever sees requests Express didn't already match.
-  apiApp.all('*', (req, res) => handleNextRequest(req, res));
+  apiApp.all('*', (req, res) => {
+    const lang = /^\/(fr|de|es|it)\/italy\//.exec(req.url || '')?.[1];
+    if (lang && req.method === 'GET') setHtmlLang(req, res, lang);
+    return handleNextRequest(req, res);
+  });
 
   const server = createServer(apiApp);
   server.listen(port, () => {

@@ -54,3 +54,16 @@ export async function getLiveTour(slug: string): Promise<any | null> {
   if (!res.ok) throw new Error(`API ${res.status}`);
   return (await res.json()).tour ?? null;
 }
+
+export async function getCityTours(): Promise<any[]> {
+  const api = process.env.NEXT_PUBLIC_API_URL || 'http://127.0.0.1:3001';
+  const all: any[] = [];
+  for (let offset = 0; offset < 5000; offset += 200) {
+    const res = await fetch(`${api}/api/public/tours?city=Florence&limit=200&offset=${offset}`, { next: { revalidate: 300 } });
+    if (!res.ok) throw new Error(`API ${res.status}`);
+    const d = await res.json();
+    all.push(...(d.tours || []));
+    if (!d.hasMore || !d.tours?.length) break;
+  }
+  return all;
+}
