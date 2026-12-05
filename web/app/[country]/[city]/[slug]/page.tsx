@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
-import { notFound, permanentRedirect } from 'next/navigation';
+import { notFound, permanentRedirect, redirect } from 'next/navigation';
+import romeTrimmed from '@/lib/romeTrimmed.json';
 import { CITY_URL_MAP } from '@/lib/cityCountryMap';
 import { getCityInfoContent } from '@/lib/cityInfoContent';
 import { EUROPE_GUIDES } from '@/lib/guides';
@@ -15,6 +16,8 @@ import { countryDisplayName } from '@/lib/countryName';
 import { imageLoader } from '@/lib/imageLoader';
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://127.0.0.1:3001';
+
+const ROME_TRIMMED = new Set<string>(romeTrimmed);
 
 export const revalidate = 60;
 
@@ -294,6 +297,9 @@ export default async function SlugPage({ params }: Props) {
   }
 
   if (!tour) {
+    // Rome tours taken offline in the 2026-12-05 trim go to the city page. Temporary (307),
+    // and only reached when the tour is not live, so a restored tour works again by itself.
+    if (citySlug === 'rome' && ROME_TRIMMED.has(slug)) redirect('/italy/rome');
     notFound();
   }
 
