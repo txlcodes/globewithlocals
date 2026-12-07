@@ -21,6 +21,7 @@ export interface AuthorityPage {
 
 import { GUIDE_PAGES } from './authorityGuides';
 import { FLORENCE_PAGES } from './authorityFlorence';
+import { VENICE_PAGES } from './authorityVenice';
 
 const R = { country: 'italy', city: 'rome' };
 
@@ -349,6 +350,7 @@ export const AUTHORITY_PAGES: AuthorityPage[] = [
     terms: ['orvieto', 'assisi', 'civita', 'umbria', 'bagnoregio'], related: ['best-day-trips-from-rome', 'best-tivoli-tours-from-rome', 'best-wine-tours-and-tastings-rome', 'best-tours-in-rome'],
   },
   ...FLORENCE_PAGES,
+  ...VENICE_PAGES,
 ];
 
 export const AUTH_BY_CITY: Record<string, { name: string; slug: string; image: string }[]> = {
