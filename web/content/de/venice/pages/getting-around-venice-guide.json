@@ -1,0 +1,51 @@
+{
+ "slug": "getting-around-venice-guide",
+ "title": "Unterwegs in Venedig",
+ "seoTitle": "Unterwegs in Venedig: Zu Fuß, Vaporetto, Wassertaxi und Flughafentransfer",
+ "description": "So kommen Sie in Venedig voran: zu Fuß, mit dem Vaporetto, per Wassertaxi und Traghetto, und wie Sie von Flughafen und Bahnhof in die Stadt gelangen.",
+ "intro": [
+  "In der Altstadt gibt es keine Autos, man ist zu Fuß oder mit dem Boot unterwegs. Das System ist einfach, sobald man die Grundlagen kennt.",
+  "Dieser Ratgeber behandelt die wichtigsten Möglichkeiten, ohne Fahrpreise zu nennen, da sie sich ändern."
+ ],
+ "sections": [
+  {
+   "h": "Zu Fuß",
+   "p": [
+    "Zu Fuß ist die wichtigste Art der Fortbewegung, und die Altstadt ist kompakt. Rechnen Sie mit vielen Brücken und Stufen, Gepäck und Kinderwagen sind daher eine Herausforderung."
+   ]
+  },
+  {
+   "h": "Vaporetto und Traghetto",
+   "p": [
+    "Das Vaporetto ist der öffentliche Wasserbus. Die Linie 1 hält entlang des gesamten Canal Grande und ist zugleich eine günstige Art, ihn zu sehen. Traghetti sind einfache Gondeln, die an einigen Stellen den Canal Grande queren."
+   ]
+  },
+  {
+   "h": "Wassertaxis und Flughafen",
+   "p": [
+    "Wassertaxis sind schnell und teuer und passen für Gruppen mit Gepäck. Vom Flughafen Marco Polo nehmen Sie einen Bus zur Piazzale Roma oder einen Bootsdienst ins Zentrum. Züge kommen am Bahnhof Santa Lucia direkt am Canal Grande an."
+   ]
+  },
+  {
+   "h": "Barrierefreiheit",
+   "p": [
+    "Viele Brücken haben Stufen, und manche Vaporetto-Haltestellen sind mit Gehhilfen heikel. Wenn das für Sie wichtig ist, fragen Sie vorab Hotel und Tourveranstalter nach dem Weg."
+   ]
+  }
+ ],
+ "choose": [
+  "Reisen Sie mit leichtem Gepäck.",
+  "Laden Sie eine Offline-Karte herunter.",
+  "Prüfen Sie, welche Vaporetto-Haltestelle Ihrem Hotel am nächsten ist."
+ ],
+ "faqs": [
+  {
+   "q": "Wie komme ich vom Flughafen Venedig in die Stadt?",
+   "a": "Sie können einen Bus zur Piazzale Roma, einen Bootsdienst zu den Anlegern in der Lagune oder ein privates Wassertaxi nehmen. Prüfen Sie die aktuellen Fahrpläne."
+  },
+  {
+   "q": "Lohnt sich eine Vaporetto-Karte?",
+   "a": "Wenn Sie mehrere Fahrten an einem Tag planen, ja. Für ein oder zwei Fahrten genügen Einzeltickets. Aktuelle Preise finden Sie auf der offiziellen Seite."
+  }
+ ]
+}

@@ -6,9 +6,9 @@ export async function generateStaticParams() { return []; }
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props) {
-  return slugMetadata('it', (await params).slug);
+  return slugMetadata('it', 'florence', (await params).slug);
 }
 
 export default async function Page({ params }: Props) {
-  return <SlugView lang="it" slug={(await params).slug} />;
+  return <SlugView lang="it" city="florence" slug={(await params).slug} />;
 }

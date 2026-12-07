@@ -1,0 +1,45 @@
+{
+ "slug": "venice-day-visitor-access-fee-explained",
+ "title": "La tasa de acceso a Venecia para visitantes de un día",
+ "seoTitle": "Tasa de acceso a Venecia: quién la paga, quién está exento y dónde consultarlo",
+ "description": "Qué es la tasa de acceso a Venecia para visitantes de un día, a quién afecta, quién está exento y dónde consultar las fechas y el importe vigentes antes de viajar.",
+ "intro": [
+  "Venecia ha implantado una tasa para los visitantes de un día en fechas seleccionadas, como forma de gestionar las aglomeraciones. Las normas, las fechas y los importes han cambiado de un año a otro, así que esta página explica en qué consiste y remite a la fuente oficial para los datos actuales.",
+  "Aquí no indicamos importes ni fechas porque pueden cambiar."
+ ],
+ "sections": [
+  {
+   "h": "A quién se aplica",
+   "p": [
+    "Se aplica a los visitantes de un día que entran en el centro histórico en las fechas en que el sistema está activo. Quienes pernoctan en la ciudad suelen estar exentos, igual que residentes, trabajadores, estudiantes y algunos otros colectivos, pero las exenciones las fija el ayuntamiento y pueden cambiar."
+   ]
+  },
+  {
+   "h": "Cómo pagarla y acreditarlo",
+   "p": [
+    "La tasa se paga a través del canal oficial del ayuntamiento, y recibes un código que debes mostrar si te lo piden. Usa únicamente la web oficial municipal para evitar páginas que la imitan."
+   ]
+  },
+  {
+   "h": "Si tienes un tour",
+   "p": [
+    "Consulta la web oficial para tu fecha. Normalmente la entrada de un tour no sustituye a la tasa de acceso, pero la página del tour te indicará si incluye algo."
+   ]
+  }
+ ],
+ "choose": [
+  "Consulta la web oficial del ayuntamiento para tus fechas.",
+  "Guarda el código de confirmación en el móvil.",
+  "Paga solo a través de la web oficial."
+ ],
+ "faqs": [
+  {
+   "q": "¿Hay que pagar para entrar en Venecia?",
+   "a": "No siempre. Depende de la fecha, del sistema vigente ese año y de si pasas la noche. Consulta las normas actuales en la web oficial del Ayuntamiento de Venecia."
+  },
+  {
+   "q": "¿Los huéspedes que pernoctan pagan la tasa de acceso?",
+   "a": "Quienes pernoctan suelen estar exentos, pero pagan una tasa turística aparte a través de su alojamiento. Consulta las últimas normas en la página oficial."
+  }
+ ]
+}

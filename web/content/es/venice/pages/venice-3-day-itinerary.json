@@ -1,0 +1,45 @@
+{
+ "slug": "venice-3-day-itinerary",
+ "title": "Itinerario de 3 días en Venecia",
+ "seoTitle": "Venecia en 3 días: San Marcos, el Gran Canal, las islas y barrios tranquilos",
+ "description": "Un itinerario práctico de tres días en Venecia: San Marcos y el Palacio Ducal, Rialto y góndola, Murano y Burano y los barrios tranquilos.",
+ "intro": [
+  "Tres días es una buena duración para Venecia: suficiente para lo principal, un día en la laguna y tiempo para bajar el ritmo.",
+  "Reserva primero el Palacio Ducal y cualquier tour en góndola o a las islas, y después organiza cada día en torno a esas horas."
+ ],
+ "sections": [
+  {
+   "h": "Día 1: San Marcos y el Gran Canal",
+   "p": [
+    "Empieza por la mañana en el Palacio Ducal y la Basílica de San Marcos. Camina hasta el puente de Rialto y la zona del mercado para comer. Por la tarde recorre el Gran Canal en vaporetto o sube a una góndola al atardecer."
+   ]
+  },
+  {
+   "h": "Día 2: las islas",
+   "p": [
+    "Ve en barco a Murano para ver una demostración de vidrio y continúa hasta Burano por sus casas de colores y el encaje. Añade Torcello si quieres terminar el día con calma."
+   ]
+  },
+  {
+   "h": "Día 3: la Venecia tranquila",
+   "p": [
+    "Pasea por Cannaregio y el antiguo Gueto judío, o cruza a Dorsoduro para ver la Academia y el paseo de las Zattere. Termina con cicchetti y vino en un bar de barrio."
+   ]
+  }
+ ],
+ "choose": [
+  "Reserva las visitas con horario antes de planear el resto.",
+  "Deja un día sin plan fijo.",
+  "En verano, evita San Marcos al mediodía."
+ ],
+ "faqs": [
+  {
+   "q": "¿Bastan tres días para Venecia?",
+   "a": "Sí para lo principal y una excursión a las islas. Con dos días, prescinde del tercer día de barrios o de las islas."
+  },
+  {
+   "q": "¿Puedo ver Venecia en un día?",
+   "a": "Puedes ver lo principal en un día, pero irás con prisas. Pasar la noche te permite disfrutar de la ciudad cuando se marchan los excursionistas."
+  }
+ ]
+}

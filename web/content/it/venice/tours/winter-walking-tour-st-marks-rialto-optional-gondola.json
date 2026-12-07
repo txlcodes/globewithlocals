@@ -1,0 +1,62 @@
+{
+ "slug": "winter-walking-tour-st-marks-rialto-optional-gondola",
+ "title": "Tour invernale a piedi tra San Marco e Rialto, gondola opzionale",
+ "shortDescription": "Un'ora guidata tra la zona di San Marco e Rialto con finale in realtà virtuale; in una versione si aggiunge il giro in gondola condivisa.",
+ "description": "Questa breve passeggiata guidata copre il cuore storico di Venezia in circa un'ora ed è ideale nei più tranquilli mesi invernali. La guida ti conduce tra calli strette e campi aperti, raccontando storie di arte, commercio e vita quotidiana nell'antica Repubblica. Il tour è offerto in spagnolo, quindi è adatto ai visitatori di lingua spagnola che vogliono orientarsi rapidamente.\n\nLungo il percorso passi davanti alla maestosa facciata di un'antica sede di confraternita veneziana, oggi il principale ospedale della città. La passeggiata prosegue fino al Ponte di Rialto, simbolo duraturo del passato mercantile di Venezia e uno dei migliori punti di osservazione sul Canal Grande.\n\nIl tour termina con un'esperienza di realtà virtuale. Indossi un visore e guardi scene del passato di Venezia, tra cui la trasformazione di Piazza San Marco e lo splendore del Canal Grande, in un incontro tra storia e tecnologia moderna.\n\nPer qualcosa di più romantico, scegli la versione che aggiunge un giro in gondola condivisa sui canali. Si apre con un'introduzione di 15 minuti alla tradizione della gondola, seguita da un giro condiviso di 30 minuti, e include la visita a una galleria con un viaggio indietro nel tempo in VR. I gruppi di più di dieci persone ricevono radioguide perché tutti sentano la guida.\n\nPrelievo in hotel, cibo e bevande non sono inclusi; si va a piedi tra ponti e selciato irregolare, quindi indossa scarpe comode.",
+ "highlights": [
+  "Un'ora di visita guidata nel cuore di Venezia",
+  "Si passa da un'ex sede di confraternita e dal Ponte di Rialto",
+  "Il passato di Venezia in realtà virtuale",
+  "Giro in gondola condivisa opzionale sui canali",
+  "Radioguide per gruppi di oltre dieci persone"
+ ],
+ "itinerary": [
+  {
+   "title": "Intorno a San Marco",
+   "description": "Passeggiata guidata nel centro storico, passando davanti a un'ex sede di confraternita."
+  },
+  {
+   "title": "Ponte di Rialto",
+   "description": "Sosta al ponte con vista sul Canal Grande e storie sul commercio veneziano."
+  },
+  {
+   "title": "Esperienza in realtà virtuale",
+   "description": "Una presentazione con visore che mostra com'era Venezia e come è cambiata nei secoli."
+  }
+ ],
+ "inclusions": [
+  "Tour a piedi",
+  "Guida",
+  "Introduzione di 15 minuti all'esperienza in gondola (se si seleziona l'opzione)",
+  "Giro in gondola condivisa di 30 minuti (se si seleziona l'opzione)",
+  "Visita alla Gondola Gallery con esperienza VR sul passato (se si seleziona l'opzione)",
+  "Radioguide per gruppi di più di 10 persone"
+ ],
+ "exclusions": [
+  "Prelievo e rientro in hotel",
+  "Cibo e bevande"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "In che lingua è il tour a piedi?",
+   "answer": "Le opzioni elencate si svolgono in spagnolo, quindi questa versione è pensata per viaggiatori di lingua spagnola. Controlla la lingua indicata nella prenotazione prima di confermare."
+  },
+  {
+   "question": "Quanto dura il tour?",
+   "answer": "Il tour a piedi dura circa un'ora. La versione con la gondola aggiunge una breve introduzione, un giro condiviso di 30 minuti e la visita a una galleria, quindi è più lunga."
+  },
+  {
+   "question": "Il giro in gondola è privato?",
+   "answer": "No. Il giro in gondola dell'opzione aggiuntiva è condiviso con altri ospiti: navigherai con altri viaggiatori, senza avere la barca tutta per voi."
+  },
+  {
+   "question": "Il percorso è adatto a tutti?",
+   "answer": "È un tour a piedi tra ponti e selciato irregolare, quindi indossa scarpe comode. Se qualcuno del gruppo ha esigenze di mobilità, contatta il fornitore prima di prenotare."
+  },
+  {
+   "question": "Cibo e trasferimenti dall'hotel sono inclusi?",
+   "answer": "No, prelievo e rientro in hotel, cibo e bevande non sono inclusi. Raggiungi con mezzi tuoi il punto d'incontro indicato nell'e-mail di conferma."
+  }
+ ]
+}

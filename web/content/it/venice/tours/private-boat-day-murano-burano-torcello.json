@@ -1,0 +1,62 @@
+{
+ "slug": "private-boat-day-murano-burano-torcello",
+ "title": "Giornata in barca privata tra Murano, Burano e Torcello",
+ "shortDescription": "Sei ore in motoscafo privato nella laguna di Venezia, con tempo libero a Murano, Burano e Torcello e visita a una vetreria di vetro soffiato.",
+ "description": "Passa sei ore piene a esplorare la laguna nord in motoscafo privato, condiviso solo con i membri del tuo gruppo. Un accompagnatore multilingue viaggia con te, così la giornata scorre senza intoppi anche se non sei mai uscito in barca intorno a Venezia.\n\nLa prima isola è Murano, famosa in tutto il mondo per il vetro soffiato. Hai tempo libero per percorrere le sue stradine e guardare i pezzi fatti a mano, ed è inclusa la visita a una vetreria per vedere come si lavora. È il momento giusto per decidere se vale la pena portare a casa un piccolo ricordo.\n\nPoi tocca a Burano, nota per la tradizione del merletto e per le case dei pescatori dipinte a colori vivaci lungo i canali. È un luogo molto fotogenico, e il tempo libero ti permette di girare al tuo ritmo, fermarti per un caffè o semplicemente osservare la vita di tutti i giorni.\n\nL'ultima tappa è Torcello, considerata una delle prime isole abitate della laguna. È molto più tranquilla delle altre due, con due antiche chiese, Santa Fosca e la basilica bizantina dedicata a Santa Maria Assunta, i cui mosaici dorati sono l'attrazione principale. I biglietti d'ingresso ai monumenti non sono inclusi, quindi metti in conto una piccola spesa extra se vuoi entrare.\n\nCibo e bevande non sono compresi nel prezzo e non è previsto il prelievo in hotel, quindi organizza il modo di raggiungere il punto di partenza e porta qualcosa da mangiare o da bere per il tempo libero.",
+ "highlights": [
+  "Motoscafo privato condiviso solo con il tuo gruppo",
+  "Tempo libero a Murano, Burano e Torcello",
+  "Visita a una vetreria per osservare la lavorazione",
+  "Case colorate dei pescatori e tradizione del merletto a Burano",
+  "Mosaici bizantini e antiche chiese a Torcello",
+  "Accompagnatore multilingue per tutta la giornata"
+ ],
+ "itinerary": [
+  {
+   "title": "Murano",
+   "description": "Arrivo in motoscafo privato e tempo libero tra negozi e laboratori del vetro, con visita a una fornace di vetro soffiato."
+  },
+  {
+   "title": "Burano",
+   "description": "Si prosegue verso l'isola del merletto e delle case dai colori accesi, con tempo libero per esplorare e fare foto."
+  },
+  {
+   "title": "Torcello",
+   "description": "Si conclude sulla tranquilla Torcello, che ospita due chiese storiche, tra cui la bizantina Santa Maria Assunta con i suoi mosaici dorati."
+  }
+ ],
+ "inclusions": [
+  "Accompagnatore multilingue",
+  "Trasporto andata e ritorno in motoscafo privato, condiviso solo con il tuo gruppo",
+  "Tempo libero a Murano, Burano e Torcello",
+  "Visita a una fornace di vetro soffiato"
+ ],
+ "exclusions": [
+  "Cibo e bevande",
+  "Prelievo e rientro in hotel",
+  "Biglietti d'ingresso alle attrazioni"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "Quanto dura il tour in laguna?",
+   "answer": "L'escursione dura in tutto circa sei ore, compresi i tragitti in barca tra le isole e il tempo libero a Murano, Burano e Torcello."
+  },
+  {
+   "question": "La barca è condivisa con altri gruppi?",
+   "answer": "No, il motoscafo è privato e condiviso solo con i membri del tuo gruppo, quindi durante la giornata non sarai insieme ad altri viaggiatori."
+  },
+  {
+   "question": "I biglietti d'ingresso sono inclusi?",
+   "answer": "I biglietti per attrazioni come le chiese non sono inclusi. La visita alla vetreria fa parte del tour, ma porta un po' di soldi se vuoi entrare in altri monumenti."
+  },
+  {
+   "question": "È disponibile il prelievo in hotel?",
+   "answer": "Il prelievo e il rientro in hotel non sono inclusi in questo tour. Controlla l'email di conferma per il punto di partenza e arriva con un po' di anticipo così la barca può partire in orario."
+  },
+  {
+   "question": "È previsto il pranzo durante la giornata?",
+   "answer": "Cibo e bevande non sono inclusi, quindi pensa di comprare qualcosa sulle isole durante il tempo libero oppure porta con te acqua e spuntini per le sei ore."
+  }
+ ]
+}

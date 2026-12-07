@@ -1,0 +1,51 @@
+{
+ "slug": "getting-around-venice-guide",
+ "title": "Cómo moverse por Venecia",
+ "seoTitle": "Cómo moverse por Venecia: a pie, en vaporetto, taxi acuático y desde el aeropuerto",
+ "description": "Cómo moverse por Venecia: a pie, en vaporetto, en taxi acuático y en traghetto, y cómo llegar desde el aeropuerto y la estación de tren.",
+ "intro": [
+  "En el centro histórico no hay coches, así que te mueves a pie o en barco. El sistema es sencillo una vez que conoces lo básico.",
+  "Esta guía repasa las principales opciones sin indicar tarifas, que cambian."
+ ],
+ "sections": [
+  {
+   "h": "A pie",
+   "p": [
+    "Caminar es la forma principal de desplazarse, y el centro histórico es compacto. Cuenta con muchos puentes y escalones, así que el equipaje y los cochecitos son un reto."
+   ]
+  },
+  {
+   "h": "Vaporetto y traghetto",
+   "p": [
+    "El vaporetto es el autobús acuático público. La línea 1 para a lo largo de todo el Gran Canal y es también una forma económica de verlo. Los traghetti son góndolas sencillas que cruzan el Gran Canal en unos pocos puntos."
+   ]
+  },
+  {
+   "h": "Taxis acuáticos y aeropuerto",
+   "p": [
+    "Los taxis acuáticos son rápidos y caros, y convienen a grupos con equipaje. Desde el aeropuerto Marco Polo puedes tomar un autobús hasta Piazzale Roma o un servicio de barco hasta el centro. Los trenes llegan a la estación de Santa Lucia, a orillas del Gran Canal."
+   ]
+  },
+  {
+   "h": "Accesibilidad",
+   "p": [
+    "Muchos puentes tienen escalones y algunas paradas de vaporetto son complicadas con ayudas para la movilidad. Si te afecta, pregunta con antelación a tu hotel y al operador del tour por el recorrido."
+   ]
+  }
+ ],
+ "choose": [
+  "Viaja ligero de equipaje.",
+  "Descarga un mapa sin conexión.",
+  "Comprueba qué parada de vaporetto está más cerca de tu hotel."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cómo voy del aeropuerto de Venecia a la ciudad?",
+   "a": "Puedes tomar un autobús a Piazzale Roma, un servicio de barco hasta los embarcaderos de la laguna o un taxi acuático privado. Consulta los horarios vigentes."
+  },
+  {
+   "q": "¿Merece la pena un abono de vaporetto?",
+   "a": "Si vas a hacer varios trayectos en un día, sí. Para uno o dos, bastan los billetes sencillos. Consulta los precios actuales en la web oficial."
+  }
+ ]
+}

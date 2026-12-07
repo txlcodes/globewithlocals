@@ -1,0 +1,45 @@
+{
+ "slug": "venice-3-day-itinerary",
+ "title": "Venezia in 3 giorni: l'itinerario",
+ "seoTitle": "Venezia in 3 giorni: San Marco, Canal Grande, isole e quartieri tranquilli",
+ "description": "Un itinerario pratico di tre giorni a Venezia: San Marco e Palazzo Ducale, Rialto e un giro in gondola, Murano e Burano e i quartieri più quieti.",
+ "intro": [
+  "Tre giorni sono una buona durata per Venezia: bastano per le attrazioni principali, una giornata in laguna e un po' di tempo per rallentare.",
+  "Prenota per primi il Palazzo Ducale e l'eventuale gondola o tour delle isole, poi costruisci ogni giornata intorno a quegli orari."
+ ],
+ "sections": [
+  {
+   "h": "Giorno 1: San Marco e Canal Grande",
+   "p": [
+    "Inizia al mattino dal Palazzo Ducale e dalla Basilica di San Marco. Raggiungi a piedi il Ponte di Rialto e la zona del mercato per il pranzo. Nel pomeriggio percorri il Canal Grande in vaporetto oppure fai un giro in gondola al tramonto."
+   ]
+  },
+  {
+   "h": "Giorno 2: le isole",
+   "p": [
+    "Prendi un battello per Murano e assisti a una dimostrazione di vetro, poi prosegui per Burano tra case colorate e merletti. Aggiungi Torcello se vuoi chiudere la giornata in tranquillità."
+   ]
+  },
+  {
+   "h": "Giorno 3: la Venezia tranquilla",
+   "p": [
+    "Passeggia per Cannaregio e l'antico Ghetto Ebraico, oppure passa a Dorsoduro per l'Accademia e la riva delle Zattere. Chiudi con cicchetti e un bicchiere di vino in un bacaro di quartiere."
+   ]
+  }
+ ],
+ "choose": [
+  "Prenota le visite a orario prima di pianificare il resto.",
+  "Lascia una giornata senza programmi fissi.",
+  "In estate evita San Marco a mezzogiorno."
+ ],
+ "faqs": [
+  {
+   "q": "Tre giorni bastano per Venezia?",
+   "a": "Sì, per le attrazioni principali più una gita alle isole. Con due giorni, rinuncia alla terza giornata nei quartieri oppure alle isole."
+  },
+  {
+   "q": "Si può vedere Venezia in un giorno?",
+   "a": "In un giorno puoi vedere le attrazioni principali, ma di corsa. Fermarsi a dormire permette di vivere la città dopo che i turisti di giornata se ne sono andati."
+  }
+ ]
+}

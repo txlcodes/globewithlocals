@@ -28,7 +28,7 @@ export const VENICE_PAGES: AuthorityPage[] = [
     choose: ['Check the duration against your day, not just the highlights list.', 'Look at what the entry ticket includes and what is extra.', 'Prefer a stated meeting point and group size.', 'Message us if you want help matching a tour to your dates.'],
     faqs: [
       { q: 'What are the best tours in Venice?', a: 'The most booked are guided visits to St Mark\'s Basilica and the Doge\'s Palace, gondola rides on the Grand Canal, food and wine walks, and boat trips to Murano and Burano. The list on this page is ordered by review count.' },
-      { q: 'Should I book Venice tours in advance?', a: 'Yes for the Doge\'s Palace, the Basilica and sunset gondola rides, which fill up in busy months. Walking and food tours are more flexible, but popular dates still sell out.' },
+      { q: 'Should I book Venice tours in advance?', a: 'Yes for the Doge\'s Palace, the Basilica and sunset gondola rides, which are busiest in the main season. Walking and food tours are more flexible.' },
       REVIEWS_FAQ, WA_FAQ,
     ],
     terms: [], related: ['top-rated-tours-in-venice', 'best-doges-palace-tours-venice', 'best-st-marks-basilica-tours-venice', 'best-gondola-rides-venice', 'best-murano-burano-tours-venice', 'venice-3-day-itinerary', 'best-time-to-visit-venice'],
@@ -71,7 +71,7 @@ export const VENICE_PAGES: AuthorityPage[] = [
     faqs: [
       { q: 'How long does a Doge\'s Palace tour take?', a: 'Guided visits usually last between one and two hours. The tour page shows the duration of each option.' },
       { q: 'Is the Doge\'s Palace worth visiting?', a: 'For most visitors, yes. See our honest answer in the guide linked below.' },
-      { q: 'Do I need to book the Doge\'s Palace in advance?', a: 'It is wise in busy months, because the popular times sell out. Booking a time slot also saves time at the entrance.' },
+      { q: 'Do I need to book the Doge\'s Palace in advance?', a: 'It is wise in busy months, because popular times are busy. Booking a time slot also saves time at the entrance.' },
     ],
     terms: ['doge', 'ducal', 'palazzo ducale', 'bridge of sighs', 'secret itinerar', 'prisons'], related: ['best-st-marks-basilica-tours-venice', 'is-the-doges-palace-worth-it', 'best-tours-in-venice', 'venice-3-day-itinerary'],
   },
@@ -105,7 +105,7 @@ export const VENICE_PAGES: AuthorityPage[] = [
     sections: [
       { h: 'Shared or private', p: ['A shared gondola seats several people and costs less per person. A private gondola is for your own party and lets you ask the gondolier about the route. Check the tour page for how many people each option includes.'] },
       { h: 'Grand Canal or back canals', p: ['Routes on the Grand Canal show the palaces and bridges. Routes through the smaller canals are quieter and often more atmospheric. Ask which one the ride uses before you book.'] },
-      { h: 'Time of day', p: ['Sunset rides are popular and sell out first. Mornings are quieter and the water is calmer. Evening rides show the lit palazzi.'] },
+      { h: 'Time of day', p: ['Sunset rides are the most popular. Mornings are quieter and the water is calmer. Evening rides show the lit palazzi.'] },
       { h: 'Honest pros and cons', p: ['Pros: a memorable and very Venetian experience, a good photo opportunity. Cons: it is short compared with the price and can be crowded on the Grand Canal. Suits couples, families and first-time visitors. Less suited to travellers on a tight budget, who can ride the vaporetto along the Grand Canal for far less.'] },
     ],
     choose: ['Check the ride duration and the route.', 'See whether it is shared or private.', 'Book sunset slots early.', 'Confirm the departure point.'],

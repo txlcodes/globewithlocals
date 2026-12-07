@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-venice",
+ "title": "Wo in Venedig übernachten: Viertelführer",
+ "seoTitle": "Wo in Venedig übernachten: Gegenden für den ersten Besuch, Ruhe und Preis",
+ "description": "Wo in Venedig übernachten: San Marco, Dorsoduro, Cannaregio, Castello, San Polo und das Festland, mit Vor- und Nachteilen jeder Gegend.",
+ "intro": [
+  "Venedig ist in sechs Stadtteile gegliedert, die Sestieri. Jeder hat seinen eigenen Charakter, und wo Sie schlafen, bestimmt, mit wie viel Fußweg und Trubel Sie zu tun haben.",
+  "Dieser Führer beschreibt die wichtigsten Möglichkeiten, ohne ein bestimmtes Hotel zu empfehlen."
+ ],
+ "sections": [
+  {
+   "h": "San Marco",
+   "p": [
+    "Die zentralste Lage, direkt bei Dom und Palast. Praktisch, aber auch am vollsten und am teuersten."
+   ]
+  },
+  {
+   "h": "Dorsoduro und San Polo",
+   "p": [
+    "Dorsoduro bietet Museen, eine Universität und eine entspannte Uferpromenade. San Polo liegt nahe Rialto und Markt und hat viele Bars. Beide sind zentral und etwas ruhiger als San Marco."
+   ]
+  },
+  {
+   "h": "Cannaregio und Castello",
+   "p": [
+    "Cannaregio ist ein Wohnviertel nahe Bahnhof und jüdischem Ghetto mit gutem Preis-Leistungs-Verhältnis. Castello hat ruhigere Straßen östlich von San Marco und Gärten, die während der Biennale genutzt werden."
+   ]
+  },
+  {
+   "h": "Das Festland",
+   "p": [
+    "Mestre auf dem Festland ist günstiger und gut mit dem Zug angebunden, dafür fehlt die Atmosphäre einer Übernachtung in der Altstadt."
+   ]
+  }
+ ],
+ "choose": [
+  "Wägen Sie zwischen Atmosphäre und Preis ab.",
+  "Prüfen Sie, wie weit die nächste Vaporetto-Haltestelle entfernt ist.",
+  "Bedenken Sie den Weg mit Gepäck: Zu manchen Hotels führt ein Fußweg mit Stufen.",
+  "Buchen Sie für Karneval und Sommerwochenenden früh."
+ ],
+ "faqs": [
+  {
+   "q": "Welche Gegend eignet sich für den ersten Venedig-Besuch?",
+   "a": "Dorsoduro, San Polo und die ruhigeren Teile von San Marco sind beliebt, weil sie zentral und nah an den wichtigsten Sehenswürdigkeiten liegen."
+  },
+  {
+   "q": "Ist es auf dem Festland günstiger?",
+   "a": "Meist ja, doch Zug und Bus kosten Zeit. Bei einem kurzen Aufenthalt ist die Übernachtung in der Altstadt den Aufpreis wert."
+  }
+ ]
+}

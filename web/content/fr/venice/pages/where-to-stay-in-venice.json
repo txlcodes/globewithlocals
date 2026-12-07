@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-venice",
+ "title": "Où loger à Venise : le guide des quartiers",
+ "seoTitle": "Où loger à Venise : les quartiers pour une première visite, le calme et le budget",
+ "description": "Où loger à Venise : San Marco, Dorsoduro, Cannaregio, Castello, San Polo et la terre ferme, avec les avantages et inconvénients de chaque secteur.",
+ "intro": [
+  "Venise est divisée en six quartiers appelés sestieri. Chacun a son caractère, et l'endroit où vous dormez détermine la quantité de marche et de foule à affronter.",
+  "Ce guide décrit les principales options sans recommander d'hôtel en particulier."
+ ],
+ "sections": [
+  {
+   "h": "San Marco",
+   "p": [
+    "Le secteur le plus central, à côté de la basilique et du palais. Pratique, mais aussi le plus bondé et le plus cher."
+   ]
+  },
+  {
+   "h": "Dorsoduro et San Polo",
+   "p": [
+    "Dorsoduro compte des musées, une université et un front de mer décontracté. San Polo est proche du Rialto et du marché, avec de nombreux bars. Tous deux sont centraux et un peu plus calmes que San Marco."
+   ]
+  },
+  {
+   "h": "Cannaregio et Castello",
+   "p": [
+    "Cannaregio est résidentiel, proche de la gare et du Ghetto juif, avec un bon rapport qualité-prix. Castello offre des rues plus calmes à l'est de Saint-Marc et les jardins utilisés pendant la Biennale."
+   ]
+  },
+  {
+   "h": "La terre ferme",
+   "p": [
+    "Mestre, sur la terre ferme, est moins chère et bien reliée par le train, mais vous perdez l'atmosphère d'un séjour dans la vieille ville."
+   ]
+  }
+ ],
+ "choose": [
+  "Arbitrez entre atmosphère et prix.",
+  "Vérifiez la distance jusqu'à l'arrêt de vaporetto le plus proche.",
+  "Étudiez le trajet avec les bagages : certains hôtels imposent une marche avec des marches à monter.",
+  "Réservez tôt pour le Carnaval et les week-ends d'été."
+ ],
+ "faqs": [
+  {
+   "q": "Quel quartier choisir pour une première visite à Venise ?",
+   "a": "Dorsoduro, San Polo et les parties calmes de San Marco sont appréciés, car ils sont centraux et proches des grands sites."
+  },
+  {
+   "q": "Est-il moins cher de loger sur la terre ferme ?",
+   "a": "En général oui, mais le train et le bus prennent du temps. Pour un court séjour, loger dans la vieille ville vaut le surcoût."
+  }
+ ]
+}

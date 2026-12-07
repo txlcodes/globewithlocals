@@ -1,0 +1,69 @@
+{
+ "slug": "private-guided-walk-through-venice-s-historic-churches",
+ "title": "Tour privato a piedi tra le chiese storiche di Venezia",
+ "shortDescription": "Tour privato con guida autorizzata tra le chiese di Venezia, da San Zaccaria alla Salute, con campanile e altre tappe secondo la durata.",
+ "description": "Venezia ha 139 chiese, e questa passeggiata privata le restringe a quelle più significative per storia e architettura. Una guida veneziana autorizzata ti conduce tra San Marco e il centro storico circostante, spiegando l'arte, le famiglie e la vita religiosa dietro ogni edificio, nella lingua che scegli al momento della prenotazione.\n\nSi inizia da San Zaccaria, un edificio gotico raccolto dove il soffitto dipinto, le pareti e una pala di Bellini meritano uno sguardo attento, e dove la guida spiega chi è sepolto nella cripta. Da lì si raggiunge Piazza San Marco per ammirare dall'esterno il Palazzo Ducale e la Basilica di San Marco e parlare di come Chiesa e Stato fossero intrecciati nella Repubblica. Il percorso si snoda poi tra calli strette e canali, passando davanti a Santa Maria del Giglio con la sua facciata barocca, fino alla grande chiesa a cupola della Salute. Costruita nel Seicento, è nota per la pianta ottagonale e la grande cupola, e all'interno puoi ammirare la rotonda centrale e l'altare maggiore con l'immagine della Madonna della Salute.\n\nCi sono tre durate. L'opzione di 2,5 ore comprende San Zaccaria, la Salute e il meglio del centro storico. L'opzione di 3 ore aggiunge il Campanile di San Marco, la struttura più alta della città con circa 98,6 metri, con biglietti inclusi e ampie vedute sui tetti. L'opzione di 4 ore arriva a cinque attrazioni, aggiungendo Santa Maria del Giglio, con biglietti inclusi, e la Chiesa della Pietà, legata a Vivaldi.\n\nTieni presente che i biglietti per la Basilica di San Marco, il vaporetto ed eventuali aree a pagamento di San Zaccaria o della Salute non sono inclusi, e che i biglietti per il campanile o per il Giglio sono compresi solo nelle opzioni più lunghe. È prevista la cancellazione gratuita.\n\nEssendo un tour privato, la guida può adattare il ritmo al tuo gruppo, soffermarsi dove sei più interessato e saltare ciò che hai già visto. Lo scelgono famiglie, coppie e piccoli gruppi di amici, e la possibilità di scegliere la lingua è comoda per chi preferisce ascoltare la storia nella propria. Ricorda che le chiese sono luoghi di culto in attività: parla a bassa voce, copri spalle e ginocchia e metti in conto che alcuni interni possano chiudere per breve tempo durante le funzioni.",
+ "highlights": [
+  "Tour privato con guida autorizzata nella tua lingua",
+  "Visita San Zaccaria e la Basilica della Salute",
+  "L'esterno della Basilica di San Marco e del Palazzo Ducale",
+  "Le opzioni lunghe aggiungono il campanile con biglietti inclusi",
+  "L'opzione di 4 ore aggiunge Santa Maria del Giglio e la Pietà"
+ ],
+ "itinerary": [
+  {
+   "title": "San Zaccaria",
+   "description": "Si parte da questa chiesa raccolta per osservare soffitto, pareti e la pala di Bellini e ascoltare dei Dogi sepolti qui."
+  },
+  {
+   "title": "Piazza San Marco",
+   "description": "In piazza si guardano dall'esterno la Basilica di San Marco e il Palazzo Ducale mentre la guida spiega come Chiesa e Stato si sovrapponevano."
+  },
+  {
+   "title": "Santa Maria del Giglio",
+   "description": "Tra le calli si raggiunge una chiesa dalla facciata barocca; la visita all'interno fa parte dell'opzione di 4 ore."
+  },
+  {
+   "title": "Santa Maria della Salute",
+   "description": "Si conclude alla basilica a cupola per vedere la rotonda e l'altare maggiore con la Madonna della Salute."
+  }
+ ],
+ "inclusions": [
+  "Tour privato a piedi delle principali chiese di Venezia (il numero di attrazioni dipende dall'opzione scelta)",
+  "Guida autorizzata che parla la lingua selezionata",
+  "Ingresso a San Zaccaria e alla Basilica di Santa Maria della Salute (tutte le opzioni)",
+  "Biglietti per il Campanile di San Marco (solo opzioni di 3 e 4 ore)",
+  "Biglietti per Santa Maria del Giglio e ingresso alla Chiesa della Pietà (solo opzione di 4 ore)"
+ ],
+ "exclusions": [
+  "Biglietti per la Basilica di San Marco",
+  "Biglietti del vaporetto (facoltativi)",
+  "Biglietti per le aree a pagamento della chiesa di San Zaccaria (facoltativi)",
+  "Biglietti per le aree a pagamento della Basilica di Santa Maria della Salute (facoltativi)",
+  "Biglietti per il Campanile di San Marco (nell'opzione di 2,5 ore)",
+  "Biglietti per Santa Maria del Giglio e ingresso alla Chiesa della Pietà (nelle opzioni di 2,5 e 3 ore)"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "Quale durata mi conviene scegliere?",
+   "answer": "Scegli 2,5 ore per San Zaccaria e la Salute, 3 ore per aggiungere il campanile, oppure 4 ore per cinque attrazioni, comprese Santa Maria del Giglio e la Pietà."
+  },
+  {
+   "question": "È un tour privato?",
+   "answer": "Sì, è un tour a piedi privato con una guida autorizzata che parla la lingua selezionata, quindi ritmo e conversazione possono seguire i tuoi interessi."
+  },
+  {
+   "question": "L'ingresso alla Basilica di San Marco è incluso?",
+   "answer": "No, i biglietti per la Basilica di San Marco non sono inclusi; in questo percorso vedi la basilica e il Palazzo Ducale dall'esterno scoprendone la storia."
+  },
+  {
+   "question": "I biglietti del vaporetto sono compresi?",
+   "answer": "No, i biglietti del vaporetto non sono inclusi e sono facoltativi, perché gran parte del percorso si fa a piedi tra le calli e i ponti del centro storico."
+  },
+  {
+   "question": "Cosa devo indossare per visitare le chiese?",
+   "answer": "Nelle chiese di solito si richiedono spalle e ginocchia coperte: vestiti in modo sobrio, indossa scarpe comode e verifica le regole in vigore nella conferma o con la guida."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-venice",
+ "title": "Dónde alojarse en Venecia: guía por barrios",
+ "seoTitle": "Dónde alojarse en Venecia: zonas para primera visita, tranquilidad y buen precio",
+ "description": "Dónde alojarse en Venecia: San Marco, Dorsoduro, Cannaregio, Castello, San Polo y tierra firme, con los pros y contras de cada zona.",
+ "intro": [
+  "Venecia se divide en seis distritos llamados sestieri. Cada uno tiene un ambiente distinto, y el lugar donde duermas influye en cuánto tendrás que caminar y cuánta gente encontrarás.",
+  "Esta guía describe las principales opciones sin recomendar ningún hotel concreto."
+ ],
+ "sections": [
+  {
+   "h": "San Marco",
+   "p": [
+    "La zona más céntrica, junto a la basílica y el palacio. Es cómoda y también la más abarrotada y la más cara."
+   ]
+  },
+  {
+   "h": "Dorsoduro y San Polo",
+   "p": [
+    "Dorsoduro tiene museos, universidad y un relajado paseo junto al agua. San Polo está cerca de Rialto y del mercado, con muchos bares. Ambos son céntricos y algo más tranquilos que San Marco."
+   ]
+  },
+  {
+   "h": "Cannaregio y Castello",
+   "p": [
+    "Cannaregio es residencial, está cerca de la estación y del Gueto judío y ofrece una buena relación calidad-precio. Castello tiene calles más tranquilas al este de San Marcos y los jardines que se usan durante la Bienal."
+   ]
+  },
+  {
+   "h": "Tierra firme",
+   "p": [
+    "Mestre, en tierra firme, es más económico y está bien comunicado en tren, pero pierdes el ambiente de dormir en la ciudad antigua."
+   ]
+  }
+ ],
+ "choose": [
+  "Decide entre ambiente y precio.",
+  "Comprueba a qué distancia está la parada de vaporetto más cercana.",
+  "Piensa en el trayecto con equipaje: para llegar a algunos hoteles hay que caminar y salvar escalones.",
+  "Reserva pronto para el Carnaval y los fines de semana de verano."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuál es la mejor zona de Venecia para alojarse la primera vez?",
+   "a": "Dorsoduro, San Polo y las partes más tranquilas de San Marco son muy populares porque son céntricas y están cerca de los principales lugares de interés."
+  },
+  {
+   "q": "¿Es más económico alojarse en tierra firme?",
+   "a": "Normalmente sí, pero el tren y el autobús llevan tiempo. Para una estancia corta, dormir en la ciudad antigua compensa el coste adicional."
+  }
+ ]
+}

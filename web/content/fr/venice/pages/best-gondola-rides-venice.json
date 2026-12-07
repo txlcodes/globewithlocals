@@ -1,0 +1,56 @@
+{
+ "slug": "best-gondola-rides-venice",
+ "title": "Les meilleures balades en gondole à Venise",
+ "seoTitle": "Gondole à Venise : balades partagées, privées et au coucher du soleil sur le Grand Canal",
+ "description": "Balades en gondole à Venise : formules partagées et privées, Grand Canal et petits canaux paisibles, sérénades et conseils pour choisir.",
+ "intro": [
+  "La gondole est la façon la plus traditionnelle de découvrir les canaux, et elle vous mène dans des voies étroites où aucun autre bateau ne peut entrer. Les balades sont courtes : ce qui compte, c'est l'itinéraire et l'heure.",
+  "Sur cette page, vous trouverez des balades partagées, des balades privées et des formules qui ajoutent une promenade, un musée ou une sérénade."
+ ],
+ "sections": [
+  {
+   "h": "Partagée ou privée",
+   "p": [
+    "Une gondole partagée accueille plusieurs personnes et revient moins cher par personne. Une gondole privée est réservée à vos proches et permet d'interroger le gondolier sur l'itinéraire. Vérifiez sur la page de la visite le nombre de personnes prévu pour chaque option."
+   ]
+  },
+  {
+   "h": "Grand Canal ou petits canaux",
+   "p": [
+    "Les parcours sur le Grand Canal montrent les palais et les ponts. Ceux par les petits canaux sont plus calmes et souvent plus évocateurs. Demandez lequel la balade emprunte avant de réserver."
+   ]
+  },
+  {
+   "h": "L'heure de la journée",
+   "p": [
+    "Les balades au coucher du soleil sont les plus prisées. Les matinées sont plus calmes et l'eau plus lisse. Les balades du soir montrent les palais illuminés."
+   ]
+  },
+  {
+   "h": "Avantages et inconvénients, en toute franchise",
+   "p": [
+    "Avantages : une expérience mémorable et très vénitienne, une belle occasion de photos. Inconvénients : elle est courte au regard du prix et le Grand Canal peut être encombré. Convient aux couples, aux familles et à une première visite. Moins adaptée aux petits budgets, qui peuvent parcourir le Grand Canal en vaporetto pour bien moins cher."
+   ]
+  }
+ ],
+ "choose": [
+  "Vérifiez la durée de la balade et l'itinéraire.",
+  "Regardez si elle est partagée ou privée.",
+  "Réservez tôt les créneaux au coucher du soleil.",
+  "Confirmez le point de départ."
+ ],
+ "faqs": [
+  {
+   "q": "Combien de temps dure une balade en gondole à Venise ?",
+   "a": "Une balade standard dure environ une demi-heure. La page de la visite indique la durée de chaque option."
+  },
+  {
+   "q": "Combien de personnes tiennent dans une gondole ?",
+   "a": "Les gondoles accueillent jusqu'à six passagers environ. Les balades privées sont facturées par gondole, les balades partagées par personne. Vérifiez chaque option."
+  },
+  {
+   "q": "Une balade en gondole vaut-elle la peine ?",
+   "a": "Pour la plupart de ceux qui découvrent Venise, oui, si l'itinéraire évite les canaux les plus fréquentés. Voyez le guide en toute franchise en lien ci-dessous."
+  }
+ ]
+}

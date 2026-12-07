@@ -1,0 +1,69 @@
+{
+ "slug": "private-lagoon-cruise-sunset-giudecca-arsenale",
+ "title": "Crucero privado al atardecer por la laguna, de Giudecca al Arsenal",
+ "shortDescription": "Crucero privado de dos horas al atardecer en barco tradicional por Giudecca, San Giorgio, San Marcos, el Lido y el Arsenal, con copa de vino y explicaciones.",
+ "description": "Este crucero privado de dos horas muestra Venecia desde el agua mientras la luz de la tarde se suaviza. Viajas a bordo de un cómodo barco con un patrón y un asistente que comparte historias y datos sobre los lugares que vais dejando atrás, de modo que el paseo es relajado sin dejar de ser instructivo.\n\nTú eliges el punto de partida, lo que permite encajar fácilmente la salida con tu hotel o tus planes para la noche. El primer tramo se dirige a Giudecca, una isla donde la arquitectura antigua convive con la actividad portuaria. Después pasas por San Giorgio Maggiore, cuya iglesia renacentista de Andrea Palladio se alza cerca de la entrada de la laguna y enmarca una bonita vista de la ciudad, por lo que es un rincón favorito de los fotógrafos cuando el sol baja.\n\nLa ruta continúa junto a San Marcos, donde podrás admirar la basílica, el campanile y el Palacio Ducal muy cerca del agua. Luego el barco sigue hasta San Servolo y después hasta el pequeño y tranquilo islote de Armena, que gusta a quienes disfrutan de la fauna y los paisajes abiertos. Desde allí se llega al Lido, con sus playas y elegantes edificios, antes de regresar pasando por los antiguos astilleros del Arsenal y los Bacini, que reflejan la larga tradición marinera de Venecia.\n\nCada pasajero recibe una copa de vino selecto durante el crucero, y el asistente añade anécdotas sobre los lugares que se van viendo. El recorrido termina en Fondamente Nove. Las entradas a museos o atracciones en tierra no están incluidas, pero nada en este itinerario te obliga a desembarcar. Como el barco es solo para tu grupo, puedes preguntar a la tripulación sobre horarios, paradas para fotos o cualquier cosa que quieras ver más de cerca, y te ayudarán cuando las condiciones lo permitan. Lleva una chaqueta ligera, ya que en el agua puede refrescar cuando se pone el sol.",
+ "highlights": [
+  "Paisajes a la hora dorada desde Giudecca hasta San Marcos y el Lido",
+  "Barco privado con patrón y un asistente que cuenta historias",
+  "Salida desde el punto que tú elijas",
+  "Copa de vino selecto para cada pasajero",
+  "Paso por el Arsenal y los astilleros históricos",
+  "Tranquilo paso por el islote de Armena"
+ ],
+ "itinerary": [
+  {
+   "title": "Giudecca",
+   "description": "Parte desde el punto que hayas elegido y navega hasta la isla que mezcla edificios antiguos con actividad portuaria."
+  },
+  {
+   "title": "San Giorgio Maggiore y San Marcos",
+   "description": "Pasa por la iglesia de Palladio y contempla después la basílica, el campanile y el Palacio Ducal desde el agua."
+  },
+  {
+   "title": "San Servolo, Armena y el Lido",
+   "description": "Continúa hasta la isla de San Servolo y el pequeño islote de Armena, rico en naturaleza, y llega después al Lido con sus playas."
+  },
+  {
+   "title": "Arsenal y Bacini",
+   "description": "Regresa pasando por los astilleros históricos que narran el pasado marítimo de Venecia y termina en Fondamente Nove."
+  }
+ ],
+ "inclusions": [
+  "Crucero dirigido por un patrón experimentado (Nicola)",
+  "Asistencia y comentarios culturales a cargo de Pietro",
+  "Itinerario personalizable con salida desde el punto que elija el cliente",
+  "Paso por Giudecca, San Giorgio, San Marcos, San Servolo, Armena, el Lido, el Arsenal y los Bacini",
+  "Copa de vino selecto para cada pasajero",
+  "Barco cómodo y seguro",
+  "Explicaciones y curiosidades sobre los lugares visitados durante todo el recorrido",
+  "Regreso y desembarco en Fondamenta Nuova",
+  "Experiencia exclusiva y relajante al atardecer"
+ ],
+ "exclusions": [
+  "Entradas a museos o atracciones en tierra"
+ ],
+ "meetingPoint": "Comienza en el punto que elijas; el crucero termina en Fondamente Nove.",
+ "faqs": [
+  {
+   "question": "¿Cuánto dura el crucero al atardecer?",
+   "answer": "El crucero dura unas dos horas desde la salida hasta el desembarco y recorre las principales zonas ribereñas e islas de la ruta antes de terminar en Fondamente Nove."
+  },
+  {
+   "question": "¿Desde dónde sale el barco?",
+   "answer": "Tú eliges el punto de salida, así que acuérdalo con el operador después de reservar. El recorrido termina en Fondamente Nove, algo que conviene recordar al planear la noche."
+  },
+  {
+   "question": "¿Es un crucero privado?",
+   "answer": "Sí, es un crucero privado al atardecer, así que el barco es solo para tu grupo, con un patrón y un asistente que cuenta historias sobre los lugares del recorrido."
+  },
+  {
+   "question": "¿Está incluido el vino?",
+   "answer": "Cada pasajero recibe una copa de vino selecto durante el crucero. Avisa antes a la tripulación si alguien de tu grupo no bebe alcohol para que puedan preverlo."
+  },
+  {
+   "question": "¿Están incluidas las entradas a museos?",
+   "answer": "No, las entradas a museos o atracciones en tierra no están incluidas, aunque la ruta es por agua y no requiere entrar en ninguno de esos lugares."
+  }
+ ]
+}

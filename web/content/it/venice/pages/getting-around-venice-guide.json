@@ -1,0 +1,51 @@
+{
+ "slug": "getting-around-venice-guide",
+ "title": "Come muoversi a Venezia",
+ "seoTitle": "Come muoversi a Venezia: a piedi, vaporetto, taxi acquei e aeroporto",
+ "description": "Come spostarsi a Venezia: a piedi, con il vaporetto, i taxi acquei e i traghetti, e come arrivare dall'aeroporto e dalla stazione.",
+ "intro": [
+  "Nel centro storico non ci sono automobili, quindi ci si muove a piedi o in barca. Il sistema è semplice una volta capite le basi.",
+  "Questa guida illustra le opzioni principali senza indicare le tariffe, che cambiano."
+ ],
+ "sections": [
+  {
+   "h": "A piedi",
+   "p": [
+    "Camminare è il modo principale di spostarsi, e il centro storico è compatto. Aspettati molti ponti e gradini, quindi bagagli e passeggini sono un problema."
+   ]
+  },
+  {
+   "h": "Vaporetto e traghetto",
+   "p": [
+    "Il vaporetto è il mezzo pubblico su acqua. La linea 1 ferma lungo tutto il Canal Grande ed è anche un modo economico per vederlo. I traghetti sono semplici gondole che attraversano il Canal Grande in pochi punti."
+   ]
+  },
+  {
+   "h": "Taxi acquei e aeroporto",
+   "p": [
+    "I taxi acquei sono veloci e costosi, adatti a gruppi con bagagli. Dall'aeroporto Marco Polo puoi prendere un autobus per Piazzale Roma o un servizio in barca per il centro. I treni arrivano alla stazione di Santa Lucia, affacciata sul Canal Grande."
+   ]
+  },
+  {
+   "h": "Accessibilità",
+   "p": [
+    "Molti ponti hanno gradini e alcune fermate del vaporetto sono difficili con ausili per la mobilità. Se per te è importante, chiedi in anticipo informazioni sul percorso all'hotel e all'operatore del tour."
+   ]
+  }
+ ],
+ "choose": [
+  "Viaggia leggero.",
+  "Scarica una mappa offline.",
+  "Controlla qual è la fermata del vaporetto più vicina al tuo hotel."
+ ],
+ "faqs": [
+  {
+   "q": "Come si arriva dall'aeroporto di Venezia in città?",
+   "a": "Puoi prendere un autobus per Piazzale Roma, un servizio in barca per gli approdi in laguna o un taxi acqueo privato. Controlla gli orari aggiornati."
+  },
+  {
+   "q": "Conviene l'abbonamento del vaporetto?",
+   "a": "Se prevedi più corse in un giorno sì. Per una o due corse bastano i biglietti singoli. Controlla i prezzi attuali sul sito ufficiale."
+  }
+ ]
+}

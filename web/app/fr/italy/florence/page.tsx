@@ -1,8 +1,8 @@
 import { HubView, hubMetadata } from '@/components/LangPages';
 
 export const dynamic = 'force-dynamic';
-export const metadata = hubMetadata('fr');
+export const metadata = hubMetadata('fr', 'florence');
 
 export default function Page() {
-  return <HubView lang="fr" />;
+  return <HubView lang="fr" city="florence" />;
 }

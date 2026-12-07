@@ -1,6 +1,6 @@
-import type { Lang } from './i18nTours';
+import type { City, Lang } from './i18nTours';
 
-export const UI: Record<Lang, Record<string, string>> = {
+const UI: Record<Lang, Record<string, string>> = {
   fr: { locale: 'fr-FR', og: 'fr_FR', name: 'français', read: 'Lire en français', hubLink: 'Visites à Florence',
     hubTitle: 'Meilleures visites à Florence : billets, visites guidées et excursions', hubH1: 'Les meilleures visites à Florence',
     hubDesc: 'Les visites de Florence les plus commentées : galerie de l’Académie, Offices, Duomo, Chianti et excursions, avec les prix à jour.',
@@ -26,3 +26,17 @@ export const UI: Record<Lang, Record<string, string>> = {
     guides: 'Guide di Firenze', rating: 'Voto {r} su 5 ({n} recensioni su un’altra piattaforma)', from: 'Da {p} US$', perPerson: 'a persona', duration: 'Durata', book: 'Controlla la disponibilità e prenota', bookNote: 'La prenotazione avviene sulla pagina in inglese.',
     description: 'Descrizione', highlights: 'Punti salienti', itinerary: 'Itinerario', included: 'Incluso', excluded: 'Non incluso', meeting: 'Punto d’incontro', faq: 'Domande frequenti', choose: 'Come scegliere', tours: 'Tour', whatsapp: 'Scrivici su WhatsApp' },
 };
+
+// City wording that replaces the Florence defaults above.
+const VENICE: Record<Lang, Record<string, string>> = {
+  fr: { hubLink: 'Visites à Venise', hubTitle: 'Meilleures visites à Venise : billets, visites guidées et excursions', hubH1: 'Les meilleures visites à Venise', guides: 'Guides de Venise',
+    hubDesc: 'Les visites de Venise les plus commentées : palais des Doges, basilique Saint-Marc, gondoles, Murano, Burano et excursions, avec les prix à jour.' },
+  de: { hubLink: 'Touren in Venedig', hubTitle: 'Die besten Touren in Venedig: Tickets, Führungen und Ausflüge', hubH1: 'Die besten Touren in Venedig', guides: 'Venedig-Ratgeber',
+    hubDesc: 'Die meistbewerteten Touren in Venedig: Dogenpalast, Markusdom, Gondeln, Murano, Burano und Tagesausflüge, mit aktuellen Preisen.' },
+  es: { hubLink: 'Tours en Venecia', hubTitle: 'Los mejores tours en Venecia: entradas, visitas guiadas y excursiones', hubH1: 'Los mejores tours en Venecia', guides: 'Guías de Venecia',
+    hubDesc: 'Los tours de Venecia con más opiniones: Palacio Ducal, Basílica de San Marcos, góndolas, Murano, Burano y excursiones, con precios actualizados.' },
+  it: { hubLink: 'Tour a Venezia', hubTitle: 'I migliori tour a Venezia: biglietti, visite guidate ed escursioni', hubH1: 'I migliori tour a Venezia', guides: 'Guide di Venezia',
+    hubDesc: 'I tour di Venezia con più recensioni: Palazzo Ducale, Basilica di San Marco, gondole, Murano, Burano ed escursioni, con prezzi aggiornati.' },
+};
+
+export const ui = (l: Lang, city: City = 'florence'): Record<string, string> => (city === 'venice' ? { ...UI[l], ...VENICE[l] } : UI[l]);

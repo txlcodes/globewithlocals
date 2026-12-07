@@ -1,0 +1,82 @@
+{
+ "slug": "private-venice-walk-from-piazzale-roma-with-gondola-ride",
+ "title": "Visite privée depuis Piazzale Roma avec balade en gondole",
+ "shortDescription": "2 h 30 en privé avec un guide vénitien agréé : San Polo, marché et pont du Rialto, 30 minutes en gondole et fin près de la place Saint-Marc.",
+ "description": "Cette visite privée, menée par un guide local agréé, associe une promenade dans des quartiers paisibles à une balade en gondole : vous voyez à la fois les monuments célèbres et la vie quotidienne qui les entoure. Entièrement personnalisable selon votre rythme et vos envies, elle convient aussi bien à une première découverte qu'à un retour à Venise.\n\nLa promenade part de Piazzale Roma, où vous quittez le monde moderne pour entrer dans San Polo, un quartier très ancien et plein d'atmosphère. Vous suivez d'étroites calli et franchissez de vieux ponts de pierre tandis que le guide décrit la vie de tous les jours, des marchands des siècles passés aux habitants qui font vivre les traditions vénitiennes. Si vous aimez l'art, le parcours peut inclure la basilique des Frari, église gothique ornée de retables de Titien et de sculptures de Donatello, mais son billet d'entrée n'est pas compris dans le prix.\n\nL'itinéraire gagne ensuite le Rialto et traverse le marché aux poissons historique, où les Vénitiens achètent les produits de la lagune depuis près de mille ans. En franchissant le pont du Rialto, vous profitez d'une large vue sur le Grand Canal. Vient alors la gondole : vous vous installez dans une gondole privée pour environ une demi-heure sur de calmes canaux intérieurs, bien à l'écart des voies animées, et admirez les palais au ras de l'eau, comme le faisaient les familles nobles.\n\nLa visite se termine place Saint-Marc. Votre guide y raconte, en anglais, l'histoire de la basilique, du campanile, de la tour de l'Horloge, des deux colonnes, de la façade du palais des Doges et du pont des Soupirs, le tout vu de l'extérieur.\n\nLe prix couvre le guide et la balade en gondole. La nourriture et les boissons, les billets, les dépenses personnelles, le transport et l'audioguide ne sont pas inclus. L'annulation gratuite s'applique.\n\nLa visite étant personnalisable, dites à votre guide dès le départ si vous préférez davantage d'art, d'histoire ou de gastronomie et de vie des marchés, et le parcours s'orientera en ce sens. Le rythme est doux, avec des pauses sur les ponts et les places, et la partie à pied comporte des marches : les bonnes chaussures comptent. Si la basilique des Frari vous tente, vérifiez ses horaires et achetez le billet séparé le jour même ou demandez à votre guide comment faire.",
+ "highlights": [
+  "Promenade privée avec un guide vénitien agréé",
+  "San Polo et le marché aux poissons du Rialto",
+  "Le pont du Rialto et ses vues sur le Grand Canal",
+  "30 minutes en gondole privée sur les canaux intérieurs",
+  "Final commenté place Saint-Marc",
+  "Arrêt facultatif à la basilique des Frari"
+ ],
+ "itinerary": [
+  {
+   "title": "Piazzale Roma et San Polo",
+   "description": "Partez à pied dans San Polo, franchissez de petits ponts et découvrez la vie quotidienne vénitienne."
+  },
+  {
+   "title": "Basilique des Frari (facultatif)",
+   "description": "Visitez si vous le souhaitez l'église gothique connue pour les œuvres de Titien et de Donatello ; le billet est à payer séparément."
+  },
+  {
+   "title": "Marché et pont du Rialto",
+   "description": "Longez le marché aux poissons historique et franchissez le pont pour une vue sur le Grand Canal."
+  },
+  {
+   "title": "Balade en gondole",
+   "description": "Glissez environ 30 minutes sur de calmes canaux intérieurs en gondole privée."
+  },
+  {
+   "title": "Place Saint-Marc",
+   "description": "Terminez sur la place avec des explications sur la basilique, le campanile, la tour de l'Horloge, la façade du palais des Doges et le pont des Soupirs."
+  }
+ ],
+ "inclusions": [
+  "Guide local",
+  "Balade en gondole",
+  "Explications en anglais",
+  "Pont du Rialto",
+  "Marché du Rialto / marché aux poissons",
+  "Balade en gondole de 30 minutes",
+  "Panorama de la place Saint-Marc",
+  "Extérieur du campanile",
+  "Extérieur de la basilique Saint-Marc",
+  "Extérieur du palais des Doges",
+  "Extérieur du pont des Soupirs",
+  "Extérieur de la tour de l'Horloge",
+  "Visite facultative de la basilique des Frari"
+ ],
+ "exclusions": [
+  "Nourriture et boissons",
+  "Billets",
+  "Dépenses personnelles",
+  "Transport",
+  "Audioguide",
+  "Billet de la basilique des Frari"
+ ],
+ "meetingPoint": "Piazzale Roma, Venise",
+ "faqs": [
+  {
+   "question": "Où commence la visite ?",
+   "answer": "La promenade part de Piazzale Roma, le pôle de transport à l'entrée du centre historique : vérifiez le lieu de rendez-vous exact dans votre réservation avant le jour J."
+  },
+  {
+   "question": "Combien de temps dure la balade en gondole ?",
+   "answer": "Environ 30 minutes, dans une gondole privée le long de calmes canaux intérieurs, à l'écart des voies principales plus fréquentées de Venise."
+  },
+  {
+   "question": "La visite est-elle privée ?",
+   "answer": "Oui, l'expérience est présentée comme privée et personnalisable : votre guide peut adapter le rythme et le contenu de ses commentaires à vos centres d'intérêt."
+  },
+  {
+   "question": "Le billet de la basilique des Frari est-il inclus ?",
+   "answer": "Non, la visite de la basilique des Frari est facultative et son billet d'entrée n'est pas compris : vous le payez séparément si vous décidez d'y aller."
+  },
+  {
+   "question": "Entre-t-on dans la basilique Saint-Marc ou le palais des Doges ?",
+   "answer": "Non, les monuments autour de la place Saint-Marc sont vus de l'extérieur avec les commentaires du guide, et les billets pour les visites intérieures ne sont pas inclus."
+  }
+ ]
+}

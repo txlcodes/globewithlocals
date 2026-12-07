@@ -1,0 +1,51 @@
+{
+ "slug": "getting-around-venice-guide",
+ "title": "Se déplacer à Venise",
+ "seoTitle": "Se déplacer à Venise : à pied, vaporetto, taxis-bateaux et transferts aéroport",
+ "description": "Comment se déplacer à Venise : à pied, en vaporetto, en taxi-bateau et en traghetto, et comment venir de l'aéroport et de la gare.",
+ "intro": [
+  "Il n'y a pas de voitures dans le centre historique : on se déplace à pied ou en bateau. Le système est simple une fois les bases connues.",
+  "Ce guide présente les principales options sans indiquer de tarifs, qui changent."
+ ],
+ "sections": [
+  {
+   "h": "À pied",
+   "p": [
+    "La marche est le principal moyen de déplacement, et le centre historique est compact. Attendez-vous à de nombreux ponts et marches : bagages et poussettes compliquent les choses."
+   ]
+  },
+  {
+   "h": "Vaporetto et traghetto",
+   "p": [
+    "Le vaporetto est le bus d'eau public. La ligne 1 dessert tout le Grand Canal et constitue aussi une façon économique de le découvrir. Les traghetti sont des gondoles toutes simples qui traversent le Grand Canal en quelques points."
+   ]
+  },
+  {
+   "h": "Taxis-bateaux et aéroport",
+   "p": [
+    "Les taxis-bateaux sont rapides et chers, et conviennent aux groupes avec bagages. Depuis l'aéroport Marco Polo, vous pouvez prendre un bus jusqu'à Piazzale Roma ou une navette maritime vers le centre. Les trains arrivent à la gare Santa Lucia, au bord du Grand Canal."
+   ]
+  },
+  {
+   "h": "Accessibilité",
+   "p": [
+    "De nombreux ponts ont des marches, et certains arrêts de vaporetto sont délicats avec une aide à la mobilité. Si cela compte pour vous, interrogez à l'avance votre hôtel et l'organisateur de la visite sur l'itinéraire."
+   ]
+  }
+ ],
+ "choose": [
+  "Voyagez léger.",
+  "Téléchargez une carte hors ligne.",
+  "Repérez l'arrêt de vaporetto le plus proche de votre hôtel."
+ ],
+ "faqs": [
+  {
+   "q": "Comment aller de l'aéroport de Venise à la ville ?",
+   "a": "Vous pouvez prendre un bus jusqu'à Piazzale Roma, une navette maritime vers les embarcadères de la lagune ou un taxi-bateau privé. Vérifiez les horaires en vigueur."
+  },
+  {
+   "q": "Un pass vaporetto vaut-il la peine ?",
+   "a": "Si vous prévoyez plusieurs trajets dans la journée, oui. Pour un ou deux trajets, les billets à l'unité suffisent. Vérifiez les prix actuels sur le site officiel."
+  }
+ ]
+}

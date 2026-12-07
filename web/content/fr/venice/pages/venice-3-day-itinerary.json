@@ -1,0 +1,45 @@
+{
+ "slug": "venice-3-day-itinerary",
+ "title": "Venise en 3 jours : itinéraire",
+ "seoTitle": "Venise en 3 jours : Saint-Marc, Grand Canal, îles et quartiers paisibles",
+ "description": "Un itinéraire pratique de trois jours à Venise : Saint-Marc et le palais des Doges, le Rialto et la gondole, Murano et Burano, et les quartiers calmes.",
+ "intro": [
+  "Trois jours, c'est une bonne durée pour Venise : de quoi voir les grands sites, passer une journée sur la lagune et prendre le temps de ralentir.",
+  "Réservez d'abord le palais des Doges et toute gondole ou excursion vers les îles, puis construisez chaque journée autour de ces horaires."
+ ],
+ "sections": [
+  {
+   "h": "Jour 1 : Saint-Marc et le Grand Canal",
+   "p": [
+    "Commencez le matin par le palais des Doges et la basilique Saint-Marc. Gagnez à pied le pont du Rialto et le quartier du marché pour déjeuner. L'après-midi, parcourez le Grand Canal en vaporetto, ou prenez une gondole au coucher du soleil."
+   ]
+  },
+  {
+   "h": "Jour 2 : les îles",
+   "p": [
+    "Prenez un bateau pour Murano et sa démonstration de verre, puis poursuivez vers Burano pour ses maisons colorées et sa dentelle. Ajoutez Torcello pour finir la journée au calme."
+   ]
+  },
+  {
+   "h": "Jour 3 : la Venise tranquille",
+   "p": [
+    "Promenez-vous dans Cannaregio et l'ancien Ghetto juif, ou traversez vers Dorsoduro pour l'Accademia et le quai des Zattere. Terminez par des cicchetti et un verre de vin dans un bar de quartier."
+   ]
+  }
+ ],
+ "choose": [
+  "Réservez les visites à horaire fixe avant de planifier le reste.",
+  "Gardez une journée sans programme arrêté.",
+  "En été, évitez Saint-Marc à la mi-journée."
+ ],
+ "faqs": [
+  {
+   "q": "Trois jours suffisent-ils pour Venise ?",
+   "a": "Oui pour les grands sites et une excursion vers les îles. Avec deux jours, supprimez la troisième journée de quartiers ou les îles."
+  },
+  {
+   "q": "Peut-on voir Venise en un jour ?",
+   "a": "On peut voir les grands sites en une journée, mais au pas de course. Dormir sur place permet de découvrir la ville après le départ des visiteurs à la journée."
+  }
+ ]
+}

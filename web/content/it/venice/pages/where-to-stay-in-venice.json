@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-venice",
+ "title": "Dove dormire a Venezia: guida ai quartieri",
+ "seoTitle": "Dove dormire a Venezia: zone per la prima visita, quiete e convenienza",
+ "description": "Dove alloggiare a Venezia: San Marco, Dorsoduro, Cannaregio, Castello, San Polo e la terraferma, con pro e contro di ogni zona.",
+ "intro": [
+  "Venezia è divisa in sei zone chiamate sestieri. Ognuna ha un carattere diverso, e dove dormi influisce su quanto camminerai e su quanta folla incontrerai.",
+  "Questa guida descrive le opzioni principali senza consigliare un hotel in particolare."
+ ],
+ "sections": [
+  {
+   "h": "San Marco",
+   "p": [
+    "La zona più centrale, accanto alla basilica e al palazzo. È comoda, ma anche la più affollata e la più cara."
+   ]
+  },
+  {
+   "h": "Dorsoduro e San Polo",
+   "p": [
+    "Dorsoduro ha musei, un'università e una riva rilassata. San Polo è vicino a Rialto e al mercato, con molti locali. Entrambi sono centrali e un po' più calmi di San Marco."
+   ]
+  },
+  {
+   "h": "Cannaregio e Castello",
+   "p": [
+    "Cannaregio è residenziale, vicino alla stazione e al Ghetto Ebraico, e ha un buon rapporto qualità-prezzo. Castello ha calli più tranquille a est di San Marco e i giardini usati per la Biennale."
+   ]
+  },
+  {
+   "h": "La terraferma",
+   "p": [
+    "Mestre, sulla terraferma, costa meno ed è ben collegata in treno, ma si perde l'atmosfera di un soggiorno nel centro storico."
+   ]
+  }
+ ],
+ "choose": [
+  "Decidi tra atmosfera e prezzo.",
+  "Controlla quanto dista la fermata del vaporetto più vicina.",
+  "Studia il percorso con i bagagli: per alcuni hotel si cammina tra i gradini.",
+  "Prenota presto per il Carnevale e i fine settimana estivi."
+ ],
+ "faqs": [
+  {
+   "q": "Qual è la zona migliore per chi va a Venezia la prima volta?",
+   "a": "Dorsoduro, San Polo e le parti più tranquille di San Marco sono molto scelte, perché centrali e vicine alle attrazioni principali."
+  },
+  {
+   "q": "Si risparmia dormendo in terraferma?",
+   "a": "Di solito sì, ma treno e autobus richiedono tempo. Per un soggiorno breve, dormire nel centro storico vale la spesa in più."
+  }
+ ]
+}
