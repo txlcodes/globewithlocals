@@ -1,0 +1,74 @@
+{
+ "slug": "private-transfer-fiumicino-rome-civitavecchia",
+ "title": "Transfer privato tra aeroporto di Fiumicino, Roma e Civitavecchia",
+ "shortDescription": "Corsa privata tra Fiumicino e il centro di Roma o il porto di Civitavecchia, per 1-14 passeggeri, con un'ora di attesa agli arrivi.",
+ "description": "Arrivare in Italia dopo un lungo volo è più semplice se c'è qualcuno ad aspettarti. Questo transfer privato collega l'aeroporto di Fiumicino con il centro di Roma o il porto crocieristico di Civitavecchia, ed è prenotabile in entrambe le direzioni da viaggiatori singoli, coppie, famiglie e gruppi fino a quattordici persone.\n\nPer gli arrivi in aeroporto l'autista ti aspetta nell'area arrivi e sono inclusi sessanta minuti di attesa, così controllo passaporti e ritiro bagagli non diventano un problema. Scegli una fascia oraria che lasci spazio a queste formalità e, se il tuo volo è nazionale, indica invece l'orario di atterraggio previsto. Per le corse che partono da un hotel a Roma o Civitavecchia, l'orario selezionato è quello in cui desideri essere prelevato, e in hotel sono consentiti quindici minuti di attesa.\n\nIl veicolo è scelto in base al gruppo e ai bagagli. Da uno a tre passeggeri viaggiano in berlina, quattro in SUV, cinque in monovolume, da sei a otto in minibus e da nove a quattordici in un minibus più grande, ciascuno con spazio per una valigia standard da 22 pollici a persona. Tutti i veicoli hanno l'aria condizionata, e spese e tasse sono comprese.\n\nIl prezzo standard vale per il centro di Roma e Civitavecchia. Se il tuo indirizzo è fuori da queste aree, si applica un supplemento in base alla posizione esatta. Lascia un numero WhatsApp e i dati del volo o dell'hotel, così l'autista può confermare il punto d'incontro preciso. Il traffico di Roma può essere intenso, quindi scegli l'orario con un certo margine.",
+ "highlights": [
+  "Corsa privata senza altri passeggeri",
+  "Veicoli da uno a quattordici viaggiatori",
+  "Un'ora di attesa inclusa per i prelievi in aeroporto",
+  "Centro di Roma e porto di Civitavecchia",
+  "Veicolo climatizzato, spese e tasse comprese",
+  "L'autista si coordina su WhatsApp prima dell'arrivo"
+ ],
+ "itinerary": [
+  {
+   "title": "Verifica il punto d'incontro",
+   "description": "Lasci un numero WhatsApp e i dati del volo o dell'hotel, così l'autista può confermare il punto d'incontro preciso prima del viaggio."
+  },
+  {
+   "title": "Arrivo in aeroporto",
+   "description": "L'autista ti aspetta nell'area arrivi di Fiumicino, con sessanta minuti di attesa inclusi per affrontare con calma controllo passaporti e ritiro bagagli."
+  },
+  {
+   "title": "Incontro in hotel",
+   "description": "Per le corse che partono da un hotel a Roma o Civitavecchia, l'autista ti preleva all'orario scelto, con quindici minuti di attesa consentiti."
+  },
+  {
+   "title": "Il veicolo adatto",
+   "description": "Viaggi in un veicolo climatizzato dimensionato sul tuo gruppo, dalla berlina per uno-tre passeggeri al minibus grande per nove-quattordici."
+  },
+  {
+   "title": "Arrivo a destinazione",
+   "description": "Raggiungi il centro di Roma o il porto crocieristico di Civitavecchia. Spese e tasse sono comprese, ma per indirizzi fuori da queste aree c'è un supplemento."
+  }
+ ],
+ "inclusions": [
+  "Veicolo privato climatizzato",
+  "Trasporto privato",
+  "Tutte le spese e le tasse",
+  "60 minuti di attesa in aeroporto",
+  "15 minuti di attesa in hotel quando si sceglie questa opzione",
+  "Veicolo in base al gruppo: berlina, SUV, monovolume o minibus"
+ ],
+ "exclusions": [
+  "Prelievi fuori dal centro di Roma o da Civitavecchia",
+  "Attesa aggiuntiva",
+  "Servizio di accoglienza con cartello",
+  "Supplemento per il passaggio a un veicolo più grande se i bagagli superano la capienza",
+  "Arrivi fuori dal centro di Roma, da Civitavecchia o dall'aeroporto"
+ ],
+ "meetingPoint": "Area arrivi di Fiumicino oppure il tuo hotel a Roma o Civitavecchia, confermato in anticipo dall'autista",
+ "faqs": [
+  {
+   "question": "Quanta attesa è inclusa in aeroporto?",
+   "answer": "La prenotazione include sessanta minuti di attesa dall'atterraggio, un margine comodo per immigrazione, dogana e ritiro bagagli al terminal."
+  },
+  {
+   "question": "Quante persone possono viaggiare insieme?",
+   "answer": "I veicoli vanno dalla berlina per un massimo di tre persone ai minibus più grandi fino a quattordici, con spazio per circa una valigia standard a passeggero."
+  },
+  {
+   "question": "E se il mio hotel è fuori dal centro?",
+   "answer": "Le tariffe standard valgono solo per il centro di Roma e Civitavecchia. Per altri indirizzi si applica un supplemento calcolato sulla posizione precisa: scrivi all'operatore prima di prenotare."
+  },
+  {
+   "question": "Quali dati devo fornire dopo la prenotazione?",
+   "answer": "Comunica un numero WhatsApp e il numero del volo o l'indirizzo dell'hotel, così l'autista può confermare il punto d'incontro e contattarti se gli orari cambiano."
+  },
+  {
+   "question": "Che orario scelgo per il prelievo in hotel?",
+   "answer": "Per le corse verso l'aeroporto, l'orario scelto è quello in cui vuoi lasciare l'hotel: aggiungi un margine per il traffico di Roma e il check-in al terminal."
+  }
+ ]
+}

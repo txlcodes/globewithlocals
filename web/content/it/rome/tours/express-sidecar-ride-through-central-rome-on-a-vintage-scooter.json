@@ -1,0 +1,88 @@
+{
+ "slug": "express-sidecar-ride-through-central-rome-on-a-vintage-scooter",
+ "title": "Giro express in sidecar nel centro di Roma su una Vespa d'epoca",
+ "shortDescription": "In sidecar tra Pantheon, Colosseo e Fontana di Trevi: un giro di novanta minuti con autista di lingua inglese, caschi e assicurazione.",
+ "description": "Se hai poco tempo a Roma, un giro in sidecar è un modo vivace per vedere i principali monumenti senza lunghe camminate. Ti siedi nel sidecar di una Vespa mentre un autista guida di lingua inglese si muove nel centro storico, indicando i monumenti e fermandosi per le foto nei punti migliori. Sono forniti caschi omologati e assicurazione per i passeggeri.\n\nL'anello parte da Piazza del Popolo e raggiunge in fretta il Pantheon, l'edificio meglio conservato dell'antica Roma, con una breve sosta per le foto. Poi si attraversa Piazza Navona e si sale sul Gianicolo per una vista sui tetti. Il percorso scende quindi in Piazza Venezia, costeggia i Fori Imperiali e arriva al Colosseo, dove c'è un'altra breve fermata. Si passa poi accanto alla lunga distesa verde del Circo Massimo prima di raggiungere la Fontana di Trevi, dove secondo la tradizione una moneta lanciata assicura il ritorno in città.\n\nL'ultimo tratto porta alla terrazza del Pincio, con un'ampia veduta su Piazza di Spagna e sul resto della città. Si torna in Piazza del Popolo dopo circa novanta minuti.\n\nViaggiare così ti mette al centro dei rumori, dei colori e dell'energia di Roma, cosa che il finestrino di un autobus non può offrire. È adatto a chi ha poco tempo, alle coppie in cerca di qualcosa di diverso e a chi preferisce un'introduzione alla città divertente e informale. Le audioguide possono essere fornite su richiesta, se disponibili. Biglietti dei monumenti, cibo, bevande e mance non sono inclusi.",
+ "highlights": [
+  "In sidecar su una Vespa classica",
+  "Pantheon, Colosseo e Trevi in un solo giro",
+  "Viste dal Gianicolo e dal Pincio",
+  "Caschi omologati e assicurazione passeggeri",
+  "Autista guida di lingua inglese",
+  "Circa novanta minuti con soste foto"
+ ],
+ "itinerary": [
+  {
+   "title": "Piazza del Popolo",
+   "description": "Il giro parte da qui dopo un breve briefing."
+  },
+  {
+   "title": "Pantheon",
+   "description": "Sosta foto di dieci minuti."
+  },
+  {
+   "title": "Piazza Navona",
+   "description": "Dieci minuti di passaggio nella piazza barocca."
+  },
+  {
+   "title": "Gianicolo",
+   "description": "Breve fermata per la vista sui tetti."
+  },
+  {
+   "title": "Piazza Venezia e Fori Imperiali",
+   "description": "I monumenti ammirati in corsa."
+  },
+  {
+   "title": "Colosseo",
+   "description": "Sosta di dieci minuti all'esterno dell'anfiteatro."
+  },
+  {
+   "title": "Circo Massimo",
+   "description": "Si passa accanto all'antica pista delle bighe."
+  },
+  {
+   "title": "Fontana di Trevi",
+   "description": "Pausa di dieci minuti per il lancio della moneta."
+  },
+  {
+   "title": "Piazza di Spagna e Pincio",
+   "description": "Un ultimo belvedere prima di tornare alla partenza."
+  }
+ ],
+ "inclusions": [
+  "Visita guidata in sidecar Vespa",
+  "Assicurazione passeggeri",
+  "Autista guida di lingua inglese",
+  "Soste foto ai monumenti principali",
+  "Audioguide su richiesta, se disponibili",
+  "Caschi omologati"
+ ],
+ "exclusions": [
+  "Mance (facoltative)",
+  "Biglietti per monumenti e attrazioni",
+  "Cibo e bevande"
+ ],
+ "meetingPoint": "Piazza del Popolo 11, 00187 Roma.",
+ "faqs": [
+  {
+   "question": "Quanto dura il tour in sidecar?",
+   "answer": "Il giro dura circa novanta minuti in totale, comprese brevi soste foto al Pantheon, al Colosseo, alla Fontana di Trevi e in altri punti del percorso centrale."
+  },
+  {
+   "question": "Dove inizia e dove finisce il tour?",
+   "answer": "Inizia e finisce in Piazza del Popolo a Roma: dopo l'anello tra i principali monumenti torni dove sei salito."
+  },
+  {
+   "question": "Viene fornita l'attrezzatura di sicurezza?",
+   "answer": "Sì, caschi omologati e assicurazione passeggeri sono compresi nel prezzo, e prima di partire l'autista di lingua inglese ti spiega come sederti e cosa aspettarti."
+  },
+  {
+   "question": "Si può entrare nei monumenti?",
+   "answer": "No, è un giro con soste foto. I biglietti per monumenti e attrazioni non sono inclusi, quindi vedi la maggior parte dei luoghi dall'esterno."
+  },
+  {
+   "question": "Posso annullare se cambio programma?",
+   "answer": "La prenotazione prevede la cancellazione gratuita. Controlla nell'email di conferma la scadenza prima della data del tour, per annullare senza pagare."
+  }
+ ]
+}

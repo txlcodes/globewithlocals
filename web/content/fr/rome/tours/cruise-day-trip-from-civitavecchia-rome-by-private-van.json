@@ -1,0 +1,93 @@
+{
+ "slug": "cruise-day-trip-from-civitavecchia-rome-by-private-van",
+ "title": "Escale à Civitavecchia : Rome en van privé",
+ "shortDescription": "Un chauffeur vous attend au terminal de croisière, vous mène au Vatican, au Panthéon, à Trevi et au Colisée, puis vous ramène avant le départ.",
+ "description": "Rome se trouve à environ une heure et demie du port de croisière de Civitavecchia, et le principal souci d'une journée d'escale est d'y aller et d'en revenir à temps. Cette excursion supprime ce stress. Votre chauffeur vous attend au terminal à votre arrivée, et un van confortable emmène votre groupe vers la ville tandis que défile la campagne. Le programme dure environ huit heures et vous ramène à bord avant l'appareillage.\n\nPremier grand arrêt : la Cité du Vatican, où vous disposez d'environ une heure pour parcourir le secteur et prendre la mesure de Saint-Pierre. Le van gagne ensuite la place Navone, place allongée et animée dont la forme vient d'un stade antique, ornée de fontaines baroques. Vient ensuite le Panthéon, temple vieux de près de deux mille ans, dont la coupole percée d'un cercle ouvert laisse entrer un faisceau de lumière.\n\nVous poursuivez vers la fontaine de Trevi, où la tradition veut qu'une pièce lancée par-dessus l'épaule garantisse un retour à Rome, puis gagnez la place d'Espagne. Les derniers arrêts sont le Colisée et les forums antiques voisins, vestiges de l'ancien centre civique, où l'on imagine l'arène à son apogée en flânant parmi les colonnes brisées.\n\nChaque arrêt dure entre trente minutes et une heure, et du temps est réservé au déjeuner et aux achats. Les billets des monuments et les repas ne sont pas compris : prévoyez un budget si vous souhaitez entrer sur un site. Choisissez votre option de prise en charge et de dépose à la réservation pour que le chauffeur vous attende au bon endroit.",
+ "highlights": [
+  "Prise en charge au port et retour direct au navire",
+  "Van confortable avec chauffeur attitré",
+  "Cité du Vatican, place Navone et Panthéon",
+  "Fontaine de Trevi, place d'Espagne et Colisée",
+  "Temps libre pour déjeuner et faire des achats"
+ ],
+ "itinerary": [
+  {
+   "title": "Accueil au terminal",
+   "description": "Deux options de départ au choix à la réservation."
+  },
+  {
+   "title": "Route vers Rome",
+   "description": "Environ 45 minutes en van, avec vue sur la campagne."
+  },
+  {
+   "title": "Cité du Vatican",
+   "description": "Une heure autour de Saint-Pierre."
+  },
+  {
+   "title": "Place Navone",
+   "description": "Trente minutes sur la place."
+  },
+  {
+   "title": "Panthéon",
+   "description": "Trente minutes pour voir la coupole et l'oculus."
+  },
+  {
+   "title": "Fontaine de Trevi",
+   "description": "Trente minutes pour le lancer de pièce et les photos."
+  },
+  {
+   "title": "Place d'Espagne",
+   "description": "Trente minutes pour souffler ou faire des achats à proximité."
+  },
+  {
+   "title": "Colisée",
+   "description": "Une heure pour voir l'amphithéâtre de l'extérieur."
+  },
+  {
+   "title": "Forums impériaux",
+   "description": "Trente minutes parmi les ruines antiques."
+  },
+  {
+   "title": "Retour au port",
+   "description": "Le point de dépose dépend de l'option choisie."
+  }
+ ],
+ "inclusions": [
+  "Prise en charge et retour au port",
+  "Transport toute la journée",
+  "Chauffeur et van",
+  "Temps libre pour déjeuner et faire des achats"
+ ],
+ "exclusions": [
+  "Repas",
+  "Billets d'entrée",
+  "Pourboires"
+ ],
+ "meetingPoint": "Terminal de croisière, port de Civitavecchia",
+ "faqs": [
+  {
+   "question": "Combien de temps dure l'excursion ?",
+   "answer": "La journée dure environ huit heures, dont à peu près 45 minutes de route dans chaque sens et les arrêts à Rome, et vous ramène au quai avant le départ de votre navire."
+  },
+  {
+   "question": "Les billets d'entrée sont-ils inclus ?",
+   "answer": "Non. Le prix couvre le transport et votre chauffeur. Les billets des visites intérieures, comme le Colisée ou Saint-Pierre, ne sont pas inclus et sont à acheter séparément si vous voulez entrer."
+  },
+  {
+   "question": "Où retrouver le chauffeur ?",
+   "answer": "Il existe deux options de départ : consultez votre confirmation pour le lieu exact. En général, le chauffeur vous attend au terminal de croisière à votre arrivée à Civitavecchia."
+  },
+  {
+   "question": "Aurai-je le temps de déjeuner ?",
+   "answer": "Oui, du temps libre est prévu pour le déjeuner et les achats, mais les repas ne sont pas inclus et restent à votre charge."
+  },
+  {
+   "question": "Et si mon navire arrive en retard ?",
+   "answer": "Contactez l'opérateur aux coordonnées de votre réservation dès que vous avez connaissance d'un retard, car le programme est calé sur les horaires d'arrivée et de départ de votre navire."
+  },
+  {
+   "question": "Le van convient-il aux groupes ?",
+   "answer": "Il s'agit d'un van spacieux qui transporte ensemble un petit nombre de passagers : vérifiez la taille maximale du groupe à la réservation si vous êtes nombreux."
+  }
+ ]
+}

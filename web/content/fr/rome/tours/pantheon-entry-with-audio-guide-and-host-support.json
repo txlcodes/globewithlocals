@@ -1,0 +1,66 @@
+{
+ "slug": "pantheon-entry-with-audio-guide-and-host-support",
+ "title": "Entrée au Panthéon avec audioguide et accueil par un hôte",
+ "shortDescription": "Billet réservé, un hôte local pour vous aider à entrer et un audioguide numérique pour explorer le temple à coupole à votre rythme.",
+ "description": "Le Panthéon compte parmi les édifices les mieux conservés de la Rome antique, et ce billet permet de le visiter simplement. Un hôte local vous retrouve à l'extérieur, vous aide pour les formalités d'entrée puis vous laisse explorer librement, avec un audioguide numérique sur votre téléphone pour expliquer ce que vous voyez.\n\nLe commentaire audio retrace comment le bâtiment, d'abord temple romain, est devenu au fil des siècles un monument célèbre. Il aborde sa conception, sa fonction et les raisons de sa longévité. Vous pouvez mettre en pause, réécouter ou passer des passages à votre guise, et une version écrite du guide est proposée dans votre langue si vous préférez lire.\n\nÀ l'intérieur, levez les yeux vers l'immense coupole et l'ouverture circulaire en son centre, l'oculus, qui laisse la lumière tomber sur le sol de marbre. Prenez le temps d'observer les énormes colonnes de la façade, les proportions harmonieuses de la rotonde et les tombeaux et chapelles sur le pourtour. Le guide vous aide à remarquer des détails qui échappent lors d'une visite rapide.\n\nComptez environ quarante-cinq minutes à l'intérieur, puis consacrez le reste de votre heure à l'obélisque de la place voisine, un endroit agréable pour les photos et une pause. L'expérience convient aux nouveaux venus comme aux habitués qui souhaitent une visite pratique et souple. Notez qu'il s'agit d'une visite libre, sans guide en personne, et qu'aucune entrée prioritaire n'est promise. Le transport, les repas, les boissons, l'accès à internet et les dépenses personnelles ne sont pas inclus : prévoyez-les avant de partir.",
+ "highlights": [
+  "Billet réservé pour le Panthéon",
+  "Un hôte local vous aide à l'entrée",
+  "Audioguide numérique dans votre langue",
+  "Coupole et oculus à votre rythme",
+  "Temps pour voir l'obélisque sur la place"
+ ],
+ "itinerary": [
+  {
+   "title": "Rencontre avec l'hôte",
+   "description": "Retrouvez votre hôte sur la petite place à côté du Panthéon pour l'aide à l'entrée."
+  },
+  {
+   "title": "Visite libre du Panthéon",
+   "description": "Explorez l'intérieur avec votre audioguide pendant environ quarante-cinq minutes."
+  },
+  {
+   "title": "L'obélisque de la place",
+   "description": "Profitez du temps restant pour voir l'obélisque égyptien à l'extérieur et prendre des photos."
+  }
+ ],
+ "inclusions": [
+  "Billet d'entrée réservé au Panthéon",
+  "Accueil et aide d'un hôte local",
+  "Audioguide numérique avec version écrite dans votre langue",
+  "Assistance numérique 24 h/24 pendant votre visite"
+ ],
+ "exclusions": [
+  "Accès par une file prioritaire",
+  "Guide en personne",
+  "Prise en charge et retour à l'hôtel",
+  "Repas et boissons",
+  "Dépenses personnelles",
+  "Internet ou données mobiles",
+  "Frais de téléphone",
+  "Transport vers et depuis le site"
+ ],
+ "meetingPoint": "Piazza della Minerva, Rome",
+ "faqs": [
+  {
+   "question": "S'agit-il d'une visite avec un guide en personne ?",
+   "answer": "Non, c'est une visite libre. Un hôte vous aide au départ, puis vous découvrez l'édifice avec un audioguide numérique sur votre téléphone."
+  },
+  {
+   "question": "Le billet permet-il d'éviter la file ?",
+   "answer": "L'accès prioritaire n'est pas inclus : une attente reste possible en période d'affluence. Venir tôt ou en fin d'après-midi permet souvent de la réduire."
+  },
+  {
+   "question": "Combien de temps prévoir ?",
+   "answer": "L'expérience dure environ une heure, dont quarante-cinq minutes dans l'édifice et du temps dehors pour voir l'obélisque et profiter de la place."
+  },
+  {
+   "question": "Faut-il internet pour l'audioguide ?",
+   "answer": "L'accès internet et les données mobiles ne sont pas inclus : téléchargez l'audioguide avant d'arriver si possible, et apportez des écouteurs et un téléphone chargé."
+  },
+  {
+   "question": "Où retrouver l'hôte ?",
+   "answer": "Piazza della Minerva, près du Panthéon. Votre e-mail de confirmation donne les instructions précises : lisez-le avant le jour J et arrivez quelques minutes en avance."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "vatican-museums-self-guided-entry-with-host-and-audio-app",
+ "title": "Musei Vaticani in autonomia con accompagnatore e app audio",
+ "shortDescription": "Ingresso prioritario a Musei Vaticani e Sistina con un accompagnatore che ti fa entrare e app audioguida, poi visiti in libertà.",
+ "description": "Questa opzione è adatta a chi preferisce esplorare i Musei Vaticani per conto proprio ma vuole comunque l'attesa più breve all'ingresso di solito riservata ai gruppi organizzati. I biglietti sono a orario: scegli la fascia quando prenoti e puoi cambiarla fino a un giorno prima.\n\nIl giorno della visita mostri il voucher all'accompagnatore locale al punto d'incontro. Lui ti conduce all'ingresso, ti orienta rapidamente sulla disposizione dei musei e risponde alle domande su come organizzare la visita. Dopo i controlli di sicurezza cambi il voucher con il biglietto cartaceo e prosegui al tuo ritmo durante il normale orario di apertura.\n\nL'app audioguida si scarica sul telefono ed è disponibile in molte lingue: ti aiuta a capire cosa stai guardando senza unirti a un gruppo. Le zone più amate sono il Cortile del Belvedere e il Cortile della Pigna, il museo di scultura Pio Clementino, la Galleria dei Candelabri, le gallerie degli Arazzi e delle Carte Geografiche, il Gabinetto delle Maschere, le Stanze di Raffaello e infine la Cappella Sistina con la volta di Michelangelo. Alla maggior parte delle persone servono circa due ore e mezza, ma puoi restare di più. È offerto a parte il passaggio a un tour guidato in piccolo gruppo che include la Basilica di San Pietro. Vestiti in modo sobrio, con spalle e ginocchia coperte.",
+ "highlights": [
+  "Ingresso più rapido grazie a un accompagnatore",
+  "Biglietto a orario modificabile",
+  "App audioguida in diverse lingue",
+  "Cortili della Pigna e del Belvedere",
+  "Stanze di Raffaello e Cappella Sistina"
+ ],
+ "itinerary": [
+  {
+   "title": "Punto d'incontro",
+   "description": "L'accompagnatore ti aspetta vicino ai Musei Vaticani, in Via Tunisi."
+  },
+  {
+   "title": "Ingresso e orientamento",
+   "description": "L'accompagnatore ti fa entrare, poi spiega come organizzare il percorso."
+  },
+  {
+   "title": "Cortili e sculture",
+   "description": "I cortili all'aperto e la collezione di sculture antiche."
+  },
+  {
+   "title": "Le gallerie",
+   "description": "Attraversa le gallerie dei Candelabri, degli Arazzi e delle Carte Geografiche."
+  },
+  {
+   "title": "Stanze di Raffaello",
+   "description": "Ammira le sale affrescate per papa Giulio II."
+  },
+  {
+   "title": "Cappella Sistina",
+   "description": "Si chiude con la volta di Michelangelo e il Giudizio Universale."
+  }
+ ],
+ "inclusions": [
+  "Accesso prioritario a Musei Vaticani e Cappella Sistina",
+  "Accompagnamento all'ingresso",
+  "App audioguida multilingue",
+  "Tour guidato in piccolo gruppo con San Pietro, se selezionato",
+  "Tutte le commissioni e tasse"
+ ],
+ "exclusions": [
+  "Cibo",
+  "Prelievo e rientro in hotel"
+ ],
+ "meetingPoint": "Via Tunisi, 4, 00192 Roma",
+ "faqs": [
+  {
+   "question": "È un tour guidato?",
+   "answer": "No. L'accompagnatore ti fa entrare e ti dà un breve orientamento, poi esplori da solo con l'app audioguida. Il passaggio alla visita guidata è disponibile a parte."
+  },
+  {
+   "question": "Posso cambiare la fascia oraria?",
+   "answer": "Sì. Gli orari d'ingresso sono fissi, ma puoi modificare la tua fascia fino a ventiquattro ore prima tramite la conferma di prenotazione."
+  },
+  {
+   "question": "Quanto posso restare dentro?",
+   "answer": "Una volta ottenuto il biglietto puoi restare quanto vuoi durante il normale orario di apertura. La maggior parte dei visitatori vi trascorre circa due ore e mezza."
+  },
+  {
+   "question": "Devo portare qualcosa?",
+   "answer": "Porta il voucher, un telefono carico con l'app audio già scaricata e le cuffie. Per la Cappella Sistina vestiti in modo sobrio, con spalle e ginocchia coperte."
+  },
+  {
+   "question": "Posso annullare la prenotazione?",
+   "answer": "La cancellazione gratuita è disponibile. Controlla la scadenza nell'email di conferma e ricorda che le fasce orarie si possono cambiare fino a un giorno prima."
+  }
+ ]
+}

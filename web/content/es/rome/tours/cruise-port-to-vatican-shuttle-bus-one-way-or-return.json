@@ -1,0 +1,64 @@
+{
+ "slug": "cruise-port-to-vatican-shuttle-bus-one-way-or-return",
+ "title": "Autobús del puerto de cruceros al Vaticano, ida o ida y vuelta",
+ "shortDescription": "Autocar programado entre la terminal de cruceros de Civitavecchia y el barrio de Prati, junto al Vaticano, con wifi, climatización y guía.",
+ "description": "Ir del crucero al Vaticano es más sencillo en un autocar específico que combinando trenes y taxis. Este servicio une el puerto de Civitavecchia con el barrio romano de Prati, y puedes reservar solo un trayecto o ida y vuelta según tus planes para el día.\n\nPresenta tu bono en el punto de salida y alguien del personal te registrará y resolverá tus dudas. El autocar tiene aire acondicionado, tomas USB para cargar y wifi gratis, y hay espacio en la bodega para el equipaje, algo útil si te desplazas entre el barco y el aeropuerto o el hotel. Viaja un guía a bordo y, si quieres algo de contexto local al llegar, se puede añadir un paseo opcional dirigido por él.\n\nEn dirección a Roma, la parada está en Prati, un tranquilo barrio residencial con cafés y tiendas. Desde allí se tarda unos diez minutos a pie en llegar a la plaza de la Basílica de San Pedro y a la entrada de los Museos Vaticanos. En sentido contrario, el autocar te deja en la puerta del puerto, en Largo della Pace, así que no necesitas organizar más enlaces para volver a tu barco.\n\nEl trayecto dura alrededor de una hora en cada sentido, lo que deja un margen razonable para hacer turismo si vuelves el mismo día. Prevé tiempo extra para el registro y ten el bono a mano en el móvil o impreso. Es una forma sencilla de cubrir la distancia sin lidiar con el transporte público, sobre todo en una primera visita.",
+ "highlights": [
+  "Conexión directa entre el puerto y la zona del Vaticano",
+  "Autocar climatizado con wifi y tomas USB",
+  "Espacio para equipaje en la bodega",
+  "Guía a bordo",
+  "Billete sencillo o de ida y vuelta",
+  "Paseo a pie opcional"
+ ],
+ "itinerary": [
+  {
+   "title": "Registro con el personal",
+   "description": "Presenta tu bono en el punto de salida, donde te registran y resuelven tus dudas. Tenlo a mano en el móvil o impreso."
+  },
+  {
+   "title": "A bordo del autocar",
+   "description": "Toma asiento en el autocar climatizado, con tomas USB, wifi gratis y bodega para el equipaje. Un guía viaja durante todo el trayecto."
+  },
+  {
+   "title": "Llegada a prati",
+   "description": "En dirección a Roma, el autocar para en Prati, un tranquilo barrio residencial con cafés y tiendas. Desde allí hay unos diez minutos a pie hasta la plaza de la Basílica de San Pedro."
+  },
+  {
+   "title": "Regreso al puerto",
+   "description": "Si reservaste ida y vuelta, el autocar te devuelve a la puerta del puerto, en Largo della Pace, sin necesidad de más enlaces para llegar a tu barco."
+  }
+ ],
+ "inclusions": [
+  "Traslado de ida o de ida y vuelta, según la opción reservada",
+  "Autocar con aire acondicionado",
+  "Wifi y carga USB a bordo",
+  "Espacio para equipaje",
+  "Guía a bordo",
+  "Paseo a pie opcional con el guía de a bordo"
+ ],
+ "exclusions": [],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "¿Dónde me deja el autocar cerca del Vaticano?",
+   "answer": "Para en el barrio de Prati, a unos diez minutos a pie de la Basílica de San Pedro y los Museos Vaticanos, así que puedes seguir fácilmente andando."
+  },
+  {
+   "question": "¿Dónde me bajo al volver al puerto?",
+   "answer": "El autocar te deja en la entrada del puerto, en Largo della Pace, así que no tienes que organizar más transporte para llegar a la zona donde está atracado tu barco."
+  },
+  {
+   "question": "¿Puedo llevar equipaje en el autobús?",
+   "answer": "Sí, hay espacio en la bodega del autocar. Conviene que lleves contigo los objetos de valor y los documentos en un bolso pequeño durante el viaje."
+  },
+  {
+   "question": "¿Cuánto dura el trayecto?",
+   "answer": "Alrededor de una hora en cada sentido, aunque el tráfico puede variar. Deja un buen margen si tienes que estar a bordo de tu barco a una hora concreta."
+  },
+  {
+   "question": "¿Tengo que imprimir el bono?",
+   "answer": "Consulta en el correo de confirmación qué formato se admite. Muchos viajeros muestran el bono en el móvil en el punto de encuentro, pero es prudente tener una copia guardada sin conexión."
+  }
+ ]
+}

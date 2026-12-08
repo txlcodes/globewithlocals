@@ -1,0 +1,66 @@
+{
+ "slug": "getting-around-rome-guide",
+ "title": "Muoversi a Roma: metro, autobus, taxi e a piedi",
+ "seoTitle": "Come muoversi a Roma: metro, autobus, biglietti e abbonamenti",
+ "description": "Come spostarsi a Roma: le tre linee della metro, autobus e tram, prezzi di biglietti e abbonamenti, taxi e quando conviene andare a piedi.",
+ "intro": [
+  "Il centro di Roma è abbastanza raccolto da girarlo a piedi, e probabilmente camminerai più di quanto pensi. Per i tragitti più lunghi, come il Vaticano o l'Appia Antica, ci sono metro, autobus e taxi."
+ ],
+ "sections": [
+  {
+   "h": "Metro",
+   "p": [
+    "Roma ha tre linee metropolitane: A, B (con la diramazione B1) e C. La linea A passa per la zona del Vaticano, Piazza di Spagna e Termini, e la B serve il Colosseo. La metro è veloce ma copre poco il centro storico, perché il sottosuolo ricco di resti antichi ha reso difficile scavare."
+   ]
+  },
+  {
+   "h": "Biglietti e abbonamenti",
+   "p": [
+    "Il biglietto singolo (BIT) costa 1,50 euro e vale 100 minuti, con corse illimitate su autobus e tram e un ingresso in metro; è però previsto un aumento, quindi controlla al distributore o sull'app ATAC. Secondo l'azienda di trasporto, il biglietto da 24 ore costa 8,50 euro, quello da 48 ore 15, da 72 ore 22 e l'abbonamento di 7 giorni 29. Ai tornelli della metro si può pagare con carta contactless e, se la usi molte volte in un giorno, la spesa si ferma al costo del giornaliero.",
+    "Il biglietto dei trasporti da 72 ore non è la stessa cosa di una card turistica. Le card turistiche raggruppano ingressi ai musei: prima di comprarne una calcola se ne userai abbastanza."
+   ]
+  },
+  {
+   "h": "Autobus e tram",
+   "p": [
+    "Gli autobus arrivano dove la metro non va, ma possono essere lenti e affollati. L'autobus tra Termini e San Pietro è frequentato dai borseggiatori: tieni la borsa davanti a te."
+   ]
+  },
+  {
+   "h": "Taxi",
+   "p": [
+    "Usa i taxi bianchi ufficiali presi al posteggio o prenotati per telefono o tramite app. Non fermarli per strada e per le corse aeroportuali concorda la tariffa prima di partire."
+   ]
+  },
+  {
+   "h": "A piedi",
+   "p": [
+    "Tra Pantheon, Piazza Navona, Fontana di Trevi e Piazza di Spagna camminare è più veloce di qualsiasi mezzo. Indossa scarpe comode, perché sampietrini e salite mettono alla prova i piedi."
+   ]
+  }
+ ],
+ "choose": [
+  "Cammina nel centro storico e usa la metro per i tragitti più lunghi.",
+  "Compra il giornaliero solo se prevedi diverse corse.",
+  "Usa solo taxi ufficiali, dal posteggio o tramite app.",
+  "Tieni le borse chiuse e davanti a te sugli autobus e sulla linea A della metro."
+ ],
+ "faqs": [
+  {
+   "q": "Quanto costa un biglietto della metro a Roma?",
+   "a": "Il BIT singolo costa 1,50 euro e vale 100 minuti, ma controlla eventuali variazioni di tariffa. I biglietti giornalieri e di più giorni costano di più."
+  },
+  {
+   "q": "La metro di Roma è utile per le visite?",
+   "a": "Serve per il Vaticano, Termini e il Colosseo, ma non raggiunge gran parte del centro storico, che si gira meglio a piedi."
+  },
+  {
+   "q": "Si può pagare la metro con carta contactless?",
+   "a": "Sì, il pagamento contactless funziona ai tornelli. Controlla le regole attuali sul sito dell'azienda di trasporto."
+  },
+  {
+   "q": "I taxi di Roma sono sicuri?",
+   "a": "Quelli bianchi ufficiali sì. Prendili al posteggio o tramite app ed evita gli abusivi."
+  }
+ ]
+}

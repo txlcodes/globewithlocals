@@ -1,0 +1,85 @@
+{
+ "slug": "appian-way-and-aqueduct-park-e-bike-adventure",
+ "title": "In e-bike sull'Appia Antica e nel Parco degli Acquedotti",
+ "shortDescription": "Giro guidato in bici elettrica sull'Appia Antica e nel Parco degli Acquedotti, con catacombe opzionali e pranzo o aperitivo nella versione più lunga.",
+ "description": "Lasciati il traffico alle spalle e pedala fino al verde margine meridionale di Roma, dove un'antica strada accoglie ancora i visitatori sul basolato originale. La Via Appia fu una delle prime grandi strade costruite da Roma e si guadagnò il titolo di Regina Viarum, la regina delle strade. Una guida ti accompagna lungo il percorso su una scorrevole bici elettrica, così le vecchie pietre e le dolci pendenze risultano facili.\n\nIl percorso entra anche nel Parco degli Acquedotti, un tratto di campagna protetta dove si incontrano sei antichi condotti d'acqua. Qui la guida spiega come Roma trasportava l'acqua su lunghe distanze e perché quell'ingegneria fosse così straordinaria. Tra le altre tappe ci sono il Parco della Caffarella, il Ninfeo di Egeria, la Villa dei Quintili, la Tomba di Cecilia Metella, il Circo di Massenzio e le Terme di Caracalla, con tempo per le foto in ciascuna.\n\nSono disponibili due durate. La versione di cinque ore aggiunge una visita guidata alle Catacombe di San Callisto, un vasto complesso funerario di circa trenta ettari, e include un pranzo al ristorante con piatti romani per le partenze del mattino oppure un aperitivo per quelle del pomeriggio, nei pressi del parco.\n\nIl prezzo comprende una e-bike di qualità, il casco e il porta telefono. Sono forniti anche seggiolini per bambini fino a 25 kg e un cammellino (bici a traino) per bambini dai sei ai dieci anni, il che rende l'uscita adatta alle famiglie. Il tour parte e termina presso il negozio dell'operatore a Roma.",
+ "highlights": [
+  "Le bici elettriche rendono facile pedalare sull'antica strada",
+  "Pedala sulle pietre originali dell'Appia Antica",
+  "Scopri il parco dove convergono sei acquedotti",
+  "Visita opzionale alle catacombe e pasto nel tour di cinque ore",
+  "Disponibili seggiolini e bici a traino per bambini"
+ ],
+ "itinerary": [
+  {
+   "title": "Partenza dal negozio di bici",
+   "description": "Ritira la tua e-bike, il casco e il porta telefono."
+  },
+  {
+   "title": "Porta San Sebastiano",
+   "description": "Sosta fotografica all'antica porta della città, circa 20 minuti."
+  },
+  {
+   "title": "Parco della Caffarella",
+   "description": "Pedalata nella valle verde per circa 50 minuti."
+  },
+  {
+   "title": "Ninfeo di Egeria",
+   "description": "Breve sosta di circa 20 minuti."
+  },
+  {
+   "title": "Parco degli Acquedotti",
+   "description": "La sosta più lunga, circa un'ora tra le arcate."
+  },
+  {
+   "title": "Villa dei Quintili",
+   "description": "Visita di circa 20 minuti."
+  },
+  {
+   "title": "Tomba di Cecilia Metella",
+   "description": "Sosta di circa 25 minuti sull'Appia Antica."
+  },
+  {
+   "title": "Circo di Massenzio",
+   "description": "Circa 25 minuti nell'antica pista per le corse."
+  },
+  {
+   "title": "Terme di Caracalla",
+   "description": "Ultima sosta fotografica prima del rientro."
+  }
+ ],
+ "inclusions": [
+  "E-bike di alta qualità",
+  "Casco",
+  "Porta telefono",
+  "Guida turistica",
+  "Seggiolini per bambini fino a 25 kg",
+  "Bici a traino per bambini dai 6 ai 10 anni (circa 140 cm)",
+  "Visita alle catacombe (solo opzione di cinque ore)",
+  "Pranzo nei tour del mattino o aperitivo in quelli del pomeriggio (solo opzione di cinque ore)"
+ ],
+ "exclusions": [],
+ "meetingPoint": "Negozio Roma Starbike, Roma (indirizzo nella conferma)",
+ "faqs": [
+  {
+   "question": "Quanto dura il tour?",
+   "answer": "La durata dipende dalla versione che prenoti. L'opzione più lunga di cinque ore aggiunge la visita alle catacombe e un pasto, mentre quella più breve si concentra sulla strada e sul parco degli acquedotti."
+  },
+  {
+   "question": "Le catacombe sono sempre incluse?",
+   "answer": "No, la visita alle Catacombe di San Callisto fa parte solo dell'opzione di cinque ore, insieme al pranzo o all'aperitivo. Scegli l'opzione giusta al momento della prenotazione."
+  },
+  {
+   "question": "Possono partecipare i bambini?",
+   "answer": "Sì, con il tour vengono forniti seggiolini per bambini fino a 25 kg e bici a traino per bambini dai sei ai dieci anni, alti circa 140 cm."
+  },
+  {
+   "question": "Bisogna essere ciclisti allenati?",
+   "answer": "Non particolarmente. Le bici elettriche ti danno assistenza e rendono il percorso più rilassato, ma devi comunque sentirti a tuo agio sul selciato storico irregolare."
+  },
+  {
+   "question": "Posso cancellare la prenotazione?",
+   "answer": "Sì, è prevista la cancellazione gratuita. Controlla la scadenza nell'email di conferma, perché cancellando oltre il termine potresti non avere diritto al rimborso."
+  }
+ ]
+}

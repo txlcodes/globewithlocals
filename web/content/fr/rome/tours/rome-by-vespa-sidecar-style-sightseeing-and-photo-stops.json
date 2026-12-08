@@ -1,0 +1,79 @@
+{
+ "slug": "rome-by-vespa-sidecar-style-sightseeing-and-photo-stops",
+ "title": "Rome en Vespa côté passager : découverte et arrêts photo",
+ "shortDescription": "En passager sur une Vespa avec un chauffeur local, du Colisée au Janicule, avec des arrêts photo aux points de vue et aux fontaines.",
+ "description": "Voir Rome depuis l'arrière d'une Vespa est une façon ludique de parcourir plus de chemin qu'à pied. Cette courte visite part des abords du Colisée, où vous retrouvez votre chauffeur local et enfilez un casque avant de filer dans les rues de la vieille ville. Vous ne conduisez pas : votre chauffeur s'occupe du scooter pendant que vous vous laissez porter, regardez autour de vous et prenez des photos.\n\nDepuis l'amphithéâtre, l'itinéraire longe la grande cuvette herbeuse du Circus Maximus et grimpe jusqu'au jardin des Orangers sur l'Aventin, un parc en terrasse offrant une vue paisible sur les toits. Vient ensuite Trastevere, le quartier pavé de l'autre côté du fleuve, connu pour ses ruelles couvertes de lierre et ses petites trattorias. Vous marquez une pause à la fontaine de l'Acqua Paola, monumentale fontaine du Janicule, puis montez jusqu'à la terrasse au sommet de la colline pour un panorama sur toute la ville. Si vous venez à l'approche du coucher du soleil, la lumière y est particulièrement belle.\n\nAu retour, vous passez devant le château Saint-Ange, la forteresse ronde au bord du Tibre, avant que la visite ne se termine Piazza Navona ou près du Colisée selon votre arrangement. Un service photo n'est proposé que si vous choisissez l'option correspondante ; dans ce cas, votre guide réalise des portraits devant les plus beaux décors.\n\nHabillez-vous selon la météo, portez des chaussures fermées et limitez-vous à un petit sac pour rester à l'aise sur la selle. L'expérience dure à peu près quatre-vingt-dix minutes et comprend le casque. Les pourboires et tout extra à manger ou à boire ne sont pas compris.",
+ "highlights": [
+  "En passager sur une Vespa classique avec un chauffeur local",
+  "Vue sur les toits depuis le Janicule",
+  "Jardin des Orangers et ruelles de Trastevere",
+  "Casque fourni",
+  "Portraits en option devant de beaux décors"
+ ],
+ "itinerary": [
+  {
+   "title": "Colisée",
+   "description": "Retrouvez votre chauffeur ici et faites une rapide photo de l'amphithéâtre."
+  },
+  {
+   "title": "Circus Maximus",
+   "description": "Passage devant l'ancienne piste de courses de chars."
+  },
+  {
+   "title": "Jardin des Orangers",
+   "description": "Descendez pour une courte pause commentée dans le jardin en terrasse de l'Aventin."
+  },
+  {
+   "title": "Trastevere",
+   "description": "Balade dans les ruelles étroites de ce quartier au bord du fleuve."
+  },
+  {
+   "title": "Fontaine de l'Acqua Paola",
+   "description": "Arrêt photo à la fontaine monumentale."
+  },
+  {
+   "title": "Colline du Janicule",
+   "description": "Pause sur la terrasse panoramique qui domine la ville."
+  },
+  {
+   "title": "Château Saint-Ange",
+   "description": "Passage devant la forteresse circulaire près du fleuve."
+  },
+  {
+   "title": "Arrivée",
+   "description": "Retour au secteur du Colisée ou dépose près de la Piazza Navona."
+  }
+ ],
+ "inclusions": [
+  "Balade en Vespa en passager",
+  "Casque",
+  "Guide et chauffeur local"
+ ],
+ "exclusions": [
+  "Pourboires",
+  "Nourriture et boissons supplémentaires"
+ ],
+ "meetingPoint": "Via del Colosseo 31, près du Colisée",
+ "faqs": [
+  {
+   "question": "Vais-je conduire la Vespa ?",
+   "answer": "Non. Les participants voyagent uniquement en passagers ; les scooters sont conduits exclusivement par les chauffeurs locaux expérimentés qui assurent la visite."
+  },
+  {
+   "question": "Un casque est-il fourni aux passagers ?",
+   "answer": "Oui, le casque est compris dans le prix, et votre chauffeur vous aide à l'ajuster correctement avant de quitter le point de rendez-vous."
+  },
+  {
+   "question": "Les photos professionnelles sont-elles incluses ?",
+   "answer": "Les portraits pris avec l'appareil du guide ne sont proposés qu'avec l'option photo : sélectionnez-la à la réservation si vous les souhaitez."
+  },
+  {
+   "question": "Combien de temps dure la balade ?",
+   "answer": "Environ quatre-vingt-dix minutes, avec plusieurs courts arrêts pour les vues et les photos : elle s'intègre facilement à une journée de visites chargée."
+  },
+  {
+   "question": "Que porter ?",
+   "answer": "Des chaussures fermées et solides et des vêtements superposés adaptés à la météo. Prenez un petit sac, car la place est limitée sur le scooter."
+  }
+ ]
+}

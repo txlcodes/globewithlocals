@@ -1,0 +1,66 @@
+{
+ "slug": "getting-around-rome-guide",
+ "title": "Unterwegs in Rom: Metro, Bus, Taxi und zu Fuß",
+ "seoTitle": "Unterwegs in Rom: Metro, Busse, Tickets und Zeitkarten erklärt",
+ "description": "So bewegen Sie sich in Rom: die drei Metrolinien, Busse und Straßenbahnen, Preise für Tickets und Zeitkarten, Taxis und wann Gehen schneller ist.",
+ "intro": [
+  "Das Zentrum Roms ist kompakt genug, um zu Fuß unterwegs zu sein, und vermutlich werden Sie mehr laufen als erwartet. Für längere Strecken, etwa zum Vatikan oder zur Via Appia, schließen Metro, Busse und Taxis die Lücken."
+ ],
+ "sections": [
+  {
+   "h": "Metro",
+   "p": [
+    "Rom hat drei Metrolinien: A, B (mit dem Zweig B1) und C. Die Linie A führt am Vatikanviertel, an der Spanischen Treppe und an Termini vorbei, die Linie B bedient das Kolosseum. Die Metro ist schnell, erschließt aber nur wenig von der Altstadt, weil der antike Untergrund das Graben erschwert hat."
+   ]
+  },
+  {
+   "h": "Tickets und Zeitkarten",
+   "p": [
+    "Ein Einzelticket (BIT) kostet 1,50 Euro und gilt 100 Minuten, mit beliebig vielen Fahrten in Bus und Straßenbahn und einer Metrofahrt. Eine Preiserhöhung ist allerdings geplant, prüfen Sie also den Automaten oder die ATAC-App. Laut dem Verkehrsbetrieb kostet die 24-Stunden-Karte 8,50 Euro, die 48-Stunden-Karte 15, die 72-Stunden-Karte 22 und die 7-Tage-Karte 29 Euro. In der Metro können Sie an den Schranken kontaktlos mit Karte zahlen, und bei häufigem Antippen an einem Tag wird höchstens der Preis der Tageskarte berechnet.",
+    "Die 72-Stunden-Fahrkarte ist nicht dasselbe wie eine Sightseeing-Karte. Sightseeing-Karten bündeln Museumseintritte, rechnen Sie daher vor dem Kauf nach, ob Sie genügend davon nutzen."
+   ]
+  },
+  {
+   "h": "Busse und Straßenbahnen",
+   "p": [
+    "Busse erreichen Orte, zu denen die Metro nicht fährt, können aber langsam und voll sein. Der Bus zwischen Termini und Petersdom ist bei Taschendieben beliebt, halten Sie Ihre Tasche vor dem Körper."
+   ]
+  },
+  {
+   "h": "Taxis",
+   "p": [
+    "Nutzen Sie offizielle weiße Taxis vom Stand oder per Telefon oder App bestellt. Winken Sie keine Taxis auf der Straße heran und klären Sie bei Flughafenfahrten den Preis vor dem Start."
+   ]
+  },
+  {
+   "h": "Zu Fuß",
+   "p": [
+    "Zwischen Pantheon, Piazza Navona, Trevi-Brunnen und Spanischer Treppe sind Sie zu Fuß schneller als mit jedem Verkehrsmittel. Tragen Sie bequeme Schuhe, denn Kopfsteinpflaster und Hügel fordern die Füße."
+   ]
+  }
+ ],
+ "choose": [
+  "Gehen Sie in der Altstadt zu Fuß und nutzen Sie für längere Strecken die Metro.",
+  "Kaufen Sie eine Tageskarte nur, wenn Sie mehrere Fahrten erwarten.",
+  "Nutzen Sie nur offizielle Taxis vom Stand oder per App.",
+  "Halten Sie Taschen in Bussen und in der Metrolinie A geschlossen und vor dem Körper."
+ ],
+ "faqs": [
+  {
+   "q": "Was kostet ein Metroticket in Rom?",
+   "a": "Ein BIT-Einzelticket kostet 1,50 Euro und gilt 100 Minuten, prüfen Sie aber mögliche Preisänderungen. Tages- und Mehrtageskarten kosten mehr."
+  },
+  {
+   "q": "Ist die Metro in Rom gut für Besichtigungen?",
+   "a": "Für Vatikan, Termini und Kolosseum ist sie hilfreich, den Großteil der Altstadt erreicht sie aber nicht, dort geht man am besten zu Fuß."
+  },
+  {
+   "q": "Kann ich in der Metro kontaktlos mit Karte zahlen?",
+   "a": "Ja, kontaktloses Bezahlen funktioniert an den Schranken. Die aktuellen Regeln finden Sie auf der Website des Verkehrsbetriebs."
+  },
+  {
+   "q": "Sind Taxis in Rom sicher?",
+   "a": "Die offiziellen weißen Taxis schon. Nutzen Sie einen Taxistand oder eine App und meiden Sie inoffizielle Fahrer."
+  }
+ ]
+}

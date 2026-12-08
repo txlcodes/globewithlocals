@@ -1,0 +1,65 @@
+{
+ "slug": "shared-coach-between-fiumicino-airport-and-the-vatican-area",
+ "title": "Gemeinschaftsbus zwischen Flughafen Fiumicino und Vatikanviertel",
+ "shortDescription": "Täglicher Bus zwischen Roms Hauptflughafen und Vatikan-Nähe, etwa 50 Minuten pro Strecke, mit Gepäckraum und WLAN. Einfache Fahrt oder Hin- und Rückfahrt.",
+ "description": "Dies ist ein Linienbusdienst, der den Flughafen Fiumicino mit einer Haltestelle in der Nähe des Vatikans verbindet. Er fährt an jedem Tag des Jahres und passt damit zu frühen Flügen, späten Ankünften und allem dazwischen. Bei der Buchung wählen Sie zwischen einfacher Fahrt und Hin- und Rückfahrt. Die Fahrt dauert etwa fünfzig Minuten, durch den römischen Verkehr kann es jedoch länger werden.\n\nNach Ihrer Ankunft am Flughafen gehen Sie zum Busbereich vor Terminal 3, wo der Bus an Haltebucht 16 abfährt. Servicepersonal prüft Ihren Voucher und zeigt Ihnen den richtigen Bus. Dieser fährt dann direkt in Richtung Vatikanviertel und setzt Sie in der Via Crescenzio ab, nur einen kurzen Fußweg von den Hotels und Apartments der Gegend entfernt.\n\nFür die Rückfahrt zum Flughafen liegt die Abfahrtsstelle in der Via Crescenzio nahe der Piazza Cavour. Dort wartet ein Mitarbeiter, sieht sich Ihren Voucher an und zeigt Ihnen, wo Sie einsteigen. Die Fahrt endet vor der Ankunftshalle von Terminal 3, von wo aus Sie die Abfluggates bequem zu Fuß erreichen.\n\nDer Fahrplan bietet viele Abfahrten über den Tag verteilt. Die Fahrten zum Flughafen beginnen vor vier Uhr morgens und laufen bis zum Abend, mit Zustiegen im Bereich Termini, am Vatikan und im Viertel Aurelia. Vom Flughafen fahren die Busse vom frühen Morgen bis nach Mitternacht. Da die Straßenverhältnisse in Rom unberechenbar sind, sollten Sie vor einem Flug großzügig Zeit einplanen und die Rückfahrt im Voraus buchen. Platz für Gepäck ist vorhanden, und die Busse haben WLAN, was die Zeit im Stau verkürzt. Prüfen Sie den Fahrplan, den Sie mit Ihrer Bestätigung erhalten, da sich die Abfahrtszeiten im Laufe des Jahres ändern können, und halten Sie Ihren Voucher auf dem Handy oder ausgedruckt bereit. Wenn Sie im Hotel wohnen, fragen Sie an der Rezeption, wie lange der Fußweg zur Haltestelle in der Via Crescenzio dauert, damit Sie rechtzeitig aufbrechen. Wer schwere Koffer hat, sollte wissen, dass der Weg von der Haltestelle zu manchen Unterkünften über Kopfsteinpflaster führt. Für Familien ist der Service unkompliziert, denn Sie müssen keinen Fahrpreis aushandeln, und der Festpreis erleichtert die Reisekasse. Bei einem frühen Flug empfiehlt es sich, eine der ersten Abfahrten des Morgens statt eines späteren Busses zu nehmen, denn ein verpasster Anschluss lässt sich viel schwerer ausbügeln als eine lange Wartezeit am Terminal.",
+ "highlights": [
+  "Täglicher Betrieb das ganze Jahr über",
+  "Haltebucht 16 vor Terminal 3 am Flughafen",
+  "Ausstieg nahe dem Vatikan in der Via Crescenzio",
+  "Zustieg für die Rückfahrt nahe der Piazza Cavour",
+  "Freigepäck und WLAN an Bord",
+  "Einfache Fahrt oder Hin- und Rückfahrt"
+ ],
+ "itinerary": [
+  {
+   "title": "Zur Haltebucht gehen",
+   "description": "Gehen Sie am Flughafen zum Busbereich vor Terminal 3 und suchen Sie Haltebucht 16, wo der Bus abfährt. Das Personal prüft Ihren Voucher und zeigt Ihnen das richtige Fahrzeug."
+  },
+  {
+   "title": "Fahrt Richtung Vatikan",
+   "description": "Machen Sie es sich mit Ihrem Gepäck an Bord bequem und nutzen Sie das WLAN, während der Bus direkt ins Vatikanviertel fährt. Die Fahrt dauert etwa fünfzig Minuten, der Verkehr kann sie verlängern."
+  },
+  {
+   "title": "Ausstieg in der Via Crescenzio",
+   "description": "Der Bus setzt Sie in der Via Crescenzio ab, einen kurzen Fußweg von den Hotels und Apartments der Gegend entfernt. Beachten Sie, dass manche Wege zu den Unterkünften über Kopfsteinpflaster führen."
+  },
+  {
+   "title": "Zustieg für die Rückfahrt",
+   "description": "Für den Rückweg gehen Sie zur Via Crescenzio nahe der Piazza Cavour, wo ein Mitarbeiter Ihren Voucher ansieht und Ihnen zeigt, wo Sie einsteigen."
+  },
+  {
+   "title": "Ankunft an Terminal 3",
+   "description": "Die Fahrt endet vor der Ankunftshalle von Terminal 3, von wo aus Sie die Abfluggates bequem zu Fuß erreichen. Planen Sie vor Ihrem Flug großzügig Zeit ein."
+  }
+ ],
+ "inclusions": [
+  "Einfache Busfahrt oder Hin- und Rückfahrt, je nach gewählter Option",
+  "Freigepäck",
+  "WLAN an Bord"
+ ],
+ "exclusions": [],
+ "meetingPoint": "Busbereich am Flughafen Fiumicino vor Terminal 3, Haltebucht 16. Für die Rückfahrt: Via Crescenzio nahe der Piazza Cavour.",
+ "faqs": [
+  {
+   "question": "Wo finde ich den Bus am Flughafen Fiumicino?",
+   "answer": "Gehen Sie vor Terminal 3 zum Busbereich und suchen Sie Haltebucht 16. Dort prüft das Personal Ihren Voucher und weist Ihnen den richtigen Bus für die Fahrt nach Rom."
+  },
+  {
+   "question": "Wo fährt der Bus für die Rückfahrt zum Flughafen ab?",
+   "answer": "Die Abfahrtsstelle für die Rückfahrt liegt in der Via Crescenzio nahe der Piazza Cavour. Dort empfängt Sie ein Mitarbeiter, sieht sich Ihren Voucher an und zeigt Ihnen, wo Sie einsteigen."
+  },
+  {
+   "question": "Wie lange dauert die Fahrt?",
+   "answer": "In der Regel etwa fünfzig Minuten. Der römische Verkehr kann die Fahrt jedoch verlängern, planen Sie also zusätzliche Zeit ein, wenn Sie einen Flug erreichen müssen."
+  },
+  {
+   "question": "Fährt der Bus jeden Tag?",
+   "answer": "Ja, der Dienst verkehrt an jedem Tag des Jahres mit vielen Abfahrten zwischen frühem Morgen und spätem Abend. Den aktuellen Fahrplan entnehmen Sie bitte Ihrer Bestätigung."
+  },
+  {
+   "question": "Was ist im Ticket enthalten?",
+   "answer": "Ihr Fahrpreis umfasst je nach gewählter Option eine einfache Fahrt oder Hin- und Rückfahrt, dazu Freigepäck und WLAN im Bus während der Fahrt."
+  }
+ ]
+}

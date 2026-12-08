@@ -1,0 +1,73 @@
+{
+ "slug": "vatican-museums-self-guided-entry-with-host-and-audio-app",
+ "title": "Musées du Vatican en visite libre avec accueil et audioguide",
+ "shortDescription": "Entrée prioritaire aux musées du Vatican et à la chapelle Sixtine avec un hôte qui vous fait entrer et une application d'audioguide.",
+ "description": "Cette option convient aux visiteurs qui préfèrent explorer les musées du Vatican seuls tout en profitant de l'attente réduite à l'entrée habituellement réservée aux groupes organisés. Les billets sont à horaire fixe : vous choisissez un créneau à la réservation et pouvez le modifier jusqu'à la veille.\n\nLe jour J, présentez votre bon à l'hôte local au point de rendez-vous. Il vous mène à l'entrée, vous donne un rapide aperçu de la disposition des lieux et répond à vos questions pour organiser la visite. Après le contrôle de sécurité, vous échangez votre bon contre un billet papier, puis vous avancez à votre rythme pendant les heures d'ouverture habituelles.\n\nL'application d'audioguide se télécharge sur votre téléphone et propose de nombreuses langues, pour comprendre ce que vous regardez sans rejoindre un groupe. Les espaces les plus prisés comprennent les cours du Belvédère et de la Pigne, le musée de sculpture Pio-Clementino, la galerie des Candélabres, les galeries des Tapisseries et des Cartes, le cabinet des Masques, les chambres de Raphaël et enfin la chapelle Sixtine avec le plafond de Michel-Ange. La plupart des visiteurs ont besoin d'environ deux heures et demie, mais vous pouvez rester plus longtemps. Une formule supérieure, avec visite guidée en petit groupe incluant la basilique Saint-Pierre, est proposée séparément. Adoptez une tenue correcte, épaules et genoux couverts.",
+ "highlights": [
+  "Entrée plus rapide organisée par un hôte local",
+  "Billet à créneau horaire modifiable",
+  "Application d'audioguide multilingue",
+  "Cours de la Pigne et du Belvédère",
+  "Chambres de Raphaël et chapelle Sixtine"
+ ],
+ "itinerary": [
+  {
+   "title": "Point de rendez-vous",
+   "description": "Votre hôte vous retrouve près des musées du Vatican, via Tunisi."
+  },
+  {
+   "title": "Entrée et orientation",
+   "description": "L'hôte vous fait entrer, puis explique comment organiser votre parcours."
+  },
+  {
+   "title": "Cours et sculptures",
+   "description": "Découvrez les cours à ciel ouvert et la collection de sculptures antiques."
+  },
+  {
+   "title": "Les galeries",
+   "description": "Traversez les galeries des Candélabres, des Tapisseries et des Cartes."
+  },
+  {
+   "title": "Chambres de Raphaël",
+   "description": "Admirez les salles à fresques décorées pour le pape Jules II."
+  },
+  {
+   "title": "Chapelle Sixtine",
+   "description": "Terminez par le plafond de Michel-Ange et le Jugement dernier."
+  }
+ ],
+ "inclusions": [
+  "Accès prioritaire aux musées du Vatican et à la chapelle Sixtine",
+  "Entrée accompagnée",
+  "Application d'audioguide multilingue",
+  "Visite guidée en petit groupe avec la basilique Saint-Pierre si l'option est choisie",
+  "Tous les frais et taxes"
+ ],
+ "exclusions": [
+  "Nourriture",
+  "Prise en charge et retour à l'hôtel"
+ ],
+ "meetingPoint": "Via Tunisi, 4, 00192 Roma",
+ "faqs": [
+  {
+   "question": "S'agit-il d'une visite guidée ?",
+   "answer": "Non. L'hôte vous fait entrer et vous donne une brève orientation, puis vous explorez seul avec l'application d'audioguide. Une formule guidée est disponible séparément."
+  },
+  {
+   "question": "Puis-je changer de créneau ?",
+   "answer": "Oui. Les heures d'entrée sont fixes, mais vous pouvez modifier votre créneau jusqu'à vingt-quatre heures avant le départ via votre confirmation de réservation."
+  },
+  {
+   "question": "Combien de temps puis-je rester à l'intérieur ?",
+   "answer": "Une fois votre billet en main, restez aussi longtemps que vous le souhaitez pendant les heures d'ouverture habituelles. La plupart des visiteurs passent environ deux heures et demie sur place."
+  },
+  {
+   "question": "Dois-je apporter quelque chose ?",
+   "answer": "Apportez votre bon, un téléphone chargé avec l'application téléchargée et des écouteurs. Prévoyez une tenue couvrant épaules et genoux pour la chapelle Sixtine."
+  },
+  {
+   "question": "Puis-je annuler cette réservation ?",
+   "answer": "L'annulation gratuite est possible. Consultez votre e-mail de confirmation pour la date limite, et notez que les créneaux sont modifiables jusqu'à la veille."
+  }
+ ]
+}

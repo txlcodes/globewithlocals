@@ -1,0 +1,59 @@
+{
+ "slug": "rome-airport-to-city-centre-guide",
+ "title": "Del aeropuerto de Roma al centro",
+ "seoTitle": "Del aeropuerto al centro de Roma: Leonardo Express, taxi y traslado",
+ "description": "Cómo ir de Fiumicino y Ciampino al centro de Roma: el tren Leonardo Express, taxis y traslados privados, con precios y duración.",
+ "intro": [
+  "Roma tiene dos aeropuertos, Fiumicino (FCO) y Ciampino (CIA). Fiumicino es el principal aeropuerto internacional y tiene un tren directo a la ciudad. La mejor opción depende de tu hora de llegada, tu equipaje y las complicaciones que quieras evitar."
+ ],
+ "sections": [
+  {
+   "h": "Tren Leonardo Express desde Fiumicino",
+   "p": [
+    "El Leonardo Express une sin paradas Fiumicino con la estación Roma Termini en unos 32 minutos, con un tren cada 15 minutos aproximadamente. El billete sencillo cuesta 14 euros según Trenitalia, y hay una tarifa de grupo para cuatro personas que viajan juntas que sale más económica por persona. Es un billete distinto de los abonos de transporte urbano, que no son válidos en este tren. Es la opción más previsible si llegas de día."
+   ]
+  },
+  {
+   "h": "Taxi",
+   "p": [
+    "Roma tiene una tarifa fija regulada para los taxis oficiales entre los aeropuertos y el centro. Usa los taxis blancos oficiales de la parada situada fuera de llegadas, pide al conductor que confirme la tarifa fija antes de arrancar y evita a cualquiera que se te acerque dentro de la terminal. Subirse a un taxi parado en plena calle o con conductores no oficiales es el timo clásico de Roma."
+   ]
+  },
+  {
+   "h": "Traslado privado",
+   "p": [
+    "Un traslado privado reservado de antemano te da un precio cerrado y un conductor que te espera en llegadas y sigue tu vuelo si se retrasa. Cuesta más que el tren, pero conviene a familias, a quien lleva mucho equipaje y a quien llega de madrugada o muy tarde. Indica tu número de vuelo al reservar."
+   ]
+  },
+  {
+   "h": "Ciampino",
+   "p": [
+    "Ciampino es más pequeño, está al sureste de la ciudad y lo usan muchas aerolíneas de bajo coste. Hay autobuses lanzadera hasta Termini, además de taxis y traslados privados. Calcula tiempo de sobra, porque la carretera de entrada puede ir lenta."
+   ]
+  }
+ ],
+ "choose": [
+  "Toma el Leonardo Express si llegas de día y vas a Termini.",
+  "Reserva un traslado si llegas tarde, viajas en familia o llevas mucho equipaje.",
+  "Usa solo taxis oficiales de la parada y confirma antes la tarifa.",
+  "Consulta el horario del tren el mismo día, porque el servicio puede suspenderse en algunas fechas."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuánto cuesta el Leonardo Express?",
+   "a": "El billete cuesta 14 euros por trayecto según Trenitalia, y el viaje dura unos 32 minutos."
+  },
+  {
+   "q": "¿A qué distancia está Fiumicino del centro de Roma?",
+   "a": "Entre 30 y 60 minutos, según el medio de transporte y el tráfico."
+  },
+  {
+   "q": "¿Merece la pena un traslado privado desde el aeropuerto?",
+   "a": "Ofrece un precio cerrado y evita las colas de los taxis, sobre todo si llegas tarde."
+  },
+  {
+   "q": "¿Valen los abonos de transporte urbano en el Leonardo Express?",
+   "a": "No. Necesita su propio billete."
+  }
+ ]
+}

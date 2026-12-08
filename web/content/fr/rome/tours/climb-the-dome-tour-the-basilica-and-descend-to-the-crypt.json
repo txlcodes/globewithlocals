@@ -1,0 +1,73 @@
+{
+ "slug": "climb-the-dome-tour-the-basilica-and-descend-to-the-crypt",
+ "title": "Montée à la coupole, visite de la basilique et descente à la crypte",
+ "shortDescription": "Visite guidée d'environ 105 minutes : montée à la coupole de Saint-Pierre, intérieur de la basilique et tombeaux des papes. Rendez-vous sur la place.",
+ "description": "Cette visite à pied réunit les trois parties les plus marquantes de Saint-Pierre : la montée à la coupole, la grande nef et ses œuvres, et le paisible niveau funéraire sous l'église. Elle dure à peu près une heure trois quarts et commence sur l'esplanade devant l'édifice, où le guide retrouve le groupe.\n\nAprès une brève introduction sur la place, vous montez. L'ascension se fait à pied, sans ascenseur sur ce parcours : attendez-vous à un long escalier qui devient étroit et courbe vers le sommet. En chemin, vous voyez de près les mosaïques intérieures de la coupole, dont les dimensions sont difficiles à saisir depuis le sol. Au balcon le plus haut, vous sortez pour profiter de larges vues sur la ville. Par temps clair, on distingue le Colisée, le Panthéon et bien d'autres monuments par-dessus les toits.\n\nDe retour à l'intérieur, vous parcourez la basilique avec votre guide. La construction de l'église a pris bien plus d'un siècle, et les commentaires expliquent pourquoi, ainsi que le rôle des artistes de la Renaissance et du Baroque. Marbres colorés, plafonds dorés et mosaïques raffinées emplissent l'intérieur, et la Pietà de Michel-Ange figure parmi les sculptures que vous verrez.\n\nLa dernière partie descend sous terre jusqu'aux grottes, où des papes sont inhumés et où l'on peut s'approcher de la tombe traditionnellement attribuée à saint Pierre. On y voit aussi des vestiges de l'église antérieure du quatrième siècle et quelques fresques anciennes. La visite revient ensuite sur la place.\n\nSi les grottes ou une partie de la basilique sont fermées ce jour-là, le guide adapte le parcours et s'attarde sur d'autres œuvres de l'église, de sorte que la durée de la visite devrait rester la même. Les musées du Vatican, la chapelle Sixtine et la nécropole ne font pas partie de cette prestation. Vérifiez l'option réservée, car le guide, l'entrée dédiée et le coupe-file dépendent de votre choix.",
+ "highlights": [
+  "Montée à pied à la coupole pour des vues sur tout Rome",
+  "Les mosaïques de la coupole vues de près",
+  "Visite guidée de la basilique et de ses œuvres",
+  "Descente aux grottes et à la tombe attribuée à saint Pierre",
+  "Rendez-vous directement place Saint-Pierre",
+  "Visite courte et ciblée d'environ 105 minutes"
+ ],
+ "itinerary": [
+  {
+   "title": "Place Saint-Pierre",
+   "description": "Rencontre avec le guide, bref aperçu du site et découverte des colonnades pendant environ une demi-heure."
+  },
+  {
+   "title": "Basilique Saint-Pierre",
+   "description": "Parcourez l'intérieur et découvrez son art et son architecture pendant à peu près 45 minutes."
+  },
+  {
+   "title": "Grottes du Vatican",
+   "description": "Descente sous l'église au niveau funéraire pour une visite d'environ 15 minutes."
+  },
+  {
+   "title": "Coupole",
+   "description": "Montée par les escaliers pour les mosaïques et la vue sur les toits, comptez environ 20 minutes."
+  },
+  {
+   "title": "Fin de la visite",
+   "description": "La visite s'achève près de la place Saint-Pierre, à l'un des deux points de dépose."
+  }
+ ],
+ "inclusions": [
+  "Guide professionnel (si cette option est choisie)",
+  "Accès à la coupole par l'escalier",
+  "Entrée à la basilique",
+  "Entrée dédiée (uniquement avec l'option en anglais qui l'inclut)"
+ ],
+ "exclusions": [
+  "Entrée aux musées du Vatican, à la chapelle Sixtine et à la nécropole vaticane",
+  "Coupe-file, sauf avec l'option petit groupe en anglais qui dispose d'une entrée dédiée"
+ ],
+ "meetingPoint": "Largo del Colonnato 5, 00193 Rome, près de la place Saint-Pierre",
+ "faqs": [
+  {
+   "question": "Combien de temps dure cette visite ?",
+   "answer": "L'ensemble dure environ 105 minutes, avec la place, l'intérieur de la basilique, les grottes souterraines et la montée au sommet de la coupole."
+  },
+  {
+   "question": "Y a-t-il un ascenseur jusqu'en haut de la coupole ?",
+   "answer": "Non, la montée se fait uniquement par les escaliers et l'ascenseur ne fait pas partie de cette visite : elle convient aux visiteurs à l'aise dans un long escalier étroit."
+  },
+  {
+   "question": "Où commence la visite ?",
+   "answer": "Le rendez-vous est au Largo del Colonnato 5, à côté de la place Saint-Pierre, et votre e-mail de confirmation précise où trouver votre guide."
+  },
+  {
+   "question": "Que se passe-t-il si les grottes sont fermées ?",
+   "answer": "Si un espace est fermé, votre guide modifie le parcours pour inclure d'autres œuvres et espaces de la basilique : la durée totale de la visite reste la même."
+  },
+  {
+   "question": "La visite comprend-elle les musées du Vatican ?",
+   "answer": "Non, les musées, la chapelle Sixtine et la nécropole ne sont pas inclus : il faudrait réserver ces billets séparément si vous souhaitez les visiter."
+  },
+  {
+   "question": "Puis-je annuler ma réservation ?",
+   "answer": "L'annulation gratuite est proposée et la date limite exacte s'affiche à la réservation : vérifiez-la bien si vos projets risquent de changer avant le jour prévu."
+  }
+ ]
+}

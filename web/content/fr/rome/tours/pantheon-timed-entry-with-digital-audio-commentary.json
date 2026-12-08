@@ -1,0 +1,72 @@
+{
+ "slug": "pantheon-timed-entry-with-digital-audio-commentary",
+ "title": "Panthéon : entrée à heure réservée avec audioguide numérique",
+ "shortDescription": "Billet à horaire réservé pour le Panthéon et audioguide multilingue à télécharger sur votre téléphone, avec l'aide du personnel au point de rendez-vous.",
+ "description": "Le Panthéon se dresse au cœur de Rome depuis près de deux mille ans, et ce billet vous permet de le visiter à l'heure de votre choix. Le personnel vous retrouve à un endroit convenu pour échanger votre bon de réservation contre le billet d'entrée et vous montrer comment installer l'audioguide, puis vous entrez et explorez sans groupe.\n\nL'édifice fut d'abord un temple romain avant d'être transformé en église chrétienne toujours en activité, ce qui explique en partie son remarquable état de conservation. Les commentaires audio, que vous téléchargez sur votre propre téléphone, expliquent comment la structure a été conçue et bâtie, comment sa fonction a évolué au fil des siècles et qui y est inhumé, notamment le peintre Raphaël et certains des premiers rois d'Italie. Une fois téléchargé, l'audioguide fonctionne hors ligne : aucune connexion n'est nécessaire pendant la visite.\n\nÀ l'intérieur, l'attraction principale est l'immense coupole et l'oculus, l'ouverture ronde en son centre qui laisse entrer la lumière du jour et parfois la pluie. Les sols et revêtements muraux en marbre sont bien conservés, et vous pouvez rester sous la coupole aussi longtemps que vous le souhaitez. La visite est autonome : il n'y a pas de guide en personne et vous maîtrisez le rythme.\n\nApportez des écouteurs, car ils ne sont pas fournis et l'audioguide s'apprécie mieux ainsi. Il vous faudra aussi un smartphone et une connexion internet pour le premier téléchargement. La visite dure généralement une heure environ. Les transferts depuis l'hôtel, les repas et l'assurance voyage ne sont pas compris.",
+ "highlights": [
+  "Entrée sur le créneau que vous réservez",
+  "Audioguide numérique en plusieurs langues",
+  "La coupole et l'oculus",
+  "Tombeaux de Raphaël et de rois d'Italie",
+  "Visite à votre rythme"
+ ],
+ "itinerary": [
+  {
+   "title": "Rencontre avec le personnel",
+   "description": "Rendez-vous au point convenu près du Panthéon à l'heure réservée. Le personnel échange votre bon contre le billet d'entrée et vous montre comment installer l'audioguide."
+  },
+  {
+   "title": "Installez votre audioguide",
+   "description": "Téléchargez l'audioguide multilingue sur votre téléphone et branchez vos écouteurs. Une fois téléchargé, il fonctionne hors ligne : pas besoin de connexion à l'intérieur."
+  },
+  {
+   "title": "Entrez au Panthéon",
+   "description": "Entrez sans groupe et découvrez cet édifice qui fut un temple romain avant de devenir une église chrétienne toujours en activité."
+  },
+  {
+   "title": "Sous la coupole",
+   "description": "Levez les yeux vers l'immense coupole et l'oculus qui laisse entrer la lumière, et admirez à votre rythme les sols et les murs de marbre bien conservés."
+  },
+  {
+   "title": "Les tombeaux",
+   "description": "Écoutez les commentaires sur les personnes inhumées ici, dont le peintre Raphaël et certains des premiers rois d'Italie, puis terminez la visite quand vous le souhaitez."
+  }
+ ],
+ "inclusions": [
+  "Billet réservé pour le Panthéon à la date et à l'heure choisies",
+  "Audioguide numérique multilingue, disponible hors ligne après téléchargement",
+  "Aide du personnel au point de rendez-vous pour échanger votre bon et installer l'audioguide",
+  "Visite indépendante à votre rythme"
+ ],
+ "exclusions": [
+  "Guide en personne ou privé",
+  "Appareil audioguide physique",
+  "Écouteurs, à apporter vous-même",
+  "Prise en charge et retour à l'hôtel",
+  "Nourriture et boissons",
+  "Assurance voyage"
+ ],
+ "meetingPoint": "Un point de rendez-vous convenu près du Panthéon ; voir les détails sur votre confirmation de réservation.",
+ "faqs": [
+  {
+   "question": "De quoi ai-je besoin pour l'audioguide ?",
+   "answer": "Apportez un smartphone avec une connexion de données pour le premier téléchargement, ainsi que vos écouteurs, car ni appareil ni casque ne sont fournis avec ce billet."
+  },
+  {
+   "question": "Y a-t-il un guide en personne ?",
+   "answer": "Non, la visite est autonome : vous suivez les commentaires numériques sur votre téléphone et pouvez passer autant de temps que vous voulez dans chaque partie de l'édifice."
+  },
+  {
+   "question": "Où récupérer mon billet ?",
+   "answer": "Le personnel vous attend à un point de rendez-vous convenu, où il échange votre bon de réservation contre le billet d'entrée et vous aide à activer l'audioguide avant d'entrer."
+  },
+  {
+   "question": "Combien de temps faut-il prévoir ?",
+   "answer": "La plupart des visiteurs restent environ une heure, ce qui laisse le temps d'écouter les commentaires, de voir les tombeaux et de savourer quelques minutes de calme sous la coupole."
+  },
+  {
+   "question": "L'audioguide fonctionne-t-il hors ligne ?",
+   "answer": "Oui, une fois téléchargés, les commentaires s'écoutent sans connexion, ce qui est pratique si vous n'avez pas de données à l'étranger."
+  }
+ ]
+}

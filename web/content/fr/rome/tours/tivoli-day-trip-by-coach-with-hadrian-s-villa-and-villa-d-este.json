@@ -1,0 +1,73 @@
+{
+ "slug": "tivoli-day-trip-by-coach-with-hadrian-s-villa-and-villa-d-este",
+ "title": "Excursion à Tivoli en autocar : villa d'Hadrien et villa d'Este",
+ "shortDescription": "Aller-retour de six heures en autocar de Rome à Tivoli, billets inclus pour la villa d'Hadrien et la villa d'Este, deux sites classés à l'UNESCO.",
+ "description": "Tivoli se niche dans les collines à l'est de Rome et abrite deux sites inscrits au patrimoine mondial de l'UNESCO. Cette excursion permet de les voir tous les deux sans avoir à organiser votre transport. Le rendez-vous se fait à un point de départ près de Ponte Mammolo, ou dans le secteur de Castro Pretorio selon les détails de votre réservation, puis vous rejoignez Tivoli en autocar. Les billets d'entrée des deux sites sont inclus : vous n'avez donc pas à faire la queue aux guichets à l'arrivée.\n\nPremière étape : la villa d'Hadrien, l'immense domaine de campagne que l'empereur du IIe siècle fit bâtir pour se retirer loin de la capitale. Vous marchez parmi les vestiges de temples, de thermes, de bassins et d'allées bordées de statues, avec environ quatre-vingt-dix minutes de visite. Il n'y a pas de guide lors de cette excursion : vous explorez librement à l'aide des panneaux et des plans que vous pourrez vous procurer. Après la visite, vous avez le temps de déjeuner à vos frais, dans un café voisin ou avec le repas que vous aurez apporté.\n\nL'autocar poursuit ensuite vers la villa d'Este, un palais Renaissance et ses jardins célèbres pour leurs terrasses et leurs centaines de fontaines. Vous disposez à nouveau de quatre-vingt-dix minutes pour flâner au fil des jeux d'eau, dont la fontaine de Neptune, et profiter des allées ombragées. L'autocar vous ramène ensuite à Rome.\n\nLa journée est détendue mais implique pas mal de marche, souvent sur des sentiers irréguliers ou en pente : portez des chaussures confortables et emportez de l'eau et une protection solaire. Les services d'un guide, la prise en charge à l'hôtel et les repas ne sont pas inclus. Cette excursion convient aux voyageurs qui préfèrent un programme organisé aux transports en commun et qui aiment visiter à leur rythme.",
+ "highlights": [
+  "Transfert aller-retour en autocar depuis Rome",
+  "Entrée à la villa d'Hadrien",
+  "Entrée à la villa d'Este",
+  "Fontaines et jardins en terrasses",
+  "Temps pour déjeuner entre les deux sites"
+ ],
+ "itinerary": [
+  {
+   "title": "Point de départ",
+   "description": "Rendez-vous au point de départ à Rome indiqué dans votre réservation"
+  },
+  {
+   "title": "Trajet en autocar",
+   "description": "Environ trente minutes jusqu'à Tivoli"
+  },
+  {
+   "title": "Villa d'Hadrien",
+   "description": "Environ quatre-vingt-dix minutes de visite libre"
+  },
+  {
+   "title": "Trajet en autocar",
+   "description": "Une vingtaine de minutes jusqu'au second site"
+  },
+  {
+   "title": "Villa d'Este",
+   "description": "Environ quatre-vingt-dix minutes dans le palais et les jardins"
+  },
+  {
+   "title": "Retour",
+   "description": "Retour en autocar au point de départ à Rome"
+  }
+ ],
+ "inclusions": [
+  "Aller-retour en autocar depuis Rome",
+  "Billet d'entrée pour la villa d'Este",
+  "Billet d'entrée pour la villa d'Hadrien",
+  "Chauffeur"
+ ],
+ "exclusions": [
+  "Prise en charge et retour à l'hôtel",
+  "Guide",
+  "Repas et boissons"
+ ],
+ "meetingPoint": "Point de départ près de Castro Pretorio ou de Ponte Mammolo, Rome",
+ "faqs": [
+  {
+   "question": "Un guide est-il inclus dans l'excursion à Tivoli ?",
+   "answer": "Non, il n'y a pas de guide. Vous visitez les deux sites librement avec vos billets d'entrée : vous aurez peut-être envie de vous documenter à l'avance ou d'emporter un guide papier."
+  },
+  {
+   "question": "D'où part l'autocar ?",
+   "answer": "L'autocar part d'un point de rendez-vous à Rome précisé dans votre réservation. La prise en charge à l'hôtel n'est pas proposée : rendez-vous sur place avant l'heure du départ."
+  },
+  {
+   "question": "Le déjeuner est-il compris dans le prix ?",
+   "answer": "Non, les repas et les boissons ne sont pas inclus. Une pause entre les deux sites vous permet d'acheter à déjeuner à proximité ou de manger ce que vous avez apporté."
+  },
+  {
+   "question": "Combien de temps reste-t-on sur chaque site ?",
+   "answer": "Vous disposez d'environ quatre-vingt-dix minutes à la villa d'Hadrien comme à la villa d'Este, auxquelles s'ajoutent les trajets en autocar entre Rome et les deux sites."
+  },
+  {
+   "question": "Comment m'habiller et que faut-il emporter ?",
+   "answer": "Portez de bonnes chaussures de marche, emportez de l'eau et protégez-vous du soleil, car les deux sites impliquent de longues marches sur un terrain irrégulier et offrent peu d'ombre par endroits."
+  }
+ ]
+}

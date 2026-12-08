@@ -1,0 +1,66 @@
+{
+ "slug": "fiumicino-airport-coach-to-termini-or-ostiense-station",
+ "title": "Autocar de Fiumicino a la estación de Termini u Ostiense",
+ "shortDescription": "Billete de autocar de un trayecto entre el aeropuerto de Fiumicino y Termini u Ostiense, con wifi, enchufes y aseo a bordo.",
+ "description": "Este servicio de autocar conecta el aeropuerto de Fiumicino con dos grandes nudos ferroviarios de Roma, Termini y Ostiense, y funciona en ambos sentidos. Los modernos autocares circulan desde primera hora de la mañana hasta última hora de la noche, así que es una opción flexible tanto si aterrizas tarde como si tienes un vuelo temprano. Compras el billete en línea por adelantado, de modo que no tienes que hacer cola en ventanilla, y el personal del punto de embarque te ayuda a subir al vehículo correcto.\n\nEl viaje es sencillo y cómodo. Los asientos están bien acolchados y los autocares tienen wifi gratis para escribir a tus amigos o revisar tus siguientes planes durante el trayecto. Hay enchufes en los asientos para cargar el móvil y un aseo a bordo, muy práctico tras un vuelo largo. Mientras el autocar se acerca a la ciudad puedes ver pasar el paisaje romano, con tramos de campo y las primeras siluetas urbanas.\n\nTermini es la mayor estación de la ciudad, con líneas de metro y muchos autobuses urbanos, lo que la convierte en una base cómoda para llegar a hoteles de todo el centro. Ostiense es una estación más pequeña al sur del núcleo histórico, con buenas conexiones con el metro, los trenes regionales y la zona de la pirámide de Cestio. Al reservar, elige la parada más cercana a tu alojamiento.\n\nEste billete es solo de transporte, así que no cubre manipulación de equipaje, comidas ni propinas. Llega a la parada de salida con un poco de antelación y ten tu confirmación a mano en el móvil, porque el personal puede pedirla antes de subir.",
+ "highlights": [
+  "Servicio en ambos sentidos",
+  "Elige la estación de Termini u Ostiense",
+  "Con el billete reservado evitas las ventanillas",
+  "Wifi gratis a bordo",
+  "Enchufes en los asientos",
+  "Aseo en el autocar"
+ ],
+ "itinerary": [
+  {
+   "title": "Elige tu billete",
+   "description": "Compra el billete en línea por adelantado para no hacer cola en ventanilla. Elige Termini u Ostiense, la que esté más cerca de tu alojamiento."
+  },
+  {
+   "title": "Llega al punto de embarque",
+   "description": "Llega a la parada con un poco de antelación y ten la confirmación a mano en el móvil. El personal te ayuda a subir al vehículo correcto."
+  },
+  {
+   "title": "Acomódate a bordo",
+   "description": "Ocupa un asiento acolchado, usa el wifi gratis para escribir o revisar tus planes y carga el móvil en los enchufes. Hay aseo a bordo."
+  },
+  {
+   "title": "Contempla el paisaje",
+   "description": "Disfruta del trayecto mientras el autocar entra en la ciudad, con tramos de campo y las primeras siluetas urbanas."
+  },
+  {
+   "title": "Llegada a la estación",
+   "description": "Baja en Termini, la mayor estación, con metro y muchos autobuses, o en Ostiense, con conexión al metro y los trenes regionales."
+  }
+ ],
+ "inclusions": [
+  "Autocar entre el aeropuerto de Fiumicino y Roma Termini u Ostiense",
+  "Wifi gratis a bordo",
+  "Enchufes en los asientos",
+  "Aseo a bordo"
+ ],
+ "exclusions": [],
+ "meetingPoint": "Parada de autocar en el aeropuerto de Fiumicino, o en Termini u Ostiense para el regreso",
+ "faqs": [
+  {
+   "question": "¿Puedo usar este billete en ambos sentidos?",
+   "answer": "El servicio une el aeropuerto con Termini u Ostiense, y al reservar eliges el sentido y la estación que encajen con tu viaje."
+  },
+  {
+   "question": "¿Tengo que imprimir el billete?",
+   "answer": "Normalmente sirve la copia digital en el móvil, así que ten la confirmación a mano y enséñasela al personal del punto de embarque si te la piden."
+  },
+  {
+   "question": "¿Qué servicios tiene el autocar?",
+   "answer": "Tiene wifi gratis, enchufes en los asientos y aseo a bordo, lo que hace cómodo el traslado tras un vuelo largo."
+  },
+  {
+   "question": "¿Cuánto dura el trayecto?",
+   "answer": "El traslado dura una hora aproximadamente, aunque el tráfico puede alargarlo, así que deja tiempo extra cuando vayas al aeropuerto a tomar un vuelo."
+  },
+  {
+   "question": "¿Y si tengo que cancelar?",
+   "answer": "Hay cancelación gratuita hasta el plazo indicado en la página de reserva, así que cancela antes de ese momento si cambian tus planes."
+  }
+ ]
+}

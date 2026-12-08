@@ -1,0 +1,34 @@
+{
+ "slug": "best-night-tours-rome",
+ "title": "Les meilleures visites de nuit et en soirée à Rome",
+ "seoTitle": "Visites de nuit à Rome : balades du soir, coucher de soleil et dîner",
+ "description": "Visites en soirée et de nuit à Rome : monuments illuminés, balades au crépuscule, soirées gourmandes et conseils pour voir Rome la nuit.",
+ "intro": [
+  "À la nuit tombée, Rome est plus fraîche, plus calme et magnifiquement éclairée. Les visites du soir sont une bonne réponse aux chaudes journées d'été.",
+  "Les options vont de la balade au coucher du soleil aux dîners et visites gourmandes."
+ ],
+ "sections": [
+  {
+   "h": "Ce que l'on voit la nuit",
+   "p": [
+    "Le Colisée, le secteur du Forum, la place Navone, la fontaine de Trevi et le Panthéon sont tous illuminés et bien moins fréquentés le soir. Les intérieurs comme le Vatican ferment plus tôt dans la journée."
+   ]
+  },
+  {
+   "h": "Les soirées d'été",
+   "p": [
+    "En juillet et août, il fait trop chaud pour marcher à midi. Un départ en soirée offre des températures agréables et une longue lumière."
+   ]
+  }
+ ],
+ "choose": [
+  "Vérifiez l'heure de départ et le point d'arrivée pour rentrer facilement.",
+  "Vérifiez si le dîner ou les boissons sont inclus."
+ ],
+ "faqs": [
+  {
+   "q": "Rome est-elle sûre la nuit ?",
+   "a": "Les quartiers touristiques du centre sont animés et généralement agréables le soir. Prenez les précautions habituelles en ville et méfiez-vous des pickpockets dans la foule."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "timed-vatican-entry-ticket-with-onsite-help",
+ "title": "Entrada al Vaticano con horario y ayuda presencial",
+ "shortDescription": "Entrada con hora reservada a los museos papales y la capilla pintada, entregada por un representante. Evitas la cola general y vas por libre.",
+ "description": "La visita a este enorme complejo puede estropearse fácilmente por esperar en la fila equivocada, así que esta entrada se basa en una hora de acceso reservada. Recoges tu entrada en el punto de encuentro acordado, te diriges al acceso y pasas a tu hora en lugar de unirte a la multitud.\n\nUna vez dentro, la ruta la diseñas tú. Una buena primera parada es el Patio de la Piña, un amplio espacio abierto con una bonita vista hacia la cúpula de la basílica. Muy cerca, las galerías del Pío-Clementino guardan escultura clásica, y la Galería de los Mapas es un largo corredor con mapas pintados de las regiones italianas en paredes y techo.\n\nMás adelante, las Estancias de Rafael contienen frescos del Renacimiento, entre ellos la famosa Escuela de Atenas, que muestra a los filósofos reunidos bajo una sala de arcos. También puedes ver los Apartamentos Borgia y una sala de tapices que usa la perspectiva pintada para crear una profundidad sorprendente.\n\nLa visita termina en la Capilla Sixtina, cuya bóveda de Miguel Ángel incluye la Creación de Adán, mientras el Juicio Final ocupa la pared del altar. Allí los guías no pueden hablar y se pide silencio, así que tómate tu tiempo mirando hacia arriba.\n\nAl principio hay un representante disponible para resolver dudas sobre el acceso. No incluye visita guiada, y la basílica contigua es de entrada libre pero no forma parte de esta entrada, así que planifícala aparte. Habrá controles de seguridad y un código de vestimenta que exige hombros y rodillas cubiertos.",
+ "highlights": [
+  "Hora de entrada reservada que evita la cola general",
+  "Representante en el lugar para ayudarte a entrar",
+  "Patio de la Piña con vistas a la cúpula",
+  "Galería de los Mapas y Estancias de Rafael",
+  "La bóveda y el Juicio Final de Miguel Ángel",
+  "Recorre por libre todo el tiempo que quieras"
+ ],
+ "itinerary": [
+  {
+   "title": "Recoge tu entrada",
+   "description": "Recoge tu entrada de manos del representante en el punto acordado. Puede resolver tus dudas sobre el acceso, así que pregunta lo que necesites antes de ir a la entrada."
+  },
+  {
+   "title": "Entra a tu hora",
+   "description": "Ve al acceso y pasa a la hora reservada en lugar de unirte a la multitud. Habrá controles de seguridad; lleva hombros y rodillas cubiertos."
+  },
+  {
+   "title": "Explora las galerías",
+   "description": "Elige tu propia ruta. Para en el Patio de la Piña para ver la cúpula de la basílica y visita después las galerías del Pío-Clementino y la Galería de los Mapas."
+  },
+  {
+   "title": "Las Estancias de Rafael",
+   "description": "Continúa hasta las Estancias de Rafael para ver el fresco de la Escuela de Atenas. También puedes visitar los Apartamentos Borgia y la sala de tapices con su perspectiva pintada."
+  },
+  {
+   "title": "Final en la Capilla Sixtina",
+   "description": "Termina bajo la bóveda de Miguel Ángel con la Creación de Adán, mientras el Juicio Final ocupa la pared del altar. En la capilla se pide silencio, así que contémplala sin prisa."
+  }
+ ],
+ "inclusions": [
+  "Entrada con horario a los museos papales y la capilla pintada",
+  "Turno de acceso reservado",
+  "Acceso que evita la cola general de taquilla",
+  "Ayuda de un representante en el lugar"
+ ],
+ "exclusions": [
+  "Visita guiada",
+  "Entrada a la basílica, que es gratuita pero no forma parte de esta entrada"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "¿Cuánto suele durar la visita?",
+   "answer": "La mayoría dedica unas tres horas, aunque el complejo es tan grande que podrías quedarte más con gusto. Prevé tiempo extra para los controles y para llegar al acceso."
+  },
+  {
+   "question": "¿Incluye guía?",
+   "answer": "No incluye guía. Recorres por libre con tu entrada reservada, así que plantéate leer antes sobre lo más destacado o llevar una audioguía si quieres explicaciones."
+  },
+  {
+   "question": "¿Puedo visitar la basílica con esta entrada?",
+   "answer": "La basílica contigua es de entrada libre, pero no está cubierta por esta reserva. Planifícala aparte y cuenta con cola y control de seguridad antes de entrar."
+  },
+  {
+   "question": "¿Cuál es el código de vestimenta?",
+   "answer": "Hay que llevar hombros y rodillas cubiertos para entrar en los museos y la capilla. Conviene llevar un pañuelo ligero o pantalón largo, sobre todo en verano cuando hace calor."
+  },
+  {
+   "question": "¿Qué pasa si llego tarde a mi turno?",
+   "answer": "Llegar tarde puede suponer perder la entrada reservada, así que procura estar en el punto de encuentro con margen. Si te retrasas, contacta enseguida con atención al cliente con los datos de tu confirmación."
+  }
+ ]
+}

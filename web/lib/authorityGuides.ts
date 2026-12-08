@@ -119,7 +119,7 @@ export const GUIDE_PAGES: AuthorityPage[] = [
     ],
     faqs: [
       { q: 'Is 3 days enough for Rome?', a: 'Yes for the main sights: the Colosseum and Forum, the Vatican and the historic centre. You will not see everything, but you will cover the essentials at a comfortable pace.' },
-      { q: 'What should I book in advance?', a: 'The Colosseum and the Vatican Museums, which use timed entry and sell out in busy months. The Pantheon also uses ticketed entry.' },
+      { q: 'What should I book in advance?', a: 'The Colosseum and the Vatican Museums, which use timed entry and are very busy in peak months. The Pantheon also uses ticketed entry.' },
       { q: 'Can I do Rome in 2 days?', a: 'Yes. Keep the Vatican as one day, and combine ancient Rome with the historic centre into the other, with an early start and a lot of walking.' },
       { q: 'How do I get around between sights?', a: 'Most of the centre is walkable. Use the metro or a bus for the longer links, for example to the Vatican, and see our guide to getting around Rome.' },
     ],
@@ -218,7 +218,7 @@ export const GUIDE_PAGES: AuthorityPage[] = [
         'The Forum Pass SUPER covers the Roman Forum, Palatine Hill and a set of additional sites, but the official ticket page states that it does not give access to the Colosseum. If you want to enter the Colosseum, you need a ticket that includes it.',
       ] },
       { h: 'Arena floor and underground', p: [
-        'Higher-tier options add access to the arena floor and the underground chambers, and some include the upper levels. These are limited, timed and sell out first, and they usually run as guided visits. Choose one if the chambers under the arena are the part you most want to see.',
+        'Higher-tier options add access to the arena floor and the underground chambers, and some include the upper levels. These are limited and timed, and they usually run as guided visits. Choose one if the chambers under the arena are the part you most want to see.',
       ] },
       { h: 'Prices and who gets in free', p: [
         'Prices differ between the official site and resellers, and the official figures change, so use the official ticketing site of the Colosseum archaeological park for the current price. Under-18s generally enter free with proof of age, and reduced prices exist for some young EU visitors.',
@@ -237,7 +237,7 @@ export const GUIDE_PAGES: AuthorityPage[] = [
     faqs: [
       { q: 'Does the Colosseum ticket include the Roman Forum?', a: 'The standard Colosseum ticket covers the Forum and Palatine Hill as well, valid for 24 hours.' },
       { q: 'Can I use the Forum Pass SUPER for the Colosseum?', a: 'No. The official page says the Forum Pass SUPER is not valid for access to the Colosseum.' },
-      { q: 'Do I need to book the Colosseum in advance?', a: 'Yes. Entry is timed and busy dates sell out, so book as soon as your dates are fixed.' },
+      { q: 'Do I need to book the Colosseum in advance?', a: 'Yes. Entry is timed, so book as soon as your dates are fixed.' },
       { q: 'Is there a dress code at the Colosseum?', a: 'No formal dress code. Wear comfortable shoes, because the ground is uneven, and bring water and sun protection in summer.' },
     ],
     terms: ['colosseum'], related: ['best-colosseum-tours-rome', 'best-skip-the-line-tickets-rome', 'rome-3-day-itinerary', 'best-time-to-visit-rome'],

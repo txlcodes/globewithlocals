@@ -1,0 +1,65 @@
+{
+ "slug": "shared-coach-between-fiumicino-airport-and-the-vatican-area",
+ "title": "Autocar partagé entre l'aéroport de Fiumicino et le quartier du Vatican",
+ "shortDescription": "Liaison quotidienne en autocar entre Fiumicino et le Vatican, environ 50 minutes, avec soute à bagages et Wi-Fi. Aller simple ou aller-retour.",
+ "description": "Ce service d'autocar régulier relie l'aéroport de Fiumicino à un point de prise en charge et de dépose proche du Vatican. Il fonctionne tous les jours de l'année et convient donc aux vols matinaux, aux arrivées tardives et à tout ce qui se situe entre les deux. Vous choisissez un aller simple ou un aller-retour à la réservation, et le trajet dure à peu près cinquante minutes, même si la circulation romaine peut l'allonger.\n\nÀ votre arrivée à l'aéroport, rendez-vous à la zone des autocars devant le Terminal 3, d'où le service part de l'emplacement 16. Du personnel est présent pour vérifier votre bon et vous indiquer le bon véhicule. L'autocar se dirige ensuite directement vers le quartier du Vatican et vous dépose Via Crescenzio, à quelques pas des hôtels et appartements du secteur.\n\nPour retourner à l'aéroport, le départ se fait Via Crescenzio, près de la Piazza Cavour. Un membre du personnel vous y attend, regarde votre bon et vous montre où embarquer. L'autocar termine sa course devant le hall des arrivées du Terminal 3, d'où il est facile de rejoindre à pied les portes d'embarquement.\n\nLes départs sont nombreux tout au long de la journée. Les services vers l'aéroport commencent avant quatre heures du matin et se poursuivent jusqu'au soir, avec des prises en charge dans le secteur de Termini, au Vatican et dans le quartier Aurelia. Les services au départ de l'aéroport circulent du petit matin jusqu'après minuit. Les conditions de circulation à Rome étant imprévisibles, prévoyez une marge confortable avant un vol et réservez le retour à l'avance. Une soute à bagages est disponible et les véhicules sont équipés du Wi-Fi, ce qui aide à patienter dans les embouteillages. Consultez les horaires joints à votre confirmation, car ils peuvent être actualisés en cours d'année, et gardez votre bon prêt sur votre téléphone ou imprimé. Si vous logez à l'hôtel, demandez à la réception combien de temps il faut pour rejoindre à pied l'arrêt de la Via Crescenzio afin de partir à l'heure. Les voyageurs avec des valises lourdes noteront que le trajet à pied entre l'arrêt et certains hébergements comporte des trottoirs pavés. Les familles apprécieront la simplicité du service, puisqu'il n'y a aucun tarif à négocier, et le prix fixe facilite le budget. Si votre vol est tôt, envisagez de prendre l'un des premiers départs du matin plutôt qu'un autocar plus tardif, car un vol manqué est bien plus difficile à rattraper qu'une longue attente au terminal.",
+ "highlights": [
+  "Service quotidien toute l'année",
+  "Emplacement 16 devant le Terminal 3 à l'aéroport",
+  "Dépose près du Vatican, Via Crescenzio",
+  "Départ du retour près de la Piazza Cavour",
+  "Bagages autorisés et Wi-Fi à bord",
+  "Tarifs aller simple ou aller-retour"
+ ],
+ "itinerary": [
+  {
+   "title": "Rejoignez l'emplacement",
+   "description": "À l'aéroport, allez à la zone des autocars devant le Terminal 3 et cherchez l'emplacement 16, d'où part le service. Le personnel vérifie votre bon et vous indique le bon véhicule."
+  },
+  {
+   "title": "En route vers le Vatican",
+   "description": "Installez-vous avec vos bagages et profitez du Wi-Fi pendant que l'autocar file directement vers le quartier du Vatican. Comptez à peu près cinquante minutes, davantage selon la circulation."
+  },
+  {
+   "title": "Descente Via Crescenzio",
+   "description": "L'autocar vous dépose Via Crescenzio, à quelques pas des hôtels et appartements du secteur. Sachez que certains trajets vers les hébergements comportent des trottoirs pavés."
+  },
+  {
+   "title": "Le trajet retour",
+   "description": "Pour repartir, rendez-vous Via Crescenzio près de la Piazza Cavour, où un membre du personnel regarde votre bon et vous montre où embarquer."
+  },
+  {
+   "title": "Arrivée au Terminal 3",
+   "description": "L'autocar termine sa course devant le hall des arrivées du Terminal 3, d'où il est facile de rejoindre les portes d'embarquement à pied. Prévoyez large avant votre vol."
+  }
+ ],
+ "inclusions": [
+  "Trajet en autocar aller simple ou aller-retour, selon l'option choisie",
+  "Franchise bagages",
+  "Wi-Fi à bord"
+ ],
+ "exclusions": [],
+ "meetingPoint": "Zone des autocars de l'aéroport de Fiumicino devant le Terminal 3, emplacement 16. Pour le retour, Via Crescenzio près de la Piazza Cavour.",
+ "faqs": [
+  {
+   "question": "Où trouver l'autocar à l'aéroport de Fiumicino ?",
+   "answer": "Sortez devant le Terminal 3 jusqu'à la zone des autocars et cherchez l'emplacement 16 : le personnel y vérifie votre bon et vous dirige vers le bon véhicule pour Rome."
+  },
+  {
+   "question": "D'où part l'autocar pour le retour à l'aéroport ?",
+   "answer": "Le départ du retour se fait Via Crescenzio près de la Piazza Cavour, où un membre du personnel vous accueille, regarde votre bon et vous montre où embarquer."
+  },
+  {
+   "question": "Combien de temps dure le trajet ?",
+   "answer": "Le trajet prend généralement une cinquantaine de minutes, mais la circulation romaine peut le rallonger : prévoyez une marge si vous devez prendre un vol."
+  },
+  {
+   "question": "L'autocar circule-t-il tous les jours ?",
+   "answer": "Oui, le service fonctionne tous les jours de l'année avec de nombreux départs entre le petit matin et la fin de soirée, mais consultez votre confirmation pour les horaires en vigueur."
+  },
+  {
+   "question": "Que comprend le billet ?",
+   "answer": "Votre tarif couvre un aller simple ou un aller-retour, selon l'option choisie, ainsi qu'une franchise bagages et le Wi-Fi à bord pendant le trajet."
+  }
+ ]
+}

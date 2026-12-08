@@ -1,0 +1,74 @@
+{
+ "slug": "private-transfer-fiumicino-rome-civitavecchia",
+ "title": "Transfert privé entre l'aéroport de Fiumicino, Rome et Civitavecchia",
+ "shortDescription": "Trajet privé entre Fiumicino et Rome ou le port de Civitavecchia, de 1 à 14 passagers, avec une heure d'attente aux arrivées.",
+ "description": "Arriver en Italie après un long vol est plus simple quand quelqu'un vous attend. Ce transfert privé relie l'aéroport de Fiumicino au centre de Rome ou au port de croisière de Civitavecchia, et se réserve dans les deux sens, pour les voyageurs seuls, les couples, les familles et les groupes jusqu'à quatorze personnes.\n\nPour les arrivées à l'aéroport, votre chauffeur vous retrouve dans la zone des arrivées, et soixante minutes d'attente sont comprises pour que le contrôle des passeports et la récupération des bagages ne soient pas source de stress. Choisissez un créneau qui laisse le temps nécessaire à ces formalités et, pour un vol intérieur, indiquez plutôt l'heure d'atterrissage prévue. Pour les trajets au départ d'un hôtel à Rome ou à Civitavecchia, l'heure choisie est celle à laquelle vous souhaitez être pris en charge, avec quinze minutes d'attente à l'hôtel.\n\nLe véhicule est adapté à votre groupe et à vos bagages. De un à trois passagers voyagent en berline, quatre en SUV, cinq en monospace, six à huit en minibus et neuf à quatorze dans un minibus plus grand, chacun avec de la place pour une valise standard de 22 pouces par personne. Tous les véhicules sont climatisés, et les frais et taxes sont compris.\n\nLe tarif standard couvre le centre de Rome et Civitavecchia. Si votre adresse se trouve hors de ces zones, un supplément calculé selon l'emplacement exact s'applique. Veuillez indiquer un numéro WhatsApp et les détails de votre vol ou de votre hôtel pour que le chauffeur confirme le point de rendez-vous précis. La circulation à Rome peut être dense : prévoyez une marge en choisissant votre heure.",
+ "highlights": [
+  "Trajet privé, sans autres passagers",
+  "Véhicules de un à quatorze voyageurs",
+  "Une heure d'attente comprise pour les arrivées à l'aéroport",
+  "Dessert le centre de Rome et le port de Civitavecchia",
+  "Véhicule climatisé, frais et taxes compris",
+  "Le chauffeur se coordonne par WhatsApp avant l'arrivée"
+ ],
+ "itinerary": [
+  {
+   "title": "Confirmation du point de rendez-vous",
+   "description": "Vous indiquez un numéro WhatsApp et les détails de votre vol ou de votre hôtel pour que le chauffeur confirme le point de rendez-vous précis avant le trajet."
+  },
+  {
+   "title": "Arrivée à l'aéroport",
+   "description": "Votre chauffeur vous retrouve aux arrivées de l'aéroport de Fiumicino, avec soixante minutes d'attente comprises pour passer les contrôles et récupérer vos bagages sans stress."
+  },
+  {
+   "title": "Rendez-vous à votre hôtel",
+   "description": "Pour les départs d'un hôtel à Rome ou à Civitavecchia, le chauffeur vient à l'heure choisie, avec quinze minutes d'attente à l'hôtel."
+  },
+  {
+   "title": "Un véhicule adapté",
+   "description": "Vous voyagez dans un véhicule climatisé adapté à votre groupe, de la berline pour un à trois passagers au grand minibus pour neuf à quatorze."
+  },
+  {
+   "title": "Arrivée à destination",
+   "description": "Vous rejoignez le centre de Rome ou le port de croisière de Civitavecchia. Frais et taxes sont compris, mais les adresses hors de ces zones entraînent un supplément."
+  }
+ ],
+ "inclusions": [
+  "Véhicule privé climatisé",
+  "Transport privé",
+  "Tous les frais et taxes",
+  "60 minutes d'attente à l'aéroport",
+  "15 minutes d'attente à l'hôtel lorsque cette option est choisie",
+  "Véhicule adapté au groupe : berline, SUV, monospace ou minibus"
+ ],
+ "exclusions": [
+  "Prises en charge hors du centre de Rome ou de Civitavecchia",
+  "Temps d'attente supplémentaire",
+  "Accueil avec pancarte",
+  "Supplément pour un véhicule supérieur si les bagages dépassent la capacité",
+  "Déposes hors du centre de Rome, de Civitavecchia ou de l'aéroport"
+ ],
+ "meetingPoint": "Arrivées de l'aéroport de Fiumicino, ou votre hôtel à Rome ou Civitavecchia, confirmé au préalable par le chauffeur",
+ "faqs": [
+  {
+   "question": "Quel temps d'attente est compris à l'aéroport ?",
+   "answer": "La réservation comprend soixante minutes d'attente à partir de l'atterrissage, une marge confortable pour l'immigration, la douane et la récupération des bagages au terminal."
+  },
+  {
+   "question": "Combien de personnes peuvent voyager ensemble ?",
+   "answer": "Les véhicules vont de la berline jusqu'à trois personnes aux grands minibus de quatorze places, avec de la place pour environ une valise standard par passager."
+  },
+  {
+   "question": "Et si mon hôtel est hors du centre ?",
+   "answer": "Les tarifs standard couvrent uniquement le centre de Rome et Civitavecchia. Pour les autres adresses, un supplément calculé selon l'emplacement précis s'applique : contactez le prestataire avant de réserver."
+  },
+  {
+   "question": "Quelles informations fournir après la réservation ?",
+   "answer": "Un numéro WhatsApp ainsi que votre numéro de vol ou l'adresse de l'hôtel, pour que le chauffeur confirme le point de rendez-vous exact et vous contacte si les horaires changent le jour même."
+  },
+  {
+   "question": "Quelle heure choisir pour une prise en charge à l'hôtel ?",
+   "answer": "Pour les trajets vers l'aéroport, l'heure choisie est celle à laquelle vous souhaitez quitter l'hôtel : prévoyez une marge pour la circulation à Rome et l'enregistrement au terminal."
+  }
+ ]
+}

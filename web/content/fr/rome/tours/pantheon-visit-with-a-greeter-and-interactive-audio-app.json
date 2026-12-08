@@ -1,0 +1,57 @@
+{
+ "slug": "pantheon-visit-with-a-greeter-and-interactive-audio-app",
+ "title": "Visite du Panthéon avec accueil et application audio interactive",
+ "shortDescription": "Entrée au Panthéon, un hôte local pour vous aider à l'entrée et une application audio multilingue pour une heure de visite libre et détendue.",
+ "description": "Cette formule se situe entre le simple billet et la visite guidée complète. Un hôte local chaleureux vous retrouve près du Panthéon, vous aide à entrer et vous donne quelques conseils pour profiter au mieux de votre temps. Ensuite, vous entrez seul et explorez à votre rythme avec une application audio interactive sur votre téléphone.\n\nLe Panthéon est l'un des édifices de la Rome antique les mieux conservés, et il est utilisé depuis environ deux mille ans. À l'intérieur, levez les yeux vers l'immense coupole et l'oculus, l'ouverture circulaire à son sommet, puis admirez les énormes colonnes du portique et l'intérieur en marbre. L'application vous parle de l'architecture, des empereurs, des artistes et des histoires liées au lieu, en plusieurs langues, et vous écoutez les passages qui vous intéressent.\n\nLe point de rendez-vous se trouve piazza Capranica, à quelques pas du monument. La visite prend généralement environ une heure, assez pour écouter le commentaire principal et faire le tour tranquillement. Elle convient aux voyageurs qui souhaitent un peu plus d'aide qu'avec un simple billet, sans suivre un meneur pendant une longue visite guidée.\n\nApportez vos propres écouteurs et assurez-vous que votre téléphone dispose de données mobiles ou d'un téléchargement prêt, car ni écouteurs ni appareil audio ne sont fournis. Il n'y a pas de guide en direct à l'intérieur. Adoptez une tenue respectueuse, le Panthéon étant une église en activité, et vérifiez les horaires d'ouverture sur votre confirmation.",
+ "highlights": [
+  "Un hôte local vous aide à l'entrée",
+  "Application audio interactive en plusieurs langues",
+  "Coupole, oculus et colonnes antiques",
+  "Visite libre à votre rythme",
+  "Rendez-vous piazza Capranica"
+ ],
+ "itinerary": [
+  {
+   "title": "Point de rendez-vous",
+   "description": "Retrouvez votre hôte piazza Capranica."
+  },
+  {
+   "title": "Panthéon",
+   "description": "Environ une heure de découverte avec l'application audio."
+  }
+ ],
+ "inclusions": [
+  "Billet d'entrée au Panthéon",
+  "Accès à l'application interactive",
+  "Audioguide en plusieurs langues",
+  "Aide d'un hôte au point de rendez-vous"
+ ],
+ "exclusions": [
+  "Guide en direct",
+  "Écouteurs",
+  "Appareil audio et connexion internet"
+ ],
+ "meetingPoint": "Piazza Capranica, Rome, à quelques pas du Panthéon.",
+ "faqs": [
+  {
+   "question": "Y a-t-il un guide en direct ?",
+   "answer": "Non, vous visitez seul avec l'application audio interactive, mais un hôte vous retrouve auparavant pour vous aider à entrer et vous expliquer le déroulement."
+  },
+  {
+   "question": "Que dois-je apporter ?",
+   "answer": "Apportez un smartphone, une connexion de données ou un téléchargement effectué à l'avance, ainsi que vos écouteurs, car ni écouteurs ni appareil audio ne sont fournis."
+  },
+  {
+   "question": "Où retrouver l'hôte ?",
+   "answer": "Le rendez-vous est piazza Capranica, à quelques pas du Panthéon. L'hôte vous aidera pour l'entrée et la mise en route de l'application audio."
+  },
+  {
+   "question": "Combien de temps dure la visite ?",
+   "answer": "Comptez environ une heure, ce qui laisse le temps de suivre le commentaire principal, de contempler la coupole et de parcourir l'intérieur sans vous presser."
+  },
+  {
+   "question": "Quelles langues l'application propose-t-elle ?",
+   "answer": "L'expérience audio est proposée en plusieurs langues et vous devriez pouvoir choisir la vôtre dans l'application ; consultez toutefois votre confirmation pour la liste complète."
+  }
+ ]
+}

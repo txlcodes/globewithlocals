@@ -1,0 +1,34 @@
+{
+ "slug": "best-night-tours-rome",
+ "title": "Los mejores tours nocturnos en Roma",
+ "seoTitle": "Mejores tours nocturnos en Roma: paseos, atardecer y cena",
+ "description": "Tours de tarde y noche en Roma: monumentos iluminados, paseos al atardecer, veladas de comida y vino y consejos para ver la ciudad de noche.",
+ "intro": [
+  "Roma de noche es más fresca, más tranquila y está bellamente iluminada. Los tours vespertinos son una buena respuesta a los días calurosos del verano.",
+  "Las opciones van desde paseos al atardecer hasta cenas y rutas gastronómicas."
+ ],
+ "sections": [
+  {
+   "h": "Qué se puede ver de noche",
+   "p": [
+    "El Coliseo, la zona del Foro, la Piazza Navona, la Fontana di Trevi y el Panteón están iluminados y con mucha menos gente por la noche. Los interiores, como el Vaticano, cierran antes."
+   ]
+  },
+  {
+   "h": "Las noches de verano",
+   "p": [
+    "En julio y agosto hace demasiado calor para caminar a mediodía. Empezar por la tarde permite disfrutar de temperaturas agradables y luz hasta tarde."
+   ]
+  }
+ ],
+ "choose": [
+  "Mira la hora de inicio y el punto final para volver fácilmente.",
+  "Comprueba si incluye cena o bebidas."
+ ],
+ "faqs": [
+  {
+   "q": "¿Es segura Roma de noche?",
+   "a": "Las zonas turísticas céntricas están animadas y en general son tranquilas por la noche. Toma las precauciones normales de una ciudad y vigila a los carteristas entre la multitud."
+  }
+ ]
+}

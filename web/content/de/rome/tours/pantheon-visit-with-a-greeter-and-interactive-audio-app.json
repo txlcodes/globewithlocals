@@ -1,0 +1,57 @@
+{
+ "slug": "pantheon-visit-with-a-greeter-and-interactive-audio-app",
+ "title": "Pantheon mit Empfang vor Ort und interaktiver Audio-App",
+ "shortDescription": "Eintritt ins Pantheon mit Hilfe beim Einlass durch eine Betreuungsperson und mehrsprachiger Audio-App für eine entspannte Stunde auf eigene Faust.",
+ "description": "Diese Option liegt zwischen einem reinen Ticket und einer vollständigen Führung. Eine freundliche Betreuungsperson empfängt Sie in der Nähe des Pantheons, hilft beim Einlass und gibt ein paar Tipps, wie Sie Ihre Zeit am besten nutzen. Danach gehen Sie allein hinein und erkunden das Bauwerk im eigenen Tempo mit einer interaktiven Audio-App auf Ihrem Handy.\n\nDas Pantheon ist eines der am besten erhaltenen Gebäude des antiken Rom und wird seit rund zweitausend Jahren genutzt. Schauen Sie drinnen hinauf zur gewaltigen Kuppel und zum Opaion, der runden Öffnung an ihrem Scheitel, und bewundern Sie die mächtigen Säulen der Vorhalle und den Marmorschmuck im Inneren. Die App erzählt in mehreren Sprachen von Architektur, Kaisern, Künstlern und den Geschichten rund um den Ort, und Sie hören nur die Abschnitte, die Sie interessieren.\n\nDer Treffpunkt ist an der Piazza Capranica, wenige Gehminuten vom Monument entfernt. Der Besuch dauert meist etwa eine Stunde, genug, um den Hauptkommentar zu hören und gemütlich herumzugehen. Er passt zu Reisenden, die etwas mehr Unterstützung wünschen als bei einem einfachen Ticket, aber keiner Gruppenleitung auf einer langen Führung folgen möchten.\n\nBringen Sie eigene Kopfhörer mit und sorgen Sie dafür, dass Ihr Handy über mobile Daten verfügt oder der Download bereitsteht, denn weder Kopfhörer noch ein Audiogerät werden gestellt. Im Gebäude gibt es keinen Live-Guide. Kleiden Sie sich respektvoll, da das Pantheon eine aktiv genutzte Kirche ist, und prüfen Sie die Öffnungszeiten in Ihrer Bestätigung.",
+ "highlights": [
+  "Betreuungsperson hilft beim Einlass",
+  "Interaktive Audio-App in mehreren Sprachen",
+  "Kuppel, Opaion und antike Säulen",
+  "Auf eigene Faust im eigenen Tempo",
+  "Treffpunkt an der Piazza Capranica"
+ ],
+ "itinerary": [
+  {
+   "title": "Treffpunkt",
+   "description": "Treffen Sie Ihre Betreuungsperson an der Piazza Capranica."
+  },
+  {
+   "title": "Pantheon",
+   "description": "Etwa eine Stunde Erkundung mit der Audio-App."
+  }
+ ],
+ "inclusions": [
+  "Eintrittsticket für das Pantheon",
+  "Zugang zur interaktiven App",
+  "Audioguide in mehreren Sprachen",
+  "Hilfe durch die Betreuungsperson am Treffpunkt"
+ ],
+ "exclusions": [
+  "Live-Guide",
+  "Kopfhörer",
+  "Audiogerät und Internetverbindung"
+ ],
+ "meetingPoint": "Piazza Capranica, Rom, wenige Gehminuten vom Pantheon.",
+ "faqs": [
+  {
+   "question": "Gibt es einen Live-Guide?",
+   "answer": "Nein, Sie erkunden das Pantheon selbstständig mit der interaktiven Audio-App. Vorher empfängt Sie jedoch eine Betreuungsperson, die beim Einlass hilft und den Ablauf erklärt."
+  },
+  {
+   "question": "Was muss ich mitbringen?",
+   "answer": "Bringen Sie ein Smartphone, eine Datenverbindung oder einen vorab geladenen Download und eigene Kopfhörer mit, denn Kopfhörer und Audiogerät werden nicht gestellt."
+  },
+  {
+   "question": "Wo treffe ich die Betreuungsperson?",
+   "answer": "Der Treffpunkt ist die Piazza Capranica, nur wenige Gehminuten vom Pantheon. Die Betreuungsperson hilft beim Einlass und beim Einrichten der Audio-App."
+  },
+  {
+   "question": "Wie lange dauert der Besuch?",
+   "answer": "Planen Sie etwa eine Stunde ein. Das reicht, um den Hauptkommentar zu verfolgen, zur Kuppel hinaufzuschauen und entspannt durch den Innenraum zu gehen."
+  },
+  {
+   "question": "Welche Sprachen unterstützt die App?",
+   "answer": "Das Audioerlebnis wird in mehreren Sprachen angeboten, Ihre sollten Sie in der App auswählen können. Die vollständige Liste finden Sie in Ihrer Bestätigung."
+  }
+ ]
+}

@@ -10,7 +10,7 @@ export type Lang = (typeof LANGS)[number];
 type Kind = 'tours' | 'pages';
 
 export const SITE = 'https://www.globewithlocals.com';
-export const I18N_CITIES = ['florence', 'venice'] as const;
+export const I18N_CITIES = ['florence', 'venice', 'rome'] as const;
 export type City = (typeof I18N_CITIES)[number];
 export const isI18nCity = (c: string): c is City => (I18N_CITIES as readonly string[]).includes(c);
 export const enBase = (c: City) => `/italy/${c}`;

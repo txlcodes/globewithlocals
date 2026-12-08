@@ -1,0 +1,65 @@
+{
+ "slug": "private-door-to-door-transfer-fiumicino-central-rome",
+ "title": "Privater Transfer zwischen Fiumicino und Roms Zentrum, Tür zu Tür",
+ "shortDescription": "Privater Pkw oder Minivan in beide Richtungen zwischen Flughafen Fiumicino und Ihrer Unterkunft, mit Namensschild und 90 Minuten Wartezeit.",
+ "description": "Statt Taxischlange und Bahnsteig wartet bei diesem Service ein Fahrzeug auf Sie. Wählen Sie die Option passend zu Ihrer Fahrtrichtung, und ein professioneller Fahrer bringt Sie zwischen dem Flughafen Fiumicino und Ihrem Hotel oder Apartment im Stadtzentrum, ohne Halte für andere Fahrgäste.\n\nBei der Ankunft steht der Fahrer mit einem Schild mit Ihrem Namen in der Ankunftshalle. Neunzig Minuten Wartezeit sind im Preis enthalten, eine langsame Gepäckausgabe oder eine lange Schlange an der Passkontrolle kosten Sie also nichts extra. Bei Fahrten aus Rom hinaus werden Sie an Ihrem Hotel oder Ihrer Unterkunft innerhalb der alten Aurelianischen Mauer abgeholt und direkt zum Terminal gefahren.\n\nSie fahren in einem klimatisierten Pkw oder Minivan, der allein Ihrer Gruppe vorbehalten ist. Baby- und Kindersitze können bereitgestellt werden, wenn Sie diese bei der Buchung anfragen, praktisch für Familien, die keine eigenen mitschleppen möchten. Maut und Parkgebühren sind bereits enthalten, der angezeigte Preis ist also der Preis, den Sie zahlen, abgesehen von einem freiwilligen Trinkgeld.\n\nDer Service fährt täglich zwischen sieben Uhr morgens und neun Uhr abends. Senden Sie dem Veranstalter nach der Buchung Ihre Flugnummer, Ihre Ankunfts- oder Abflugzeit und die Adresse Ihrer Unterkunft in Rom, damit der Fahrer rechtzeitig planen kann. Planen Sie bei der Fahrt zum Abflug reichlich Zeit für den Stadtverkehr ein, besonders an Werktagvormittagen, und lassen Sie Ihr Handy für Nachrichten des Fahrers eingeschaltet.",
+ "highlights": [
+  "Privater Transfer in beide Richtungen",
+  "Fahrer mit Namensschild in der Ankunftshalle",
+  "90 Minuten Wartezeit inklusive",
+  "Klimatisierter Pkw oder Minivan nur für Ihre Gruppe",
+  "Kindersitze auf Anfrage",
+  "Maut und Parkgebühren inklusive"
+ ],
+ "itinerary": [
+  {
+   "title": "Reisedaten übermitteln",
+   "description": "Nach der Buchung senden Sie dem Veranstalter Flugnummer, Ankunfts- oder Abflugzeit und die Adresse Ihrer Unterkunft, damit der Fahrer rechtzeitig planen kann."
+  },
+  {
+   "title": "Treffen in der Ankunftshalle",
+   "description": "Bei der Ankunft steht ein Fahrer mit Ihrem Namensschild in der Ankunftshalle des Flughafens Fiumicino. Neunzig Minuten Wartezeit sind im Preis enthalten."
+  },
+  {
+   "title": "Die private Fahrt",
+   "description": "Sie fahren in einem klimatisierten Pkw oder Minivan nur für Ihre Gruppe zu Ihrem Hotel oder Apartment. Maut und Parkgebühren sind bereits enthalten."
+  },
+  {
+   "title": "Start an Ihrer Unterkunft",
+   "description": "Bei Fahrten aus Rom hinaus werden Sie an Ihrer Unterkunft innerhalb der Aurelianischen Mauer abgeholt und direkt zum Terminal gebracht. Planen Sie reichlich Zeit für den Stadtverkehr ein."
+  }
+ ],
+ "inclusions": [
+  "Empfang mit Namensschild",
+  "Bis zu 90 Minuten Wartezeit",
+  "Maut und Parkgebühren",
+  "Privater Transfer",
+  "Baby- oder Kindersitze auf Anfrage bei der Buchung"
+ ],
+ "exclusions": [
+  "Trinkgelder"
+ ],
+ "meetingPoint": "Ankunftshalle des Flughafens Fiumicino oder Ihre Unterkunft im Zentrum Roms",
+ "faqs": [
+  {
+   "question": "Wie sind die Betriebszeiten?",
+   "answer": "Der Service fährt täglich zwischen sieben Uhr morgens und neun Uhr abends. Prüfen Sie vor der Reservierung, ob Ihre Flugzeiten in dieses Fenster passen."
+  },
+  {
+   "question": "Wie lange wartet der Fahrer auf mich?",
+   "answer": "Neunzig Minuten Wartezeit sind enthalten, genug für Gepäckausgabe und Passkontrolle. Der Fahrer bleibt mit Ihrem Namensschild in der Ankunftshalle."
+  },
+  {
+   "question": "Kann ich einen Kindersitz anfragen?",
+   "answer": "Ja, Baby- und Kindersitze sind auf Anfrage erhältlich. Sie müssen sie jedoch bei der Buchung anfordern, damit die richtige Ausstattung im Fahrzeug ist."
+  },
+  {
+   "question": "Welche Angaben muss ich nach der Buchung senden?",
+   "answer": "Nennen Sie Flugnummer, Ankunfts- oder Abflugzeit und die Adresse Ihrer Unterkunft in Rom, damit der Fahrer die Abholung planen und den Zeitplan verfolgen kann."
+  },
+  {
+   "question": "Wo werde ich für den Abflug abgeholt?",
+   "answer": "Bei Fahrten zum Flughafen werden Sie am Hotel oder an der Unterkunft innerhalb der alten Stadtmauern abgeholt und direkt zum Abflugterminal gefahren."
+  }
+ ]
+}

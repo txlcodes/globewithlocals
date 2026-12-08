@@ -1,0 +1,34 @@
+{
+ "slug": "best-walking-tours-rome",
+ "title": "Los mejores tours a pie en Roma",
+ "seoTitle": "Mejores tours a pie en Roma: ciudad antigua, centro y barrios",
+ "description": "Tours a pie en Roma: centro histórico, restos antiguos y barrios, con consejos sobre ritmo, calzado y tamaño del grupo.",
+ "intro": [
+  "El centro de Roma es compacto y se ve mejor a pie. Un tour a pie enlaza los monumentos en un relato fácil de seguir.",
+  "Los paseos van desde recorridos de dos horas por lo esencial hasta rutas de día completo."
+ ],
+ "sections": [
+  {
+   "h": "Rutas habituales",
+   "p": [
+    "Los paseos más populares unen la Piazza Navona, el Panteón, la Fontana di Trevi y la Plaza de España, o recorren el núcleo antiguo desde el Coliseo hasta el Foro."
+   ]
+  },
+  {
+   "h": "Consejos prácticos",
+   "p": [
+    "Lleva calzado cómodo para los adoquines. En verano, agua y protección solar."
+   ]
+  }
+ ],
+ "choose": [
+  "Compara duración y distancia.",
+  "Mejor grupos pequeños para oír con más facilidad."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuánto se camina en un tour a pie?",
+   "a": "La mayoría recorren entre tres y seis kilómetros a un ritmo tranquilo."
+  }
+ ]
+}

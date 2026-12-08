@@ -1,0 +1,66 @@
+{
+ "slug": "getting-around-rome-guide",
+ "title": "Cómo moverse por Roma: metro, autobús, taxi y a pie",
+ "seoTitle": "Cómo moverse por Roma: metro, autobuses, billetes y abonos",
+ "description": "Cómo moverse por Roma: las tres líneas de metro, autobuses y tranvías, precios de billetes y abonos, taxis y cuándo ir a pie es más rápido.",
+ "intro": [
+  "El centro de Roma es lo bastante compacto para recorrerlo a pie, y probablemente camines más de lo que esperas. Para trayectos más largos, como el Vaticano o la Via Apia, el metro, los autobuses y los taxis cubren los huecos."
+ ],
+ "sections": [
+  {
+   "h": "Metro",
+   "p": [
+    "Roma tiene tres líneas de metro: A, B (con el ramal B1) y C. La línea A pasa por la zona del Vaticano, la Plaza de España y Termini, y la B llega al Coliseo. El metro es rápido pero apenas cubre el centro histórico, porque el subsuelo lleno de restos antiguos dificultaba la excavación."
+   ]
+  },
+  {
+   "h": "Billetes y abonos",
+   "p": [
+    "El billete sencillo (BIT) cuesta 1,50 euros y vale 100 minutos, con viajes ilimitados en autobús y tranvía y una entrada al metro, aunque hay una subida prevista, así que compruébalo en la máquina o en la app de ATAC. El abono de 24 horas cuesta 8,50 euros, el de 48 horas 15, el de 72 horas 22 y el de 7 días 29, según el operador de transporte. En los tornos del metro se puede pagar con tarjeta sin contacto, y el cobro tiene como tope el precio del abono diario si pasas muchas veces en un día.",
+    "El abono de transporte de 72 horas no es lo mismo que una tarjeta turística. Las tarjetas turísticas agrupan entradas a museos, así que calcula si vas a usar suficientes antes de comprar una."
+   ]
+  },
+  {
+   "h": "Autobuses y tranvías",
+   "p": [
+    "Los autobuses llegan adonde el metro no lo hace, pero pueden ser lentos e ir llenos. El autobús entre Termini y San Pedro es frecuentado por carteristas, así que lleva el bolso delante."
+   ]
+  },
+  {
+   "h": "Taxis",
+   "p": [
+    "Usa los taxis blancos oficiales, desde una parada o pedidos por teléfono o app. No pares taxis en plena calle, y en los viajes al aeropuerto acuerda la tarifa antes de salir."
+   ]
+  },
+  {
+   "h": "A pie",
+   "p": [
+    "Entre el Panteón, la Piazza Navona, la Fontana di Trevi y la Plaza de España, caminar es más rápido que cualquier transporte. Lleva calzado cómodo, porque los adoquines y las cuestas castigan los pies."
+   ]
+  }
+ ],
+ "choose": [
+  "Camina por el centro histórico y usa el metro para los trayectos largos.",
+  "Compra un abono diario solo si esperas hacer varios viajes.",
+  "Usa solo taxis oficiales, desde una parada o una app.",
+  "Lleva el bolso cerrado y delante en los autobuses y en la línea A del metro."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuánto cuesta un billete de metro en Roma?",
+   "a": "El billete sencillo BIT cuesta 1,50 euros y vale 100 minutos, aunque conviene comprobar si ha cambiado la tarifa. Los abonos diarios y de varios días cuestan más."
+  },
+  {
+   "q": "¿El metro de Roma es útil para hacer turismo?",
+   "a": "Ayuda para el Vaticano, Termini y el Coliseo, pero deja fuera casi todo el centro histórico, que se recorre mejor a pie."
+  },
+  {
+   "q": "¿Puedo pagar con tarjeta sin contacto en el metro?",
+   "a": "Sí, el pago sin contacto funciona en los tornos. Consulta las normas vigentes en la web del operador de transporte."
+  },
+  {
+   "q": "¿Son seguros los taxis de Roma?",
+   "a": "Los taxis blancos oficiales, sí. Usa una parada o una app y evita a los conductores no oficiales."
+  }
+ ]
+}

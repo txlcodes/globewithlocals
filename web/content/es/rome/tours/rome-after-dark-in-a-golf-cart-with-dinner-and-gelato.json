@@ -1,0 +1,78 @@
+{
+ "slug": "rome-after-dark-in-a-golf-cart-with-dinner-and-gelato",
+ "title": "Roma de noche en carrito de golf con cena y gelato",
+ "shortDescription": "Tour nocturno en carrito por la Roma iluminada con recogida en el hotel, cena romana de tres platos con refrescos y gelato de una conocida tienda.",
+ "description": "Roma se ve muy distinta cuando se pone el sol, y un carrito de golf descubierto es una forma agradable de contemplarla. Esta salida nocturna combina un paseo guiado por el centro histórico iluminado con una cena sentados y un gelato, todo organizado para ti, así que no tendrás que buscar restaurante.\n\nEl tour comienza con la recogida en tu hotel, siempre que tu alojamiento esté dentro de la zona a la que puede llegar el carrito. Tu guía recorre después varios barrios y se detiene en monumentos que quizá hayas visto de día, ahora con un ambiente más tranquilo. Habrá paradas para fotos en el Coliseo desde el exterior, el Panteón, la Piazza Colonna, la Fontana di Trevi, la escalinata de la Plaza de España y los alrededores de la Piazza Navona, además de rincones más pequeños entre unos y otros.\n\nLa cena tiene lugar en un restaurante elegido por los organizadores. Empieza con una bruschetta romana, seguida de una pasta clásica a tu elección, como carbonara, amatriciana, cacio e pepe o gricia, o una pizza como la margarita o la cuatro estaciones. Los refrescos están incluidos. De postre vais caminando a una heladería popular a por una bola artesanal, y tu guía os cuenta algo sobre las tradiciones de la pizza y el gelato mientras coméis.\n\nDespués, el carrito te lleva de vuelta al hotel. En los meses fríos, el carrito cuenta con protecciones laterales transparentes y mantas polares para que no pases frío. La velada completa dura unas tres horas y media. Las entradas a atracciones y las bebidas alcohólicas no están incluidas, así que prevé ese gasto aparte si las quieres. Vístete por capas, porque en Roma las temperaturas pueden bajar rápido por la noche, e informa al operador de tus alergias alimentarias al reservar.",
+ "highlights": [
+  "Carrito de golf descubierto por la Roma nocturna",
+  "Recogida y regreso al hotel dentro del alcance del carrito",
+  "Fotos en la Fontana di Trevi, el Panteón y la Plaza de España",
+  "Cena romana de tres platos con refrescos",
+  "Pasta o pizza a elegir",
+  "Gelato de una heladería popular"
+ ],
+ "itinerary": [
+  {
+   "title": "Recogida en el hotel",
+   "description": "El conductor te recoge en tu alojamiento dentro de la zona de servicio del carrito."
+  },
+  {
+   "title": "Paseo nocturno por el centro",
+   "description": "Unas tres horas de recorrido en carrito por varios barrios."
+  },
+  {
+   "title": "Coliseo, Monti y Campo Marzio",
+   "description": "Paradas para fotos y breves visitas en estas zonas históricas."
+  },
+  {
+   "title": "Panteón y Piazza Colonna",
+   "description": "Pausa para admirar el antiguo templo y la plaza de la columna."
+  },
+  {
+   "title": "Fontana di Trevi y Plaza de España",
+   "description": "Fotos nocturnas en dos de los lugares más queridos de Roma."
+  },
+  {
+   "title": "Cena en la Piazza Navona",
+   "description": "Una hora de cena con bruschetta, pasta o pizza, y gelato."
+  },
+  {
+   "title": "Regreso al hotel",
+   "description": "El carrito te devuelve al punto de partida."
+  }
+ ],
+ "inclusions": [
+  "Tour en carrito de golf",
+  "Conductor",
+  "Recogida y regreso al hotel dentro del alcance del carrito",
+  "Cena de tres platos con entrante, pasta o pizza y gelato",
+  "Refrescos"
+ ],
+ "exclusions": [
+  "Entradas a atracciones",
+  "Bebidas alcohólicas"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "¿Cuánto dura el tour nocturno?",
+   "answer": "La velada completa dura unas tres horas y media, que incluyen la recogida en el hotel, el paseo guiado en carrito, la cena y el regreso al hotel."
+  },
+  {
+   "question": "¿Qué incluye el menú de la cena?",
+   "answer": "Empiezas con bruschetta al estilo romano, luego eliges una pasta como carbonara, amatriciana, cacio e pepe o gricia, o una pizza, y terminas con gelato. Los refrescos están incluidos."
+  },
+  {
+   "question": "¿Me recogen en el hotel?",
+   "answer": "Sí, se ofrece recogida y regreso, pero solo para hoteles dentro de la zona a la que un carrito de golf puede llegar razonablemente, así que confirma tu dirección con el operador."
+  },
+  {
+   "question": "¿Están incluidas bebidas como el vino?",
+   "answer": "Con la cena solo se incluyen refrescos. Las bebidas alcohólicas y las entradas a atracciones son aparte, así que las pagarías tú si las quieres."
+  },
+  {
+   "question": "¿Pasaré frío en invierno?",
+   "answer": "En los meses fríos el carrito lleva protecciones laterales transparentes y mantas polares, pero aun así conviene vestirse por capas y llevar gorro o bufanda."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "vatican-museums-self-guided-entry-with-host-and-audio-app",
+ "title": "Museos Vaticanos por libre con asistente y audioguía en el móvil",
+ "shortDescription": "Acceso preferente a los Museos Vaticanos y la Capilla Sixtina con asistente que te acompaña dentro y audioguía para explorar por tu cuenta.",
+ "description": "Esta opción es ideal para quienes prefieren recorrer los Museos Vaticanos por su cuenta pero quieren la espera más corta en la entrada que suelen tener los grupos organizados. Las entradas son para una hora concreta, así que eliges la franja al reservar y puedes cambiarla hasta un día antes.\n\nEl día de la visita, muestra tu bono al asistente local en el punto de encuentro. Te lleva hasta la entrada, te orienta rápidamente sobre la distribución y resuelve tus dudas sobre cómo organizar la visita. Tras el control de seguridad canjeas el bono por una entrada física y a partir de ahí avanzas a tu ritmo dentro del horario de apertura.\n\nLa aplicación de audioguía se descarga en el móvil y está disponible en muchos idiomas, lo que te ayuda a entender lo que ves sin unirte a un grupo. Entre las zonas más populares están los patios del Belvedere y de la Piña, el museo de esculturas Pío-Clementino, la Galería de los Candelabros, las galerías de los Tapices y de los Mapas, el Gabinete de las Máscaras, las Estancias de Rafael y, por último, la Capilla Sixtina con la bóveda de Miguel Ángel. La mayoría necesita unas dos horas y media, aunque puedes quedarte más. Aparte se ofrece la mejora a un tour guiado en grupo reducido que incluye la Basílica de San Pedro. Viste con recato, con hombros y rodillas cubiertos.",
+ "highlights": [
+  "Entrada más rápida con un asistente local",
+  "Entrada con franja horaria modificable",
+  "Audioguía en el móvil en varios idiomas",
+  "Patios de la Piña y del Belvedere",
+  "Estancias de Rafael y Capilla Sixtina"
+ ],
+ "itinerary": [
+  {
+   "title": "Punto de encuentro",
+   "description": "El asistente te recibe en Via Tunisi, cerca de los Museos Vaticanos."
+  },
+  {
+   "title": "Entrada y orientación",
+   "description": "El asistente te acompaña dentro y te explica cómo organizar tu recorrido."
+  },
+  {
+   "title": "Patios y esculturas",
+   "description": "Contempla los patios al aire libre y la colección de escultura antigua."
+  },
+  {
+   "title": "Galerías",
+   "description": "Atraviesa las galerías de los Candelabros, los Tapices y los Mapas."
+  },
+  {
+   "title": "Estancias de Rafael",
+   "description": "Admira las salas con frescos decoradas para el papa Julio II."
+  },
+  {
+   "title": "Capilla Sixtina",
+   "description": "Termina con la bóveda de Miguel Ángel y el Juicio Final."
+  }
+ ],
+ "inclusions": [
+  "Acceso preferente a los Museos Vaticanos y la Capilla Sixtina",
+  "Acompañamiento en la entrada",
+  "Aplicación de audioguía en varios idiomas",
+  "Tour guiado en grupo reducido con la Basílica de San Pedro si se selecciona",
+  "Todas las tasas e impuestos"
+ ],
+ "exclusions": [
+  "Comida",
+  "Recogida y regreso al hotel"
+ ],
+ "meetingPoint": "Via Tunisi, 4, 00192 Roma",
+ "faqs": [
+  {
+   "question": "¿Es una visita guiada?",
+   "answer": "No. El asistente te acompaña dentro y te da una breve orientación; después exploras por tu cuenta con la audioguía. La mejora con guía se ofrece aparte."
+  },
+  {
+   "question": "¿Puedo cambiar mi franja horaria?",
+   "answer": "Sí. Las horas de entrada son fijas, pero puedes modificar tu franja hasta veinticuatro horas antes de la visita desde la confirmación de tu reserva."
+  },
+  {
+   "question": "¿Cuánto tiempo puedo estar dentro?",
+   "answer": "Con la entrada en la mano puedes quedarte cuanto quieras dentro del horario habitual. La mayoría de visitantes pasa unas dos horas y media."
+  },
+  {
+   "question": "¿Tengo que llevar algo?",
+   "answer": "Tu bono, el móvil cargado con la audioguía descargada y auriculares. Viste con recato, con hombros y rodillas cubiertos, para la Capilla Sixtina."
+  },
+  {
+   "question": "¿Puedo cancelar esta reserva?",
+   "answer": "La cancelación gratuita está disponible. Consulta el plazo en tu correo de confirmación y ten en cuenta que la franja horaria se puede cambiar hasta un día antes."
+  }
+ ]
+}

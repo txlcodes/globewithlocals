@@ -1,0 +1,69 @@
+{
+ "slug": "timed-vatican-entry-ticket-with-onsite-help",
+ "title": "Billet horaire pour le Vatican avec aide sur place",
+ "shortDescription": "Billet à heure réservée pour les musées pontificaux et la chapelle peinte, remis par un représentant. Sans la file générale, en visite libre.",
+ "description": "La visite de ce vaste complexe peut facilement être gâchée par l'attente dans la mauvaise file : ce billet repose donc sur une heure d'entrée réservée. Vous récupérez votre billet au point de rendez-vous convenu, puis gagnez l'entrée et accédez au site à votre créneau au lieu de rejoindre la foule.\n\nUne fois à l'intérieur, vous composez votre parcours. La cour de la Pigne est une bonne première étape, un grand espace ouvert avec une belle vue vers la coupole de la basilique. Tout près, les galeries Pio-Clementino abritent la sculpture antique, et la galerie des Cartes géographiques est un long couloir aux murs et au plafond couverts de cartes peintes des régions italiennes.\n\nPlus loin, les chambres de Raphaël conservent des fresques de la Renaissance, dont la célèbre École d'Athènes, qui montre des philosophes réunis sous de grandes arches. Vous pouvez aussi voir les appartements Borgia et une salle de tapisseries qui joue de la perspective peinte pour créer une profondeur étonnante.\n\nLa visite s'achève à la chapelle Sixtine, où le plafond de Michel-Ange comprend la Création d'Adam, tandis que le Jugement dernier occupe le mur de l'autel. Les guides n'ont pas le droit d'y parler et le silence est demandé : prenez le temps de lever les yeux.\n\nUn représentant est présent au départ pour répondre à vos questions sur l'entrée. Aucune visite guidée n'est comprise, et la basilique voisine, d'accès gratuit, ne fait pas partie de ce billet : prévoyez-la à part. Attendez-vous à des contrôles de sécurité et à un code vestimentaire imposant de couvrir épaules et genoux.",
+ "highlights": [
+  "Heure d'entrée réservée, sans la file générale",
+  "Un représentant sur place pour vous aider à entrer",
+  "Cour de la Pigne avec vue vers la coupole",
+  "Galerie des Cartes et chambres de Raphaël",
+  "Plafond de Michel-Ange et Jugement dernier",
+  "Visite libre aussi longtemps que vous le souhaitez"
+ ],
+ "itinerary": [
+  {
+   "title": "Retrait du billet",
+   "description": "Récupérez votre billet auprès du représentant au point de rendez-vous convenu. Posez-lui vos questions sur l'entrée avant de vous y rendre."
+  },
+  {
+   "title": "Entrée à votre créneau",
+   "description": "Rejoignez l'entrée et accédez au site à l'heure réservée, sans vous joindre à la foule. Attendez-vous à des contrôles de sécurité et gardez épaules et genoux couverts."
+  },
+  {
+   "title": "Les galeries",
+   "description": "Choisissez votre parcours. Arrêtez-vous cour de la Pigne pour la vue vers la coupole, puis voyez les galeries Pio-Clementino et la galerie des Cartes géographiques."
+  },
+  {
+   "title": "Les chambres de Raphaël",
+   "description": "Poursuivez vers les chambres de Raphaël et la fresque de l'École d'Athènes. Vous pouvez aussi voir les appartements Borgia et la salle des tapisseries à la perspective peinte."
+  },
+  {
+   "title": "Final à la chapelle Sixtine",
+   "description": "Terminez sous le plafond de Michel-Ange avec la Création d'Adam, le Jugement dernier occupant le mur de l'autel. Le silence est demandé : prenez le temps de lever les yeux."
+  }
+ ],
+ "inclusions": [
+  "Entrée à horaire fixe aux musées pontificaux et à la chapelle peinte",
+  "Créneau d'entrée réservé",
+  "Accès sans la file générale de la billetterie",
+  "Aide d'un représentant sur place"
+ ],
+ "exclusions": [
+  "Visite guidée",
+  "Entrée à la basilique, gratuite mais non comprise dans ce billet"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "Combien de temps dure une visite type ?",
+   "answer": "La plupart des visiteurs y passent environ trois heures, mais le complexe est assez vaste pour qu'on y reste volontiers plus longtemps. Prévoyez du temps pour les contrôles de sécurité et la marche jusqu'à l'entrée."
+  },
+  {
+   "question": "Un guide est-il compris ?",
+   "answer": "Non. Vous visitez librement avec votre billet réservé : pensez à vous renseigner sur les incontournables au préalable ou à emporter un audioguide si vous souhaitez des commentaires."
+  },
+  {
+   "question": "Puis-je visiter la basilique avec ce billet ?",
+   "answer": "La basilique voisine est d'accès gratuit mais n'est pas couverte par cette réservation. Prévoyez-la à part, avec une file et un contrôle de sécurité avant d'entrer."
+  },
+  {
+   "question": "Quel est le code vestimentaire ?",
+   "answer": "Les épaules et les genoux doivent être couverts dans les musées et la chapelle. Un foulard léger ou un pantalon long est une bonne idée, surtout en été par forte chaleur."
+  },
+  {
+   "question": "Et si j'arrive en retard ?",
+   "answer": "Un retard peut vous faire perdre votre entrée réservée : arrivez largement en avance au point de rendez-vous. En cas de retard, contactez immédiatement l'assistance client grâce aux coordonnées de votre confirmation."
+  }
+ ]
+}

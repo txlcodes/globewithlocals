@@ -1,0 +1,57 @@
+{
+ "slug": "pantheon-visit-with-a-greeter-and-interactive-audio-app",
+ "title": "Visita al Panteón con asistente y audioguía interactiva en el móvil",
+ "shortDescription": "Entrada al Panteón con un anfitrión local que te ayuda en la puerta y una app de audio en varios idiomas para visitarlo por libre durante una hora.",
+ "description": "Esta opción está a medio camino entre una entrada sencilla y un tour guiado completo. Un amable anfitrión local te recibe cerca del Panteón, te ayuda a entrar y te da algunos consejos para aprovechar el tiempo. Después entras por tu cuenta y lo recorres a tu ritmo con una aplicación de audio interactiva en tu móvil.\n\nEl Panteón es uno de los edificios mejor conservados de la antigua Roma y lleva en uso unos dos mil años. Dentro, levanta la vista hacia la inmensa cúpula y el óculo, la abertura redonda de su parte superior, y admira después las enormes columnas del pórtico y el interior de mármol. La aplicación te habla de la arquitectura, los emperadores, los artistas y las historias vinculadas al lugar, en varios idiomas, y puedes escuchar solo lo que te interese.\n\nEl punto de encuentro está en la Piazza Capranica, a un corto paseo del monumento. La visita suele durar alrededor de una hora, suficiente para escuchar los comentarios principales y recorrerlo con calma. Es ideal para quienes quieren algo más de ayuda que la que da una entrada básica, pero no desean seguir a un guía en un recorrido largo.\n\nLleva tus propios auriculares y asegúrate de que el móvil tenga datos o la descarga hecha, porque no se facilitan auriculares ni dispositivo de audio. No hay guía en directo dentro del edificio. Vístete con respeto, ya que el Panteón es una iglesia en activo, y consulta los horarios de apertura en tu confirmación.",
+ "highlights": [
+  "Un anfitrión local te ayuda a entrar",
+  "App de audio interactiva en varios idiomas",
+  "La cúpula, el óculo y las columnas antiguas",
+  "Visita por libre a tu ritmo",
+  "Punto de encuentro en Piazza Capranica"
+ ],
+ "itinerary": [
+  {
+   "title": "Punto de encuentro",
+   "description": "Reúnete con tu anfitrión en la Piazza Capranica."
+  },
+  {
+   "title": "Panteón",
+   "description": "Alrededor de una hora de visita con la app de audio."
+  }
+ ],
+ "inclusions": [
+  "Entrada al Panteón",
+  "Acceso a la aplicación interactiva",
+  "Audioguía en varios idiomas",
+  "Ayuda del anfitrión en el punto de encuentro"
+ ],
+ "exclusions": [
+  "Guía en directo",
+  "Auriculares",
+  "Dispositivo de audio y conexión a internet"
+ ],
+ "meetingPoint": "Piazza Capranica, Roma, a un corto paseo del Panteón.",
+ "faqs": [
+  {
+   "question": "¿Hay guía en directo?",
+   "answer": "No, haces la visita por tu cuenta con la app de audio interactiva, aunque un anfitrión te recibe antes para ayudarte con la entrada y explicarte cómo funciona."
+  },
+  {
+   "question": "¿Qué tengo que llevar?",
+   "answer": "Lleva un smartphone, conexión de datos o la descarga hecha de antemano y tus propios auriculares, porque la experiencia no incluye auriculares ni dispositivo de audio."
+  },
+  {
+   "question": "¿Dónde me encuentro con el anfitrión?",
+   "answer": "El punto de encuentro es la Piazza Capranica, a un corto paseo del Panteón, y el anfitrión te ayudará con la entrada y la configuración de la app."
+  },
+  {
+   "question": "¿Cuánto dura la visita?",
+   "answer": "Calcula alrededor de una hora, tiempo suficiente para seguir los comentarios principales, contemplar la cúpula y recorrer el interior sin prisas."
+  },
+  {
+   "question": "¿En qué idiomas está la app?",
+   "answer": "El audio se ofrece en varios idiomas y podrás elegir el tuyo en la aplicación, pero consulta la lista completa en tu confirmación."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "electric-bike-old-appian-road-catacombs-shuttle",
+ "title": "Vélo électrique sur la voie Appienne, catacombes et navette",
+ "shortDescription": "4 h 30 à vélo électrique avec guide sur la voie Appienne et le parc des Aqueducs, avec navette depuis l'Aventin et visite de catacombes.",
+ "description": "Cette balade guidée évite le trafic le plus dense en commençant par un transfert en van depuis le quartier de l'Aventin jusqu'au parc régional de la voie Appienne. Ce premier tronçon évité épargne environ cinq kilomètres sur route et laisse une quinzaine de kilomètres d'itinéraire calme et chargé d'histoire à vélo électrique. La sortie dure environ quatre heures et demie, en petits groupes partagés ou en privé, avec des guides en anglais, français, espagnol ou italien.\n\nAprès quinze minutes de route, vous passez devant les thermes de Caracalla, puis faites une visite guidée d'une catacombe d'environ quarante-cinq minutes. Les horaires sont calculés pour que la partie souterraine tombe aux heures les plus chaudes, que vous rouliez le matin ou l'après-midi, ce qui vous garde au frais pour le reste du parcours. Vous vous arrêtez aussi au cirque de Maxence et au tombeau de Cecilia Metella, puis roulez sur l'ancienne voie pavée elle-même.\n\nD'autres étapes comprennent le parc des Aqueducs, où de hautes arches traversent les prairies, ainsi que les parcs de Torre Fiscale et de la Caffarella. La voie Appienne est pavée de vieilles pierres : il faut un équilibre de base à vélo, mais l'assistance électrique et les guides rendent le parcours abordable.\n\nL'équipement comprend un casque, une sacoche de guidon pour vos affaires et un poncho de pluie si nécessaire. Des sièges enfant sont proposés sur demande pour les enfants jusqu'à vingt kilogrammes, et les familles sont les bienvenues. Apportez de l'eau et de la crème solaire, car les rafraîchissements ne sont pas compris.",
+ "highlights": [
+  "Transfert en van de l'Aventin à la voie Appienne",
+  "Environ 15 kilomètres à vélo électrique",
+  "Visite guidée de catacombes aux heures les plus chaudes",
+  "Les arches du parc des Aqueducs",
+  "Sièges enfant sur demande"
+ ],
+ "itinerary": [
+  {
+   "title": "Point de départ",
+   "description": "Rendez-vous au 46 Viale Aventino, près du Circus Maximus."
+  },
+  {
+   "title": "Transfert en van",
+   "description": "Quinze minutes de route jusqu'au parc."
+  },
+  {
+   "title": "Thermes de Caracalla",
+   "description": "Passage devant le site en chemin."
+  },
+  {
+   "title": "Catacombes",
+   "description": "Visite guidée d'environ 45 minutes."
+  },
+  {
+   "title": "Cirque de Maxence",
+   "description": "Court arrêt photo."
+  },
+  {
+   "title": "Tombeau de Cecilia Metella",
+   "description": "Bref arrêt à pied."
+  },
+  {
+   "title": "Voie Appienne",
+   "description": "Environ une heure sur l'ancienne route."
+  },
+  {
+   "title": "Parc de l'Appia Antica",
+   "description": "La balade continue pendant environ 25 minutes."
+  },
+  {
+   "title": "Parc des Aqueducs",
+   "description": "Environ une heure à vélo parmi les arches."
+  },
+  {
+   "title": "Parc de Torre Fiscale",
+   "description": "Court arrêt."
+  },
+  {
+   "title": "Parc de la Caffarella",
+   "description": "Court arrêt."
+  },
+  {
+   "title": "Retour",
+   "description": "Retour en van vers le quartier de l'Aventin."
+  }
+ ],
+ "inclusions": [
+  "Navette aller-retour depuis le secteur du Circus Maximus",
+  "Vélo électrique",
+  "Casque",
+  "Guide",
+  "Billet d'entrée aux catacombes",
+  "Visite du parc des Aqueducs",
+  "Sacoche de guidon pour vos affaires",
+  "Poncho de pluie si nécessaire",
+  "Siège enfant sur demande, jusqu'à 20 kg"
+ ],
+ "exclusions": [
+  "Rafraîchissements"
+ ],
+ "meetingPoint": "Viale Aventino 46, 00153 Rome",
+ "faqs": [
+  {
+   "question": "Combien de temps dure la visite ?",
+   "answer": "L'ensemble dure environ quatre heures et demie, avec la navette, la visite des catacombes, plusieurs arrêts photo et une quinzaine de kilomètres à vélo."
+  },
+  {
+   "question": "Faut-il être un cycliste confirmé ?",
+   "answer": "Un équilibre de base est nécessaire car l'ancienne voie est pavée, mais l'assistance électrique et les guides rendent la balade accessible à la plupart des personnes de condition moyenne."
+  },
+  {
+   "question": "Puis-je venir avec des enfants ?",
+   "answer": "Oui, les familles sont les bienvenues et des sièges enfant sont disponibles sur demande jusqu'à vingt kilogrammes : précisez-le à la réservation."
+  },
+  {
+   "question": "Où commence la visite ?",
+   "answer": "Le rendez-vous est Viale Aventino, près du Circus Maximus, d'où le van emmène le groupe jusqu'au parc régional de la voie Appienne."
+  },
+  {
+   "question": "En quelles langues les guides sont-ils disponibles ?",
+   "answer": "Les visites ont lieu en anglais, français, espagnol et italien ; vous pouvez rejoindre un petit groupe partagé ou organiser un départ privé."
+  },
+  {
+   "question": "Et si je dois annuler ?",
+   "answer": "L'annulation gratuite s'applique jusqu'à l'échéance indiquée dans votre réservation : vérifiez votre e-mail de confirmation, surtout si la météo s'annonce mauvaise."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "private-guided-rome-tour-by-folding-e-bike",
+ "title": "Tour privado guiado por Roma en bici eléctrica plegable",
+ "shortDescription": "Ruta privada de dos horas y media en bici eléctrica con un guía local que planea contigo el recorrido: grandes monumentos o rincones poco conocidos.",
+ "description": "Pedalear con asistencia eléctrica hace que Roma sea mucho más llevadera, sobre todo en sus cuestas y calles adoquinadas, y este tour privado se organiza en torno a lo que tú quieres ver. Cuando te reúnes con tu guía, comentáis tus intereses y decidís juntos la ruta. Puedes elegir grandes clásicos como el Coliseo, la Fontana di Trevi, la Piazza Navona y la plaza de San Pedro, o preferir lugares tranquilos, insólitos y con encanto que la mayoría de visitantes se pierde.\n\nPrimero, tu guía te da la bienvenida, ofrece algunos consejos de seguridad y comprueba que todos se sientan cómodos en las bicis. Son bicicletas eléctricas urbanas plegables, prácticas para circular por la ciudad. No son aptas para personas de más de 110 kg, para menores de 12 años ni para quien mida menos de 1,50 metros. La ruta termina en el mismo lugar donde empezó.\n\nConviene saber algunas cosas prácticas. El alquiler de la bici eléctrica, 15 euros, se paga allí mismo y no forma parte del precio de la reserva. Se facilitan cascos y el guía prepara una parada sorpresa en el recorrido. En verano, las mujeres deberían llevar un pañuelo para cubrirse los hombros por si la ruta incluye entrar en alguna iglesia.\n\nLlega puntual. Si hay más personas reservadas en la misma salida, el grupo no puede esperar a los rezagados. Las propinas y las horas adicionales no están incluidas, así que cuéntalas aparte. El ritmo es suave y flexible, lo que lo convierte en una buena opción para quien quiere recorrer mucho sin cansarse.",
+ "highlights": [
+  "Ruta privada en bici eléctrica planeada con tu guía",
+  "Elige monumentos famosos o rincones escondidos",
+  "Asistencia eléctrica para cuestas y adoquines",
+  "Cascos y parada sorpresa incluidos",
+  "Salida y llegada en el mismo punto de encuentro",
+  "Bicis eléctricas plegables pensadas para la ciudad"
+ ],
+ "itinerary": [
+  {
+   "title": "Encuentro con el guía",
+   "description": "Llega puntual, comenta tus intereses y decidid juntos la ruta; el alquiler de la bici eléctrica, 15 euros, se paga allí mismo."
+  },
+  {
+   "title": "Revisión de las bicis",
+   "description": "Recibe la bienvenida, consejos de seguridad y un casco, y comprueba que todos van cómodos en las bicis plegables antes de salir."
+  },
+  {
+   "title": "Elige tus imprescindibles",
+   "description": "Opta por clásicos como el Coliseo, la Fontana di Trevi, la Piazza Navona y la plaza de San Pedro, o por rincones tranquilos, insólitos y con encanto."
+  },
+  {
+   "title": "Parada sorpresa",
+   "description": "Avanza con asistencia eléctrica por cuestas y adoquines a ritmo suave, con una parada sorpresa que prepara tu guía por el camino."
+  },
+  {
+   "title": "Regreso al inicio",
+   "description": "La ruta termina donde empezó; recuerda que las propinas y las horas adicionales no están incluidas."
+  }
+ ],
+ "inclusions": [
+  "Guía de grupo multilingüe",
+  "Cascos de protección",
+  "Parada sorpresa"
+ ],
+ "exclusions": [
+  "Alquiler de la bici eléctrica, 15 euros, pagado allí mismo",
+  "Propinas",
+  "Horas adicionales"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "¿Cuánto cuesta el alquiler de la bici eléctrica?",
+   "answer": "El alquiler cuesta 15 euros y se paga directamente allí, así que no está incluido en el precio que abonas al reservar el tour."
+  },
+  {
+   "question": "¿Quién no puede participar en este tour?",
+   "answer": "Las bicis eléctricas plegables no son aptas para personas de más de 110 kg, para menores de 12 años ni para quien mida menos de 1,50 metros."
+  },
+  {
+   "question": "¿Puedo elegir adónde vamos?",
+   "answer": "Sí, tu guía acuerda contigo el itinerario en el punto de encuentro, tanto si prefieres monumentos famosos como zonas escondidas y menos visitadas."
+  },
+  {
+   "question": "¿Qué debo llevar en verano?",
+   "answer": "En verano las mujeres deberían llevar un pañuelo para cubrirse los hombros, ya que la ruta puede incluir iglesias donde se exige llevarlos cubiertos."
+  },
+  {
+   "question": "¿Qué pasa si llego tarde?",
+   "answer": "Procura ser puntual. Si compartes tour con otras personas, la salida no puede retrasarse, así que llegar tarde puede significar perderte parte de la ruta."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "fiumicino-airport-to-civitavecchia-cruise-terminal-by-coach",
+ "title": "Autocar del aeropuerto de Fiumicino al puerto de Civitavecchia",
+ "shortDescription": "Autocar directo desde la Terminal 3 a Civitavecchia, con personal que te recibe y bajada donde salen las lanzaderas gratuitas del puerto.",
+ "description": "Aterrizar en Roma y embarcar en un crucero el mismo día es mucho más fácil con un autocar reservado de antemano. Este servicio conecta el aeropuerto de Fiumicino con Civitavecchia, el principal puerto de cruceros de la capital, en una hora aproximadamente y sin transbordos.\n\nUn miembro del equipo te espera en el punto de encuentro acordado y te acompaña al autocar, aparcado a pocos pasos de la Terminal 3. El conductor carga tus maletas en la bodega mientras buscas asiento, así que no tendrás que levantar equipaje pesado tras un vuelo largo. Cuando todos están a bordo, el vehículo pone rumbo a la costa.\n\nEl trayecto dura alrededor de una hora. Te dejan en Largo della Pace, en Civitavecchia, desde donde autobuses lanzadera gratuitos van a los distintos muelles. Ese último tramo te lleva a la pasarela de tu barco, así que ten a mano la documentación del crucero para el control de la terminal.\n\nEs un servicio económico, pero los vehículos son modelos recientes con asientos reclinables y climatización, y los conductores son profesionales que conocen la ruta. El traslado incluye la recogida en el aeropuerto, la ayuda con el equipaje y el viaje. No cubre entradas, comidas ni propinas.\n\nComo los vuelos pueden retrasarse, deja un margen holgado entre tu aterrizaje y la salida del barco. Si cambian tus planes o no sabes bien dónde reunirte, revisa tu correo de confirmación o contacta con el operador antes de viajar.",
+ "highlights": [
+  "Trayecto directo del aeropuerto al puerto",
+  "Recogida junto a la Terminal 3",
+  "El conductor carga el equipaje",
+  "Asientos reclinables y aire acondicionado",
+  "Bajada en la parada de las lanzaderas gratuitas a los muelles"
+ ],
+ "itinerary": [
+  {
+   "title": "Encuentra al equipo",
+   "description": "Un miembro del equipo te espera en el punto acordado y te acompaña al autocar, aparcado a pocos pasos de la Terminal 3."
+  },
+  {
+   "title": "Sube al autocar",
+   "description": "El conductor carga tus maletas en la bodega mientras buscas asiento, así que no tienes que levantar peso tras un vuelo largo."
+  },
+  {
+   "title": "Relájate hasta la costa",
+   "description": "Descansa alrededor de una hora mientras el autocar va sin transbordos a Civitavecchia, el principal puerto de cruceros de la capital."
+  },
+  {
+   "title": "Llegada a Largo della Pace",
+   "description": "Te dejan en Largo della Pace, donde hay lanzaderas gratuitas a los muelles. Ten a mano la documentación del crucero para el control de la terminal."
+  }
+ ],
+ "inclusions": [
+  "Recogida en el aeropuerto",
+  "Ayuda para cargar las maletas",
+  "Transporte en autocar"
+ ],
+ "exclusions": [
+  "Entradas a atracciones",
+  "Comida y bebida",
+  "Propinas"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "¿Cuánto dura el viaje a Civitavecchia?",
+   "answer": "El trayecto en autocar dura una hora aproximadamente. Cuenta con tiempo extra para el encuentro con el personal, la subida y el posible tráfico, sobre todo si tu barco tiene una hora fija de salida."
+  },
+  {
+   "question": "¿Dónde me deja el autocar?",
+   "answer": "Te bajas en Largo della Pace, en Civitavecchia, donde lanzaderas gratuitas van a los muelles de cruceros y te llevan el último tramo hasta tu barco."
+  },
+  {
+   "question": "¿Dónde encuentro al personal en el aeropuerto?",
+   "answer": "Un miembro del equipo espera en el punto de encuentro y después te acompaña al autocar, cerca de la Terminal 3. Tu correo de confirmación tiene los detalles a seguir tras aterrizar."
+  },
+  {
+   "question": "¿Me ayudarán con las maletas?",
+   "answer": "Sí, el conductor mete tu equipaje en la bodega del autocar. Solo tienes que llevar contigo el equipaje de mano y la documentación."
+  },
+  {
+   "question": "¿Y si mi vuelo se retrasa?",
+   "answer": "Avisa al operador cuanto antes con los datos de contacto de tu correo de confirmación, y asegúrate de tener un margen amplio antes de que zarpe tu barco."
+  }
+ ]
+}

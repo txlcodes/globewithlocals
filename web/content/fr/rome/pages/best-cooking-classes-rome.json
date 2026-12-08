@@ -1,0 +1,34 @@
+{
+ "slug": "best-cooking-classes-rome",
+ "title": "Les meilleurs cours de cuisine à Rome",
+ "seoTitle": "Meilleurs cours de cuisine à Rome : pâtes, pizza et tiramisu",
+ "description": "Cours de cuisine à Rome : pâtes fraîches, pizza et tiramisu avec des cuisiniers locaux, à quoi s'attendre et comment choisir.",
+ "intro": [
+  "Un cours de cuisine est l'une des plus belles façons de rapporter Rome chez soi. Vous préparez le plat, puis vous le dégustez.",
+  "Les cours vont des séances consacrées aux pâtes aux menus complets avec du vin."
+ ],
+ "sections": [
+  {
+   "h": "Ce que vous préparerez",
+   "p": [
+    "Les fettuccine et raviolis frais sont courants, tout comme les sauces romaines, la pizza et le tiramisu. La plupart des cours s'achèvent par un repas partagé."
+   ]
+  },
+  {
+   "h": "Choisir son cours",
+   "p": [
+    "Regardez le menu, la taille du groupe et si le vin est inclus. Les petits groupes laissent plus de temps pour pratiquer."
+   ]
+  }
+ ],
+ "choose": [
+  "Vérifiez le menu.",
+  "Vérifiez la durée et les boissons."
+ ],
+ "faqs": [
+  {
+   "q": "Les cours de cuisine conviennent-ils aux débutants ?",
+   "a": "Oui. Ils sont conçus pour tous les niveaux."
+  }
+ ]
+}

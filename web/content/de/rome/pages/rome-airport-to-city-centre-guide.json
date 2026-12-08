@@ -1,0 +1,59 @@
+{
+ "slug": "rome-airport-to-city-centre-guide",
+ "title": "Vom Flughafen Rom ins Stadtzentrum",
+ "seoTitle": "Flughafen Rom ins Zentrum: Leonardo Express, Taxi und Privattransfer",
+ "description": "So kommen Sie von Fiumicino und Ciampino ins Zentrum Roms: Leonardo Express, Taxi und Privattransfer mit Kosten und Fahrzeiten.",
+ "intro": [
+  "Rom hat zwei Flughäfen, Fiumicino (FCO) und Ciampino (CIA). Fiumicino ist der wichtigste internationale Flughafen und hat eine direkte Zugverbindung in die Stadt. Welche Option passt, hängt von Ihrer Ankunftszeit, Ihrem Gepäck und davon ab, wie viel Aufwand Sie möchten."
+ ],
+ "sections": [
+  {
+   "h": "Leonardo Express ab Fiumicino",
+   "p": [
+    "Der Leonardo Express fährt ohne Halt in etwa 32 Minuten zwischen Fiumicino und Roma Termini, ungefähr alle 15 Minuten. Eine Einzelfahrt kostet laut Trenitalia 14 Euro, ein Gruppentarif für vier Personen gemeinsam ist pro Kopf günstiger. Er erfordert ein eigenes Ticket, die Zeitkarten des Stadtverkehrs gelten nicht. Für eine Ankunft am Tag ist er die berechenbarste Wahl."
+   ]
+  },
+  {
+   "h": "Taxi",
+   "p": [
+    "Für offizielle Taxis gilt in Rom ein geregelter Festpreis zwischen den Flughäfen und dem Zentrum. Nehmen Sie die offiziellen weißen Taxis am Stand vor der Ankunftshalle, lassen Sie sich den Festpreis vor der Abfahrt vom Fahrer bestätigen und meiden Sie alle, die Sie im Terminal ansprechen. Auf der Straße angehaltene Taxis oder inoffizielle Fahrer sind der klassische römische Betrugsfall."
+   ]
+  },
+  {
+   "h": "Privattransfer",
+   "p": [
+    "Ein vorab gebuchter Privattransfer bietet einen Festpreis und einen Fahrer, der in der Ankunftshalle wartet und bei Verspätung Ihren Flug verfolgt. Er kostet mehr als der Zug, eignet sich aber für Familien, schweres Gepäck und späte Ankünfte. Geben Sie bei der Buchung Ihre Flugnummer an."
+   ]
+  },
+  {
+   "h": "Ciampino",
+   "p": [
+    "Ciampino ist kleiner, liegt südöstlich der Stadt und wird von vielen Billigfliegern angeflogen. Shuttlebusse verbinden ihn mit Termini, auch Taxis und Privattransfers fahren. Planen Sie zusätzliche Zeit ein, denn die Straße in die Stadt kann langsam sein."
+   ]
+  }
+ ],
+ "choose": [
+  "Nehmen Sie für eine unkomplizierte Ankunft am Tag den Leonardo Express nach Termini.",
+  "Buchen Sie bei später Ankunft, mit Familie oder schwerem Gepäck vorab einen Transfer.",
+  "Nutzen Sie nur offizielle Taxis vom Stand und klären Sie zuerst den Preis.",
+  "Prüfen Sie am Reisetag den Fahrplan, da der Zugverkehr an manchen Tagen eingestellt sein kann."
+ ],
+ "faqs": [
+  {
+   "q": "Was kostet der Leonardo Express?",
+   "a": "Die einfache Fahrt kostet laut Trenitalia 14 Euro und dauert etwa 32 Minuten."
+  },
+  {
+   "q": "Wie weit ist Fiumicino vom Zentrum Roms entfernt?",
+   "a": "Je nach Verkehrsmittel und Verkehrslage etwa 30 bis 60 Minuten."
+  },
+  {
+   "q": "Lohnt sich ein privater Flughafentransfer?",
+   "a": "Er bietet einen Festpreis und erspart die Taxischlange, besonders nach einer späten Ankunft."
+  },
+  {
+   "q": "Gelten die Zeitkarten des Stadtverkehrs im Leonardo Express?",
+   "a": "Nein. Er benötigt ein eigenes Ticket."
+  }
+ ]
+}

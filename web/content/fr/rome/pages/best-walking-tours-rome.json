@@ -1,0 +1,34 @@
+{
+ "slug": "best-walking-tours-rome",
+ "title": "Les meilleures visites à pied à Rome",
+ "seoTitle": "Meilleures visites à pied : Rome antique, centre et quartiers",
+ "description": "Visites à pied à Rome : centre historique, sites antiques et quartiers, avec des conseils sur le rythme, les chaussures et la taille du groupe.",
+ "intro": [
+  "Le centre de Rome est compact et se découvre au mieux à pied. Une visite guidée à pied relie les sites en un récit facile à suivre.",
+  "Les balades vont du condensé de deux heures aux parcours d'une journée."
+ ],
+ "sections": [
+  {
+   "h": "Les parcours habituels",
+   "p": [
+    "Les balades les plus appréciées relient la place Navone, le Panthéon, la fontaine de Trevi et la place d'Espagne, ou couvrent le cœur antique du Colisée au Forum."
+   ]
+  },
+  {
+   "h": "Conseils pratiques",
+   "p": [
+    "Portez des chaussures confortables pour les pavés. Emportez de l'eau et une protection solaire en été."
+   ]
+  }
+ ],
+ "choose": [
+  "Comparez la durée et la distance.",
+  "Préférez les petits groupes pour mieux entendre."
+ ],
+ "faqs": [
+  {
+   "q": "Quelle distance parcourt-on lors d'une visite à pied ?",
+   "a": "La plupart couvrent de trois à six kilomètres à un rythme tranquille."
+  }
+ ]
+}

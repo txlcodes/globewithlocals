@@ -1,0 +1,34 @@
+{
+ "slug": "best-cooking-classes-rome",
+ "title": "Las mejores clases de cocina en Roma",
+ "seoTitle": "Mejores clases de cocina en Roma: pasta, pizza y tiramisú",
+ "description": "Clases de cocina en Roma: pasta a mano, pizza y tiramisú con cocineros locales, qué esperar y cómo elegir.",
+ "intro": [
+  "Una clase de cocina es una de las mejores formas de llevarte Roma a casa. Preparas el plato y después te lo comes.",
+  "Las hay desde sesiones solo de pasta hasta menús completos con vino."
+ ],
+ "sections": [
+  {
+   "h": "Qué vas a preparar",
+   "p": [
+    "Son habituales los fettuccine y raviolis frescos, además de las salsas romanas para pasta, la pizza y el tiramisú. La mayoría de las clases terminan con una comida compartida."
+   ]
+  },
+  {
+   "h": "Cómo elegir clase",
+   "p": [
+    "Fíjate en el menú, el tamaño del grupo y si incluye vino. En los grupos pequeños se practica más."
+   ]
+  }
+ ],
+ "choose": [
+  "Revisa el menú.",
+  "Comprueba la duración y las bebidas."
+ ],
+ "faqs": [
+  {
+   "q": "¿Las clases de cocina son aptas para principiantes?",
+   "a": "Sí. Están pensadas para todos los niveles."
+  }
+ ]
+}

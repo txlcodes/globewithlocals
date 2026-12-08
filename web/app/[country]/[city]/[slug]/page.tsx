@@ -7,7 +7,7 @@ import { EUROPE_GUIDES } from '@/lib/guides';
 import { getAuthorityPage } from '@/lib/authority';
 import AuthorityPageView from '@/components/AuthorityPage';
 import { getTourReviews } from '@/lib/tourReviews';
-import { isI18nCity, langBase, languageAlternates, translatedLangs } from '@/lib/i18nTours';
+import { type City, isI18nCity, langBase, languageAlternates, translatedLangs } from '@/lib/i18nTours';
 import { ui } from '@/lib/i18nUi';
 import Link from 'next/link';
 import TourDetailClient from '@/components/TourDetailClient';
@@ -174,7 +174,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           description,
           alternates: {
             canonical: `https://www.globewithlocals.com/${canonicalCountry}/${city.toLowerCase()}/${canonicalSlug}`,
-            ...(isI18nCity(city.toLowerCase()) ? { languages: languageAlternates(city.toLowerCase() as 'florence' | 'venice', slug) } : {}),
+            ...(isI18nCity(city.toLowerCase()) ? { languages: languageAlternates(city.toLowerCase() as City, slug) } : {}),
           },
           openGraph: {
             title: titleTag,

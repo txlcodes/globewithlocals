@@ -1,0 +1,72 @@
+{
+ "slug": "pantheon-timed-entry-with-digital-audio-commentary",
+ "title": "Panteón: entrada con hora reservada y audioguía digital",
+ "shortDescription": "Entrada al Panteón a hora reservada y audioguía multilingüe descargable en tu móvil, con ayuda del personal en el punto de encuentro.",
+ "description": "El Panteón lleva casi dos mil años en el centro de Roma, y esta entrada te permite visitarlo a la hora que elijas. El personal te espera en un lugar acordado para canjear tu bono de reserva por la entrada y enseñarte a configurar la audioguía; después entras y exploras sin grupo.\n\nEl edificio nació como templo romano y más tarde se convirtió en una iglesia cristiana en activo, una de las razones por las que se ha conservado tan bien. La audioguía, que descargas en tu propio móvil, explica cómo se diseñó y construyó la estructura, cómo cambió su función con los siglos y quién está enterrado dentro, incluidos el pintor Rafael y algunos de los primeros reyes de Italia. Una vez descargada, funciona sin conexión, así que no necesitas datos mientras recorres el lugar.\n\nEn el interior, lo principal es la enorme cúpula y el óculo, la abertura redonda en su centro por la que entran la luz del día y, a veces, la lluvia. Los suelos y revestimientos de mármol están bien conservados, y puedes quedarte bajo la cúpula todo el tiempo que quieras. La visita es por libre, así que no hay guía en persona y tú marcas el ritmo.\n\nLleva auriculares, porque no se proporcionan y la audioguía funciona mejor con ellos. También necesitarás un smartphone y conexión a internet para la primera descarga. La visita suele durar alrededor de una hora. Los traslados al hotel, las comidas y el seguro de viaje no están incluidos.",
+ "highlights": [
+  "Entrada para la franja horaria que reserves",
+  "Audioguía digital en varios idiomas",
+  "Contemplación de la cúpula y el óculo",
+  "Tumbas de Rafael y de reyes italianos",
+  "Explora a tu propio ritmo"
+ ],
+ "itinerary": [
+  {
+   "title": "Encuentro con el personal",
+   "description": "Ve al punto de encuentro cercano al Panteón a la hora reservada. El personal canjea tu bono por la entrada y te enseña a configurar la audioguía."
+  },
+  {
+   "title": "Prepara tu audioguía",
+   "description": "Descarga la audioguía multilingüe en tu propio móvil y usa tus auriculares. Una vez descargada funciona sin conexión, así que no necesitas datos dentro."
+  },
+  {
+   "title": "Entra en el Panteón",
+   "description": "Entra sin grupo y descubre el edificio que nació como templo romano y más tarde se convirtió en una iglesia cristiana en activo."
+  },
+  {
+   "title": "Mira bajo la cúpula",
+   "description": "Alza la vista hacia la enorme cúpula y el óculo, la abertura redonda que deja entrar la luz, y admira a tu ritmo los suelos y muros de mármol bien conservados."
+  },
+  {
+   "title": "Visita las tumbas",
+   "description": "Escucha quién está enterrado dentro, incluidos el pintor Rafael y algunos de los primeros reyes de Italia, y termina la visita cuando quieras."
+  }
+ ],
+ "inclusions": [
+  "Entrada reservada al Panteón para la fecha y hora que elijas",
+  "Audioguía digital multilingüe, disponible sin conexión una vez descargada",
+  "Ayuda del personal en el punto de encuentro para canjear el bono y configurar la audioguía",
+  "Visita independiente a tu ritmo"
+ ],
+ "exclusions": [
+  "Guía en persona o privado",
+  "Dispositivo físico de audioguía",
+  "Auriculares, que debes llevar tú",
+  "Recogida y regreso al hotel",
+  "Comida y bebidas",
+  "Seguro de viaje"
+ ],
+ "meetingPoint": "Un punto de encuentro designado cerca del Panteón; consulta los detalles en tu confirmación de reserva.",
+ "faqs": [
+  {
+   "question": "¿Qué necesito para la audioguía?",
+   "answer": "Lleva un smartphone con conexión de datos para la primera descarga y tus propios auriculares, porque con esta entrada no se facilita ni dispositivo físico ni auriculares."
+  },
+  {
+   "question": "¿Hay guía en persona?",
+   "answer": "No, la visita es por libre: sigues la narración digital en tu móvil y puedes quedarte el tiempo que quieras en cada parte del edificio."
+  },
+  {
+   "question": "¿Dónde recojo mi entrada?",
+   "answer": "El personal espera en un punto de encuentro designado, donde canjea tu bono de reserva por la entrada y te ayuda a activar la audioguía antes de entrar."
+  },
+  {
+   "question": "¿Cuánto tiempo debo reservar para la visita?",
+   "answer": "La mayoría dedica alrededor de una hora, tiempo suficiente para escuchar la narración, ver las tumbas y pasar unos minutos tranquilos bajo la cúpula."
+  },
+  {
+   "question": "¿La audioguía funciona sin conexión?",
+   "answer": "Sí, una vez descargada puedes escucharla sin conexión, algo muy práctico si no tienes datos en itinerancia durante el viaje."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "pantheon-entry-with-audio-guide-and-host-support",
+ "title": "Ingresso al Pantheon con audioguida e assistente",
+ "shortDescription": "Biglietto prenotato per il Pantheon, un assistente locale all'ingresso e un'audioguida digitale per visitare il tempio con i tuoi tempi.",
+ "description": "Il Pantheon è tra gli edifici meglio conservati dell'antica Roma, e questo biglietto offre un modo semplice di visitarlo. Un assistente locale ti incontra all'esterno, ti aiuta con le formalità d'ingresso e poi ti lascia libero di esplorare, con un'audioguida digitale sul tuo telefono che spiega ciò che vedi.\n\nIl commento audio ripercorre come l'edificio nacque come tempio romano e divenne nei secoli un monumento celebrato. Illustra il progetto della struttura, la funzione che aveva e i motivi per cui è durata così a lungo. Puoi mettere in pausa, riascoltare o saltare le sezioni quando vuoi, e se preferisci leggere c'è una versione testuale della guida nella tua lingua.\n\nAll'interno alza gli occhi sull'enorme cupola e sull'apertura circolare al centro, l'oculo, da cui la luce scende sul pavimento di marmo. Prenditi il tempo di osservare le imponenti colonne della facciata, le proporzioni equilibrate della rotonda e le tombe e cappelle lungo le pareti. La guida ti aiuta a notare dettagli che in una visita veloce sfuggono facilmente.\n\nCalcola circa quarantacinque minuti all'interno, poi usa il resto dell'ora per il vicino obelisco nella piazza, un punto piacevole per le foto e una pausa. L'esperienza è adatta a chi viene per la prima volta e a chi ritorna e cerca una visita comoda e flessibile. Tieni presente che è un'opzione in autonomia, senza guida dal vivo, e non garantisce l'ingresso prioritario. Trasporto, cibo, bevande, connessione internet e spese personali non sono inclusi, quindi organizzali a parte prima di andare.",
+ "highlights": [
+  "Biglietto prenotato per il Pantheon",
+  "Un assistente locale ti aiuta all'ingresso",
+  "Audioguida digitale nella tua lingua",
+  "Cupola e oculo con i tuoi tempi",
+  "Tempo per vedere l'obelisco nella piazza"
+ ],
+ "itinerary": [
+  {
+   "title": "Incontro con l'assistente",
+   "description": "Trova l'assistente nella piazzetta accanto al Pantheon per essere aiutato all'ingresso."
+  },
+  {
+   "title": "Visita in autonomia al Pantheon",
+   "description": "Esplora l'interno con l'audioguida per circa quarantacinque minuti."
+  },
+  {
+   "title": "L'obelisco in piazza",
+   "description": "Usa il tempo restante per vedere l'obelisco egizio all'esterno e scattare foto."
+  }
+ ],
+ "inclusions": [
+  "Biglietto d'ingresso al Pantheon prenotato",
+  "Accoglienza e aiuto di un assistente locale",
+  "Audioguida digitale con versione testuale nella tua lingua",
+  "Assistenza digitale 24 ore su 24 durante la visita"
+ ],
+ "exclusions": [
+  "Accesso con fila prioritaria",
+  "Guida dal vivo",
+  "Prelievo e rientro in hotel",
+  "Cibo e bevande",
+  "Spese personali",
+  "Internet o dati mobili",
+  "Costi telefonici",
+  "Trasporto da e per il sito"
+ ],
+ "meetingPoint": "Piazza della Minerva, Roma",
+ "faqs": [
+  {
+   "question": "È un tour con guida dal vivo?",
+   "answer": "No, è una visita in autonomia. Un assistente ti aiuta all'inizio, poi usi un'audioguida digitale sul tuo telefono per scoprire l'edificio."
+  },
+  {
+   "question": "Il biglietto permette di saltare la fila?",
+   "answer": "L'accesso prioritario non è incluso, quindi nei momenti di punta potresti dover aspettare. Arrivare al mattino presto o nel tardo pomeriggio spesso aiuta a ridurre l'attesa."
+  },
+  {
+   "question": "Quanto tempo devo prevedere?",
+   "answer": "L'esperienza dura circa un'ora, con circa quarantacinque minuti all'interno dell'edificio e un po' di tempo fuori per vedere l'obelisco e godersi la piazza intorno."
+  },
+  {
+   "question": "Serve internet per l'audioguida?",
+   "answer": "Connessione e dati mobili non sono inclusi: se puoi, scarica l'audioguida prima di arrivare e porta auricolari e un telefono carico."
+  },
+  {
+   "question": "Dove incontro l'assistente?",
+   "answer": "L'appuntamento è in Piazza della Minerva, vicino al Pantheon. L'email di conferma contiene le istruzioni precise: leggile prima del giorno della visita e arriva qualche minuto in anticipo."
+  }
+ ]
+}

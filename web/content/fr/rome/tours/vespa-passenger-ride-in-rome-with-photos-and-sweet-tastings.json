@@ -1,0 +1,77 @@
+{
+ "slug": "vespa-passenger-ride-in-rome-with-photos-and-sweet-tastings",
+ "title": "Rome en Vespa comme passager, avec photos et douceurs",
+ "shortDescription": "Balade de 90 minutes en scooter à Rome en tant que passager, avec photographe professionnel, arrêts panoramiques et dégustation de desserts en option.",
+ "description": "Cette courte sortie en Vespa vous montre Rome depuis la selle d'un scooter classique, tandis qu'un photographe immortalise la balade. Vous voyagez uniquement en passager, derrière un conducteur local expérimenté : aucun itinéraire à chercher ni circulation à gérer. L'ensemble dure environ une heure et demie.\n\nVous retrouvez votre conducteur à l'un des trois points de départ du centre-ville, enfilez un casque et c'est parti. En chemin, le guide raconte des histoires sur les rues de Rome et les traditions culinaires. Si vous avez choisi l'option dégustation, le premier arrêt est la piazza Navona pour des desserts italiens, dont le tiramisu à la romaine. Les scooters montent ensuite sur le Janicule pour une pause plus longue, avec un café et une vue étendue sur la capitale.\n\nL'itinéraire se poursuit vers le jardin des Orangers, un parc en terrasse à la vue célèbre, puis passe devant la fontaine de l'Acqua Paola et enfin le grand monument blanc à Victor-Emmanuel II. La visite se termine près de la station de métro Colosseo. Un photographe professionnel prend des clichés tout au long du parcours, et les images finales vous parviennent environ cinq jours plus tard.\n\nQuelques points pratiques sont importants. Le conducteur ne peut attendre que dix minutes au départ : arrivez en avance. Les passagers pesant plus de 95 kilos ne peuvent pas être pris en charge. Le transport jusqu'au point de rendez-vous et les boissons ne sont pas compris. Portez des chaussures fermées et des vêtements adaptés à la météo, car vous roulerez à l'air libre pendant tout le trajet.",
+ "highlights": [
+  "Balade en passager dans le centre de Rome",
+  "Séance photo professionnelle comprise",
+  "Dégustation de desserts italiens piazza Navona en option",
+  "Halte panoramique sur le Janicule",
+  "Passage par le jardin des Orangers et la fontaine de l'Acqua Paola",
+  "Trois points de départ au choix"
+ ],
+ "itinerary": [
+  {
+   "title": "Point de départ",
+   "description": "Choisissez parmi trois options à la réservation."
+  },
+  {
+   "title": "Piazza Navona",
+   "description": "Une dizaine de minutes pour une dégustation de desserts."
+  },
+  {
+   "title": "Janicule",
+   "description": "Environ 20 minutes pour le café, les photos et la vue."
+  },
+  {
+   "title": "Jardin des Orangers",
+   "description": "Vingt minutes dans le jardin perché sur la colline."
+  },
+  {
+   "title": "Fontaine de l'Acqua Paola",
+   "description": "Un bref passage en scooter."
+  },
+  {
+   "title": "Monument à Victor-Emmanuel II",
+   "description": "Un passage rapide devant le monument."
+  },
+  {
+   "title": "Fin",
+   "description": "La balade se termine à l'un des trois points de dépose."
+  }
+ ],
+ "inclusions": [
+  "Dégustation de desserts (si l'option est choisie)",
+  "Séance photo avec un photographe professionnel",
+  "Balade en Vespa",
+  "Guide"
+ ],
+ "exclusions": [
+  "Transport jusqu'au point de rendez-vous",
+  "Boissons"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "Combien de temps dure la balade ?",
+   "answer": "L'expérience dure à peu près une heure et demie, avec les arrêts photo, une courte pause sur le Janicule et la dégustation de desserts en option."
+  },
+  {
+   "question": "Quand vais-je recevoir les photos ?",
+   "answer": "Le photographe prend des clichés pendant la balade et les images arrivent environ cinq jours après. Consultez votre e-mail de confirmation pour savoir comment elles seront envoyées."
+  },
+  {
+   "question": "Y a-t-il une limite de poids ?",
+   "answer": "Oui. Les personnes pesant plus de 95 kilos ne peuvent pas monter sur les scooters. Veuillez en tenir compte avant de réserver."
+  },
+  {
+   "question": "Combien de temps le conducteur attend-il ?",
+   "answer": "L'attente au départ est de dix minutes au maximum. Arrivez en avance au point de rendez-vous indiqué sur votre confirmation pour ne pas manquer le départ."
+  },
+  {
+   "question": "Les boissons sont-elles comprises ?",
+   "answer": "Les boissons ne sont pas comprises, hormis le café ou la dégustation éventuellement mentionnés dans l'option choisie. Prévoyez un peu d'argent si vous souhaitez un extra pendant les arrêts."
+  }
+ ]
+}

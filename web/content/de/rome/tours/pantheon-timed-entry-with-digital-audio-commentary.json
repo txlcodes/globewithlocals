@@ -1,0 +1,72 @@
+{
+ "slug": "pantheon-timed-entry-with-digital-audio-commentary",
+ "title": "Pantheon: Eintritt mit Zeitfenster und digitalem Audioguide",
+ "shortDescription": "Ticket mit reservierter Uhrzeit für das Pantheon und mehrsprachiger Audioguide zum Herunterladen aufs Handy, mit Hilfe durch Personal am Treffpunkt.",
+ "description": "Das Pantheon steht seit fast zweitausend Jahren mitten in Rom, und mit diesem Ticket besuchen Sie es zu einer Uhrzeit Ihrer Wahl. An einem festgelegten Ort tauscht das Personal Ihren Buchungsvoucher gegen die Eintrittskarte und zeigt Ihnen, wie Sie den Audioguide einrichten. Dann gehen Sie hinein und erkunden das Bauwerk ohne Gruppe.\n\nDas Gebäude entstand als römischer Tempel und wurde später in eine bis heute genutzte christliche Kirche umgewandelt, was ein Grund dafür ist, dass es so gut erhalten blieb. Der Audiokommentar, den Sie auf Ihr eigenes Handy laden, erklärt, wie der Bau entworfen und errichtet wurde, wie sich sein Zweck im Laufe der Jahrhunderte wandelte und wer darin begraben ist, darunter der Maler Raffael und einige der ersten Könige Italiens. Einmal heruntergeladen, funktioniert er offline, Sie brauchen beim Rundgang also keine Datenverbindung.\n\nIm Inneren ziehen vor allem die riesige Kuppel und das Opaion (Oculus) den Blick auf sich, die runde Öffnung im Scheitel, durch die Tageslicht und manchmal auch Regen ins Innere fallen. Marmorböden und Wandverkleidungen sind gut erhalten, und Sie können so lange unter der Kuppel verweilen, wie Sie möchten. Es handelt sich um eine Besichtigung auf eigene Faust, ohne Live-Guide, das Tempo bestimmen Sie.\n\nBringen Sie Ohrhörer mit, denn sie werden nicht gestellt und der Audioguide funktioniert damit am besten. Außerdem benötigen Sie ein Smartphone und eine Internetverbindung für den ersten Download. Der Besuch dauert in der Regel etwa eine Stunde. Hoteltransfers, Mahlzeiten und Reiseversicherung sind nicht enthalten.",
+ "highlights": [
+  "Einlass im reservierten Zeitfenster",
+  "Digitaler Audioguide in mehreren Sprachen",
+  "Blick auf Kuppel und Oculus",
+  "Gräber Raffaels und italienischer Könige",
+  "Besichtigung im eigenen Tempo"
+ ],
+ "itinerary": [
+  {
+   "title": "Personal treffen",
+   "description": "Gehen Sie zu Ihrer reservierten Zeit zum festgelegten Treffpunkt nahe dem Pantheon. Das Personal tauscht Ihren Buchungsvoucher gegen die Eintrittskarte und zeigt Ihnen, wie Sie den Audioguide einrichten."
+  },
+  {
+   "title": "Audioguide einrichten",
+   "description": "Laden Sie den mehrsprachigen Audioguide auf Ihr Handy und nutzen Sie Ihre Ohrhörer. Nach dem Download funktioniert er offline, drinnen brauchen Sie also keine Datenverbindung."
+  },
+  {
+   "title": "Ins Pantheon",
+   "description": "Gehen Sie ohne Gruppe hinein und erleben Sie das Bauwerk, das als römischer Tempel entstand und später zu einer bis heute genutzten christlichen Kirche wurde."
+  },
+  {
+   "title": "Unter der Kuppel",
+   "description": "Schauen Sie hinauf zur riesigen Kuppel und zum Oculus, der runden Öffnung, durch die Tageslicht ins Innere fällt, und bewundern Sie in Ruhe die gut erhaltenen Marmorböden und Wände."
+  },
+  {
+   "title": "Zu den Gräbern",
+   "description": "Hören Sie, wer hier begraben ist, darunter der Maler Raffael und einige der ersten Könige Italiens, und beenden Sie Ihren Besuch, wann Sie möchten."
+  }
+ ],
+ "inclusions": [
+  "Reserviertes Pantheon-Ticket für Wunschdatum und -uhrzeit",
+  "Mehrsprachiger digitaler Audioguide, nach dem Download offline nutzbar",
+  "Hilfe durch Personal am Treffpunkt beim Voucher-Tausch und Einrichten des Audioguides",
+  "Selbstständiger Besuch im eigenen Tempo"
+ ],
+ "exclusions": [
+  "Live- oder Privatguide",
+  "Audiogerät",
+  "Ohrhörer, die Sie selbst mitbringen müssen",
+  "Abholung vom Hotel und Rücktransfer",
+  "Essen und Getränke",
+  "Reiseversicherung"
+ ],
+ "meetingPoint": "Ein festgelegter Treffpunkt nahe dem Pantheon; Details finden Sie in Ihrer Buchungsbestätigung.",
+ "faqs": [
+  {
+   "question": "Was brauche ich für den Audioguide?",
+   "answer": "Bringen Sie ein Smartphone mit Datenverbindung für den ersten Download und eigene Ohrhörer mit, da zu diesem Ticket weder ein Gerät noch Kopfhörer gehören."
+  },
+  {
+   "question": "Gibt es einen Live-Guide?",
+   "answer": "Nein, Sie besichtigen auf eigene Faust. Sie folgen dem digitalen Kommentar auf Ihrem Handy und können in jedem Teil des Gebäudes so lange bleiben, wie Sie möchten."
+  },
+  {
+   "question": "Wo erhalte ich mein Ticket?",
+   "answer": "Das Personal wartet an einem festgelegten Treffpunkt, tauscht dort Ihren Buchungsvoucher gegen die Eintrittskarte und hilft Ihnen, den Audioguide zu aktivieren, bevor Sie hineingehen."
+  },
+  {
+   "question": "Wie viel Zeit sollte ich einplanen?",
+   "answer": "Die meisten bleiben etwa eine Stunde. Das reicht, um den Kommentar zu hören, die Gräber anzusehen und ein paar ruhige Minuten unter der Kuppel zu verbringen."
+  },
+  {
+   "question": "Funktioniert der Audioguide offline?",
+   "answer": "Ja, nach dem Download lässt sich der Kommentar ohne Verbindung abspielen. Das ist hilfreich, wenn Sie auf Reisen kein Datenroaming haben."
+  }
+ ]
+}

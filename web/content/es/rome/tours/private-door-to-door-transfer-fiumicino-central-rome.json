@@ -1,0 +1,65 @@
+{
+ "slug": "private-door-to-door-transfer-fiumicino-central-rome",
+ "title": "Traslado privado puerta a puerta entre Fiumicino y el centro de Roma",
+ "shortDescription": "Coche o monovolumen privado entre Fiumicino y tu alojamiento en el centro, en cualquier sentido, con cartel con tu nombre y 90 minutos de espera.",
+ "description": "Este servicio sustituye las colas de taxi y los andenes del tren por un vehículo que te espera. Elige la opción según el sentido de tu viaje y un conductor profesional te lleva entre el aeropuerto de Fiumicino y tu hotel o apartamento del centro, sin paradas para otros pasajeros.\n\nA la llegada, el conductor te espera en la sala de llegadas con un cartel con tu nombre. El precio incluye noventa minutos de espera, así que una recogida de equipaje lenta o una larga cola en el control de pasaportes no te costarán nada extra. En los trayectos de salida, te recogen en tu hotel o alojamiento dentro de las antiguas Murallas Aurelianas y te llevan directo a la terminal.\n\nEl vehículo es un coche o monovolumen con aire acondicionado, reservado solo para tu grupo. Se pueden facilitar sillas para bebés y niños si las pides al reservar, muy útil para las familias que no quieren cargar con las suyas. Los peajes y el aparcamiento ya están cubiertos, así que el precio que ves es el que pagas, salvo la propina que quieras dar.\n\nEl servicio funciona todos los días de las siete de la mañana a las nueve de la noche. Después de reservar, envía al operador tu número de vuelo, la hora de llegada o salida y la dirección de tu alojamiento en Roma para que el conductor planifique el trayecto con tiempo. Cuando vayas a tomar un vuelo, deja un margen amplio para el tráfico, sobre todo las mañanas entre semana, y ten el móvil encendido por si el conductor te escribe.",
+ "highlights": [
+  "Traslado privado en cualquiera de los dos sentidos",
+  "Conductor con cartel con tu nombre en llegadas",
+  "Noventa minutos de espera incluidos",
+  "Coche o monovolumen climatizado solo para tu grupo",
+  "Sillas infantiles bajo petición",
+  "Peajes y aparcamiento ya cubiertos"
+ ],
+ "itinerary": [
+  {
+   "title": "Confirma los datos del viaje",
+   "description": "Tras reservar, envías al operador tu número de vuelo, la hora de llegada o salida y la dirección de tu alojamiento para que el conductor lo planifique con tiempo."
+  },
+  {
+   "title": "Encuentro en llegadas",
+   "description": "A la llegada, el conductor te espera en la sala de llegadas de Fiumicino con un cartel con tu nombre. El precio incluye noventa minutos de espera."
+  },
+  {
+   "title": "Trayecto privado",
+   "description": "Viajas a tu hotel o apartamento en un coche o monovolumen climatizado solo para tu grupo. Peajes y aparcamiento ya están cubiertos."
+  },
+  {
+   "title": "Salida desde tu alojamiento",
+   "description": "En los trayectos de salida, te recogen en tu alojamiento dentro de las antiguas Murallas Aurelianas y te llevan directo a la terminal. Deja margen para el tráfico."
+  }
+ ],
+ "inclusions": [
+  "Recibimiento con cartel con tu nombre",
+  "Hasta 90 minutos de espera",
+  "Peajes y aparcamiento",
+  "Traslado privado",
+  "Sillas para bebé o niño si se piden al reservar"
+ ],
+ "exclusions": [
+  "Propinas"
+ ],
+ "meetingPoint": "Sala de llegadas del aeropuerto de Fiumicino o tu alojamiento en el centro de Roma",
+ "faqs": [
+  {
+   "question": "¿Cuál es el horario del servicio?",
+   "answer": "Funciona a diario de las siete de la mañana a las nueve de la noche, así que comprueba que tus vuelos encajan en esa franja antes de reservar."
+  },
+  {
+   "question": "¿Cuánto tiempo me espera el conductor?",
+   "answer": "Se incluyen noventa minutos de espera, margen suficiente para el equipaje y el control de pasaportes, y el conductor permanece en llegadas con un cartel con tu nombre."
+  },
+  {
+   "question": "¿Puedo pedir una silla infantil?",
+   "answer": "Sí, hay sillas para bebés y niños bajo petición, pero debes solicitarlas al reservar para que el equipo adecuado vaya en el vehículo."
+  },
+  {
+   "question": "¿Qué datos debo enviar tras reservar?",
+   "answer": "Tu número de vuelo, la hora de llegada o salida y la dirección de tu alojamiento en Roma, para que el conductor planifique la recogida y siga el horario."
+  },
+  {
+   "question": "¿Dónde me recogen para un vuelo de salida?",
+   "answer": "En los trayectos al aeropuerto, la recogida es en tu hotel o alojamiento dentro de las antiguas murallas, y desde allí se va directo a la terminal de salidas."
+  }
+ ]
+}

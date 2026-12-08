@@ -1,0 +1,65 @@
+{
+ "slug": "private-door-to-door-transfer-fiumicino-central-rome",
+ "title": "Transfert privé porte à porte entre Fiumicino et le centre de Rome",
+ "shortDescription": "Voiture ou minivan privé, dans un sens ou l'autre, entre Fiumicino et votre hébergement au centre : pancarte à votre nom et 90 min d'attente.",
+ "description": "Ce service remplace les files de taxis et les quais de gare par un véhicule qui vous attend. Choisissez l'option correspondant au sens de votre trajet, et un chauffeur professionnel vous conduit entre l'aéroport de Fiumicino et votre hôtel ou appartement du centre-ville, sans arrêt pour d'autres passagers.\n\nÀ l'arrivée, un chauffeur vous attend dans le hall avec une pancarte à votre nom. Quatre-vingt-dix minutes d'attente sont comprises dans le prix : des bagages qui tardent ou une longue file au contrôle des passeports ne vous coûtent rien de plus. Au départ de Rome, on vient vous chercher à votre hôtel ou hébergement situé à l'intérieur de l'ancienne enceinte d'Aurélien pour vous conduire directement au terminal.\n\nVotre véhicule est une voiture ou un minivan climatisé, réservé à votre seul groupe. Des sièges pour bébé et enfant peuvent être fournis si vous les demandez à la réservation, pratique pour les familles qui ne veulent pas transporter les leurs. Les péages et frais de stationnement sont déjà inclus : le prix affiché est le prix payé, hormis un éventuel pourboire.\n\nLe service fonctionne tous les jours de 7 h à 21 h. Après la réservation, envoyez au prestataire votre numéro de vol, votre heure d'arrivée ou de départ et l'adresse de votre hébergement à Rome pour que le chauffeur organise le trajet à temps. Pour un départ, prévoyez une large marge à cause de la circulation, surtout les matins de semaine, et gardez votre téléphone allumé au cas où le chauffeur vous enverrait un message.",
+ "highlights": [
+  "Transfert privé dans un sens ou dans l'autre",
+  "Chauffeur avec pancarte à votre nom dans le hall d'arrivée",
+  "Quatre-vingt-dix minutes d'attente comprises",
+  "Voiture ou minivan climatisé pour votre seul groupe",
+  "Sièges enfant sur demande",
+  "Péages et stationnement déjà inclus"
+ ],
+ "itinerary": [
+  {
+   "title": "Vos informations de trajet",
+   "description": "Après la réservation, vous envoyez au prestataire votre numéro de vol, votre heure d'arrivée ou de départ et l'adresse de votre hébergement pour que le chauffeur s'organise."
+  },
+  {
+   "title": "Accueil aux arrivées",
+   "description": "À l'arrivée, un chauffeur vous attend dans le hall de l'aéroport de Fiumicino avec une pancarte à votre nom. Quatre-vingt-dix minutes d'attente sont comprises."
+  },
+  {
+   "title": "Le trajet privé",
+   "description": "Vous voyagez jusqu'à votre hôtel ou appartement en voiture ou minivan climatisé réservé à votre groupe. Péages et stationnement sont déjà inclus."
+  },
+  {
+   "title": "Départ depuis votre hébergement",
+   "description": "Au départ de Rome, on vient vous chercher à l'intérieur de l'ancienne enceinte d'Aurélien pour vous mener directement au terminal. Prévoyez une large marge pour la circulation."
+  }
+ ],
+ "inclusions": [
+  "Accueil avec pancarte nominative",
+  "Jusqu'à 90 minutes d'attente",
+  "Péages et frais de stationnement",
+  "Transfert privé",
+  "Sièges bébé ou enfant sur demande à la réservation"
+ ],
+ "exclusions": [
+  "Pourboires"
+ ],
+ "meetingPoint": "Hall des arrivées de l'aéroport de Fiumicino, ou votre hébergement dans le centre de Rome",
+ "faqs": [
+  {
+   "question": "Quels sont les horaires du service ?",
+   "answer": "Il fonctionne tous les jours de 7 h à 21 h : vérifiez que les horaires de votre vol entrent dans ce créneau avant de réserver."
+  },
+  {
+   "question": "Combien de temps le chauffeur m'attend-il ?",
+   "answer": "Quatre-vingt-dix minutes d'attente sont comprises, de quoi récupérer vos bagages et passer le contrôle des passeports ; le chauffeur reste dans le hall avec une pancarte à votre nom."
+  },
+  {
+   "question": "Puis-je demander un siège enfant ?",
+   "answer": "Oui, des sièges bébé et enfant sont disponibles sur demande, à formuler dès la réservation pour que le bon équipement soit à bord."
+  },
+  {
+   "question": "Quelles informations envoyer après la réservation ?",
+   "answer": "Votre numéro de vol, votre heure d'arrivée ou de départ et l'adresse de votre hébergement à Rome, pour que le chauffeur organise la prise en charge et suive l'horaire."
+  },
+  {
+   "question": "Où vient-on me chercher pour un départ ?",
+   "answer": "À votre hôtel ou hébergement situé à l'intérieur des anciens remparts, puis vous êtes conduit directement au terminal des départs."
+  }
+ ]
+}

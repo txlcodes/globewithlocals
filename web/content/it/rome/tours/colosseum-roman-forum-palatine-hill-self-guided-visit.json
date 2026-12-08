@@ -1,0 +1,71 @@
+{
+ "slug": "colosseum-roman-forum-palatine-hill-self-guided-visit",
+ "title": "Colosseo, Foro Romano e Palatino in autonomia",
+ "shortDescription": "Ritiri il biglietto in un'agenzia vicina, salti la fila in biglietteria ed esplori Colosseo, Foro e Palatino al tuo ritmo con audioguida sul telefono.",
+ "description": "Questa prenotazione ti permette di vedere la Roma antica con i tuoi tempi. Ritiri i biglietti nell'agenzia di fronte all'anfiteatro, proprio sopra la fermata della metro, e poi vai al cancello senza metterti in coda in biglietteria. In agenzia un addetto risponde alle tue domande e un'audioguida per smartphone spiega ciò che vedi. Ti serve una connessione internet per scaricare l'app e devi portare le tue cuffie.\n\nI biglietti disponibili sono di quattro tipi. Il primo comprende solo il Foro e il Palatino. Il secondo aggiunge il primo e il secondo ordine del Colosseo. Il terzo abbina venticinque minuti sull'arena al Foro e al Palatino, mentre il quarto offre l'esperienza completa, con arena, livelli superiori ed entrambe le aree archeologiche. In tutti i casi puoi guardare dall'alto l'ipogeo, cioè i passaggi sotterranei, ma non vi scendi.\n\nIl biglietto per Foro e Palatino vale per un solo ingresso, quindi non puoi uscire e rientrare. Può essere usato lo stesso giorno della visita al Colosseo o il giorno seguente, senza orario fisso, il che permette di dividere le visite su due mattine.\n\nPrima o dopo la visita puoi guardare un breve filmato introduttivo su Roma e l'anfiteatro, con ricostruzioni tridimensionali, tramite un link stampato sul voucher e disponibile in diverse lingue. Se preferisci ascoltare una persona invece di un'app, è in vendita anche l'opzione con guida dal vivo. Chi ritira i biglietti in agenzia può inoltre ricevere uno sconto sul biglietto di un autobus scoperto.",
+ "highlights": [
+  "Ritiro biglietti vicino al monumento, senza coda in biglietteria",
+  "Quattro tipi di biglietto, dal solo Foro al pacchetto completo con arena",
+  "Audioguida su smartphone per visitare in autonomia",
+  "Foro e Palatino visitabili lo stesso giorno o il successivo",
+  "Breve filmato introduttivo con ricostruzioni 3D",
+  "Disponibile in alternativa la guida dal vivo"
+ ],
+ "itinerary": [
+  {
+   "title": "Ritira i biglietti",
+   "description": "Ritira i biglietti nell'agenzia di fronte al Colosseo, sopra la stazione della metro. Un addetto risponde alle domande e salti la fila in biglietteria."
+  },
+  {
+   "title": "Scarica l'app audio",
+   "description": "Con una connessione internet scarica l'app dell'audioguida e porta le tue cuffie. L'app spiega ciò che vedi durante tutta la visita."
+  },
+  {
+   "title": "Esplora il Colosseo",
+   "description": "Visita il Colosseo secondo il biglietto scelto, dal primo e secondo ordine fino a venticinque minuti sull'arena. Guardi l'ipogeo dall'alto, senza scendervi."
+  },
+  {
+   "title": "Foro e Palatino",
+   "description": "Visita Foro e Palatino lo stesso giorno o il successivo. Il biglietto vale per un solo ingresso, quindi non puoi uscire e rientrare."
+  },
+  {
+   "title": "Guarda il filmato",
+   "description": "Guarda il breve filmato introduttivo su Roma e l'anfiteatro, con ricostruzioni tridimensionali, tramite il link stampato sul voucher."
+  }
+ ],
+ "inclusions": [
+  "Biglietto per Colosseo, Foro e Palatino secondo l'opzione scelta (del valore di 18 euro)",
+  "Il biglietto di Foro e Palatino consente un solo ingresso, senza uscita e rientro",
+  "Accesso all'arena, solo con l'opzione arena (del valore di 24 euro)",
+  "Video introduttivo visibile tramite link su telefono o computer",
+  "Assistenza di un addetto in agenzia",
+  "App audioguida per il telefono, da scaricare con connessione internet"
+ ],
+ "exclusions": [
+  "Guida dal vivo (inclusa solo se scegli l'opzione con guida)",
+  "Cuffie per l'app audioguida"
+ ],
+ "meetingPoint": "L'agenzia di biglietteria di fronte al Colosseo, sopra la stazione della metro",
+ "faqs": [
+  {
+   "question": "Dove ritiro il biglietto?",
+   "answer": "Nell'agenzia di fronte all'anfiteatro, sopra la stazione della metro. Poi vai direttamente al cancello d'ingresso invece di fare la coda in biglietteria."
+  },
+  {
+   "question": "Posso rientrare nel Foro e Palatino dopo essere uscito?",
+   "answer": "No. L'ingresso a Foro e Palatino è unico: una volta uscito non puoi tornare. Pianifica il percorso nell'area prima di iniziare a camminare."
+  },
+  {
+   "question": "Per l'audioguida servono cuffie e internet?",
+   "answer": "Sì, porta le tue cuffie perché non vengono fornite. Ti serve anche una connessione internet per scaricare l'app sul telefono prima di iniziare la visita."
+  },
+  {
+   "question": "Vedrò i sotterranei del Colosseo?",
+   "answer": "Puoi guardare i passaggi sotterranei dall'alto, ma non li percorri, qualunque sia il biglietto che scegli."
+  },
+  {
+   "question": "È compresa una guida dal vivo?",
+   "answer": "La guida dal vivo è inclusa solo se selezioni quell'opzione specifica. Le opzioni con audioguida usano l'app sul telefono: scegli in base a come preferisci scoprire le cose."
+  }
+ ]
+}

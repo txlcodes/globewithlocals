@@ -1,0 +1,88 @@
+{
+ "slug": "express-sidecar-ride-through-central-rome-on-a-vintage-scooter",
+ "title": "Ruta exprés en sidecar por el centro de Roma en moto clásica",
+ "shortDescription": "Pasea en sidecar de Vespa por el Panteón, el Coliseo y Trevi en un circuito de 90 minutos con conductor de habla inglesa, casco y seguro incluidos.",
+ "description": "Si tienes poco tiempo en Roma, un paseo en sidecar es una forma animada de ver sus grandes monumentos sin largas caminatas. Vas sentado en el sidecar de una Vespa mientras un conductor y guía de habla inglesa se mueve por el centro histórico, señalando los monumentos y parando para hacer fotos en los mejores puntos. Se facilitan cascos homologados y seguro para pasajeros.\n\nEl circuito empieza en la Piazza del Popolo y llega enseguida al Panteón, el edificio mejor conservado de la antigua Roma, donde haces una breve parada para fotos. Después atraviesas la Piazza Navona y subes hacia la colina del Janículo para ver los tejados desde lo alto. La ruta baja luego a la Piazza Venezia, bordea los Foros Imperiales y llega al Coliseo, con otra breve parada. A continuación pasas junto a la larga franja verde del Circo Máximo antes de llegar a la Fontana di Trevi, donde la tradición dice que lanzar una moneda asegura que volverás a la ciudad.\n\nEl último tramo te lleva a la terraza del Pincio, con una amplia vista sobre la Plaza de España y el resto de la ciudad. Terminas de nuevo en la Piazza del Popolo tras unos noventa minutos.\n\nViajar así te sitúa en pleno ruido, color y energía de Roma, algo que no se consigue desde la ventanilla de un autobús. Es ideal para quienes tienen poco tiempo, parejas que buscan algo distinto y cualquiera que prefiera una primera toma de contacto divertida e informal con la ciudad. Puede haber audioguías bajo petición cuando estén disponibles. No incluye entradas a monumentos, comida, bebidas ni propinas.",
+ "highlights": [
+  "Viaje en sidecar en una Vespa clásica",
+  "Panteón, Coliseo y Fontana di Trevi en un circuito",
+  "Vistas desde el Janículo y el Pincio",
+  "Cascos homologados y seguro para pasajeros",
+  "Conductor y guía de habla inglesa",
+  "Unos noventa minutos con paradas para fotos"
+ ],
+ "itinerary": [
+  {
+   "title": "Piazza del Popolo",
+   "description": "El paseo empieza aquí tras unas breves indicaciones."
+  },
+  {
+   "title": "Panteón",
+   "description": "Parada de diez minutos para fotos."
+  },
+  {
+   "title": "Piazza Navona",
+   "description": "Paso de diez minutos por la plaza barroca."
+  },
+  {
+   "title": "Colina del Janículo",
+   "description": "Breve parada para ver los tejados."
+  },
+  {
+   "title": "Piazza Venezia y Foros Imperiales",
+   "description": "Vistas de los monumentos desde la moto."
+  },
+  {
+   "title": "Coliseo",
+   "description": "Parada de diez minutos frente al anfiteatro."
+  },
+  {
+   "title": "Circo Máximo",
+   "description": "Paso junto a la antigua pista de carreras de carros."
+  },
+  {
+   "title": "Fontana di Trevi",
+   "description": "Pausa de diez minutos para lanzar la moneda."
+  },
+  {
+   "title": "Plaza de España y Pincio",
+   "description": "Último mirador antes de volver al punto de partida."
+  }
+ ],
+ "inclusions": [
+  "Recorrido turístico guiado en sidecar de Vespa",
+  "Seguro para pasajeros",
+  "Conductor y guía de habla inglesa",
+  "Paradas para fotos en los principales monumentos",
+  "Audioguías bajo petición, si están disponibles",
+  "Cascos homologados"
+ ],
+ "exclusions": [
+  "Propinas (voluntarias)",
+  "Entradas a monumentos y atracciones",
+  "Comida y bebidas"
+ ],
+ "meetingPoint": "Piazza del Popolo 11, 00187 Roma.",
+ "faqs": [
+  {
+   "question": "¿Cuánto dura el tour en sidecar?",
+   "answer": "El paseo dura unos noventa minutos en total, con breves paradas para fotos en el Panteón, el Coliseo, la Fontana di Trevi y algún otro punto de la ruta céntrica."
+  },
+  {
+   "question": "¿Dónde empieza y termina el tour?",
+   "answer": "Empieza y acaba en la Piazza del Popolo, así que tras el circuito por los principales monumentos vuelves al mismo sitio donde subiste."
+  },
+  {
+   "question": "¿Se facilita equipo de seguridad?",
+   "answer": "Sí, los cascos homologados y el seguro para pasajeros están incluidos en el precio, y el conductor, que habla inglés, te explica cómo sentarte y qué esperar antes de arrancar."
+  },
+  {
+   "question": "¿Podré entrar en los monumentos?",
+   "answer": "No, el tour es un paseo con paradas para fotos. Las entradas a monumentos y atracciones no están incluidas, así que la mayoría se ven desde fuera."
+  },
+  {
+   "question": "¿Puedo cancelar si cambian los planes?",
+   "answer": "La reserva ofrece cancelación gratuita. Consulta en el correo de confirmación la fecha límite anterior a tu tour para cancelar sin pagar."
+  }
+ ]
+}

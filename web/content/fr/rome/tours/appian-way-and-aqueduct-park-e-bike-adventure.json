@@ -1,0 +1,85 @@
+{
+ "slug": "appian-way-and-aqueduct-park-e-bike-adventure",
+ "title": "À vélo électrique : voie Appienne et parc des Aqueducs",
+ "shortDescription": "Balade guidée à vélo électrique sur la voie Appienne et dans le parc des Aqueducs. Version longue : catacombes et déjeuner ou apéritif.",
+ "description": "Laissez la circulation derrière vous et pédalez jusqu'à la lisière verte du sud de Rome, où une route antique porte encore les visiteurs sur ses pavés d'origine. La voie Appienne fut l'une des premières grandes routes construites par Rome et reçut le titre de reine des voies. Un guide vous y emmène sur un vélo électrique tout en douceur, si bien que les vieilles pierres et les faibles pentes se franchissent sans peine.\n\nL'itinéraire traverse aussi le parc des Aqueducs, un espace de campagne protégé où se rejoignent six anciens canaux d'eau. Le guide y explique comment Rome acheminait l'eau sur de longues distances et pourquoi cette ingénierie était si impressionnante. Parmi les autres arrêts figurent le parc de la Caffarella, le nymphée d'Égérie, la villa des Quintili, le tombeau de Cecilia Metella, le cirque de Maxence et les thermes de Caracalla, avec du temps pour les photos à chaque fois.\n\nDeux durées sont proposées. La version de cinq heures ajoute une visite guidée des catacombes de Saint-Calixte, un vaste ensemble funéraire d'environ trente hectares, et comprend près du parc un déjeuner de plats romains au restaurant pour les départs du matin, ou un apéritif pour ceux de l'après-midi.\n\nLe prix comprend un vélo électrique de qualité, un casque et un support de téléphone. Des sièges enfant jusqu'à 25 kg et un vélo suiveur pour les enfants de six à dix ans sont également fournis, ce qui rend la sortie tout à fait envisageable en famille. La visite commence et se termine à la boutique du prestataire à Rome.",
+ "highlights": [
+  "Le vélo électrique rend la route antique facile à parcourir",
+  "Roulez sur les pavés d'origine de la voie Appienne",
+  "Découvrez le parc où convergent six aqueducs",
+  "Catacombes et repas en option avec la version de cinq heures",
+  "Sièges enfant et vélos suiveurs disponibles"
+ ],
+ "itinerary": [
+  {
+   "title": "Départ à la boutique de vélos",
+   "description": "Récupérez votre vélo électrique, votre casque et le support de téléphone."
+  },
+  {
+   "title": "Porte Saint-Sébastien",
+   "description": "Arrêt photo à l'ancienne porte de la ville, environ 20 minutes."
+  },
+  {
+   "title": "Parc de la Caffarella",
+   "description": "Traversée de la vallée verdoyante pendant environ 50 minutes."
+  },
+  {
+   "title": "Nymphée d'Égérie",
+   "description": "Courte halte d'environ 20 minutes."
+  },
+  {
+   "title": "Parc des Aqueducs",
+   "description": "L'arrêt le plus long, environ une heure parmi les arches."
+  },
+  {
+   "title": "Villa des Quintili",
+   "description": "Visite d'environ 20 minutes."
+  },
+  {
+   "title": "Tombeau de Cecilia Metella",
+   "description": "Arrêt d'environ 25 minutes sur la voie Appienne."
+  },
+  {
+   "title": "Cirque de Maxence",
+   "description": "Environ 25 minutes sur l'ancienne piste de course."
+  },
+  {
+   "title": "Thermes de Caracalla",
+   "description": "Dernier arrêt photo avant le retour."
+  }
+ ],
+ "inclusions": [
+  "Vélo électrique de qualité",
+  "Casque",
+  "Support de téléphone",
+  "Guide",
+  "Sièges enfant jusqu'à 25 kg",
+  "Vélo suiveur pour les enfants de 6 à 10 ans (environ 140 cm)",
+  "Visite des catacombes (version de cinq heures uniquement)",
+  "Déjeuner le matin ou apéritif l'après-midi (version de cinq heures uniquement)"
+ ],
+ "exclusions": [],
+ "meetingPoint": "Boutique Roma Starbike, Rome (adresse dans votre confirmation)",
+ "faqs": [
+  {
+   "question": "Combien de temps dure la visite ?",
+   "answer": "La durée dépend de la version réservée. La version longue de cinq heures ajoute les catacombes et un repas, tandis que la version courte se concentre sur la route et le parc des Aqueducs."
+  },
+  {
+   "question": "Les catacombes sont-elles toujours incluses ?",
+   "answer": "Non, la visite des catacombes de Saint-Calixte fait partie de la version de cinq heures uniquement, avec le déjeuner ou l'apéritif. Choisissez la bonne option lors de la réservation."
+  },
+  {
+   "question": "Les enfants peuvent-ils participer ?",
+   "answer": "Oui, des sièges pour les enfants jusqu'à 25 kg et des vélos suiveurs pour les enfants de six à dix ans, mesurant environ 140 cm, sont fournis avec la visite."
+  },
+  {
+   "question": "Faut-il être un cycliste entraîné ?",
+   "answer": "Pas particulièrement. L'assistance électrique rend le parcours plus reposant, mais vous devez tout de même être à l'aise sur des pavés anciens irréguliers."
+  },
+  {
+   "question": "Puis-je annuler ma réservation ?",
+   "answer": "Oui, l'annulation est gratuite. Vérifiez la date limite dans votre e-mail de confirmation, car une annulation hors délai peut ne pas donner droit à un remboursement."
+  }
+ ]
+}

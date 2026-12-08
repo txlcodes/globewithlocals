@@ -1,0 +1,75 @@
+{
+ "slug": "rome-by-e-bike-at-dusk-with-optional-trattoria-dinner",
+ "title": "Rom per E-Bike in der Dämmerung, optional mit Trattoria-Dinner",
+ "shortDescription": "Geführte Abendtour auf Cannondale-E-Bikes zu Kolosseum, Forum, Pantheon und Trevi-Brunnen, in der längeren Variante mit Abendessen.",
+ "description": "Mit Tretunterstützung werden Roms sieben Hügel viel freundlicher, weshalb das E-Bike eine so entspannte Art ist, die Stadt in der Abendkühle zu erleben. Diese geführte Tour startet an einem Laden nahe dem Kolosseum, wo Sie ein Cannondale-E-Bike, einen Helm, eine Lenkertasche und Wasser sowie eine kurze Einweisung erhalten, bevor es in kleiner Gruppe hinter Ihrem ortskundigen Guide losgeht.\n\nDas erste Highlight ist das Kolosseum bei Sonnenuntergang, gefolgt von einem Abschnitt auf der breiten Straße der Kaiserforen mit Blick über das Forum Romanum. Dann führt die Route in ruhigere Ecken: zum Marcellustheater, ins alte jüdische Ghetto und zur Piazza Farnese. Wenn Sie die vierstündige Variante wählen, kehrt die Gruppe hier in eine Trattoria ein, mit einer gemeinsamen Vorspeisenauswahl und Pizza oder Pasta, eine willkommene Stärkung vor der zweiten Hälfte.\n\nNach dem Essen folgen die großen Sehenswürdigkeiten in rascher Folge: Piazza Navona, Pantheon, Piazza di Pietra und Spanische Treppe, bevor am Trevi-Brunnen der letzte Fotostopp ansteht. Überall pausiert Ihr Guide für kurze Geschichten, und Sie erfahren, wie Bauten aus ganz verschiedenen Epochen Seite an Seite stehen. Achten Sie auf versteckte Details wie die Kirche Sant'Ignazio und die Säulen des Hadrianstempels. Die Rückfahrt führt entlang der Kaiserforen, an der Piazza Venezia und den beleuchteten Ruinen vorbei und endet am Laden.\n\nEs besteht Helmpflicht. Tragen Sie bequeme Kleidung, nehmen Sie für kühlere Abende etwas zum Überziehen mit und sagen Sie dem Team, wenn Sie länger nicht Rad gefahren sind, damit man Ihnen beim Eingewöhnen helfen kann. Die Stopps sind kurz, die meiste Zeit verbringen Sie im Sattel.",
+ "highlights": [
+  "E-Bikes machen die Hügel leicht",
+  "Kolosseum bei Sonnenuntergang",
+  "Versteckte Ecken wie Piazza Farnese und Ghetto",
+  "Optionales Abendessen in der 4-Stunden-Variante",
+  "Vorbei an Trevi-Brunnen, Pantheon, Spanischer Treppe"
+ ],
+ "itinerary": [
+  {
+   "title": "Start am Fahrradladen",
+   "description": "Treffen in der Via Labicana, E-Bike und Helm abholen und kurze Einweisung."
+  },
+  {
+   "title": "Kolosseum und Forumsblick",
+   "description": "Besichtigungsstopps bei Sonnenuntergang am Amphitheater und an der Ruinenstraße."
+  },
+  {
+   "title": "Marcellustheater, Ghetto, Piazza Farnese",
+   "description": "Kurze Stopps in den ruhigeren historischen Vierteln."
+  },
+  {
+   "title": "Piazza Navona und Pantheon",
+   "description": "Pause für Geschichten an zwei Klassikern."
+  },
+  {
+   "title": "Sant'Ignazio und Piazza di Pietra",
+   "description": "Kurze Halte an weniger besuchten Ecken."
+  },
+  {
+   "title": "Spanische Treppe und Trevi-Brunnen",
+   "description": "Abendfotos an den berühmten Wahrzeichen."
+  },
+  {
+   "title": "Piazza Venezia und Foren",
+   "description": "Rückfahrt entlang der beleuchteten Ruinen zum Laden."
+  }
+ ],
+ "inclusions": [
+  "Cannondale-E-Bike",
+  "Helm",
+  "Professioneller Guide",
+  "Italienisches Abendessen in der Trattoria (nur 4-Stunden-Variante)",
+  "Lenkertasche",
+  "Biologisch abbaubare Wasserflasche"
+ ],
+ "exclusions": [],
+ "meetingPoint": "Via Labicana 49, Rom",
+ "faqs": [
+  {
+   "question": "Ist das Abendessen in jeder Variante enthalten?",
+   "answer": "Nein, das Essen in der Trattoria gehört nur zur vierstündigen Option. Wählen Sie diese bei der Buchung, wenn Sie während der Abendtour einen Essensstopp möchten."
+  },
+  {
+   "question": "Muss ich ein erfahrener Radfahrer sein?",
+   "answer": "Sie sollten sicher Rad fahren können, aber der Elektromotor hilft an Steigungen, und das Team gibt vor dem Start eine kurze Einführung."
+  },
+  {
+   "question": "Werden Helme gestellt?",
+   "answer": "Ja, ein Helm wird gestellt und ist für alle vorgeschrieben, dazu gibt es eine Lenkertasche und eine Flasche Wasser für unterwegs."
+  },
+  {
+   "question": "Wo beginnt und endet die Tour?",
+   "answer": "Sie startet und endet am Fahrradladen in der Via Labicana nahe dem Kolosseum, nach der Abendrunde kehren Sie also an den Ausgangspunkt zurück."
+  },
+  {
+   "question": "Was soll ich anziehen?",
+   "answer": "Tragen Sie bequeme Kleidung und geschlossene Schuhe und nehmen Sie eine zusätzliche Schicht mit, denn beim Fahren kann es abends kühler werden, vor allem nach Sonnenuntergang."
+  }
+ ]
+}

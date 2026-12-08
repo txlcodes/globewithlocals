@@ -39,4 +39,17 @@ const VENICE: Record<Lang, Record<string, string>> = {
     hubDesc: 'I tour di Venezia con più recensioni: Palazzo Ducale, Basilica di San Marco, gondole, Murano, Burano ed escursioni, con prezzi aggiornati.' },
 };
 
-export const ui = (l: Lang, city: City = 'florence'): Record<string, string> => (city === 'venice' ? { ...UI[l], ...VENICE[l] } : UI[l]);
+const ROME: Record<Lang, Record<string, string>> = {
+  fr: { hubLink: 'Visites à Rome', hubTitle: 'Meilleures visites à Rome : billets, visites guidées et excursions', hubH1: 'Les meilleures visites à Rome', guides: 'Guides de Rome',
+    hubDesc: 'Les visites de Rome les plus commentées : Colisée, musées du Vatican, chapelle Sixtine, galerie Borghèse et excursions, avec les prix à jour.' },
+  de: { hubLink: 'Touren in Rom', hubTitle: 'Die besten Touren in Rom: Tickets, Führungen und Ausflüge', hubH1: 'Die besten Touren in Rom', guides: 'Rom-Ratgeber',
+    hubDesc: 'Die meistbewerteten Touren in Rom: Kolosseum, Vatikanische Museen, Sixtinische Kapelle, Galleria Borghese und Tagesausflüge, mit aktuellen Preisen.' },
+  es: { hubLink: 'Tours en Roma', hubTitle: 'Los mejores tours en Roma: entradas, visitas guiadas y excursiones', hubH1: 'Los mejores tours en Roma', guides: 'Guías de Roma',
+    hubDesc: 'Los tours de Roma con más opiniones: Coliseo, Museos Vaticanos, Capilla Sixtina, Galería Borghese y excursiones, con precios actualizados.' },
+  it: { hubLink: 'Tour a Roma', hubTitle: 'I migliori tour a Roma: biglietti, visite guidate ed escursioni', hubH1: 'I migliori tour a Roma', guides: 'Guide di Roma',
+    hubDesc: 'I tour di Roma con più recensioni: Colosseo, Musei Vaticani, Cappella Sistina, Galleria Borghese ed escursioni, con prezzi aggiornati.' },
+};
+
+const BY_CITY: Partial<Record<City, Record<Lang, Record<string, string>>>> = { venice: VENICE, rome: ROME };
+
+export const ui = (l: Lang, city: City = 'florence'): Record<string, string> => ({ ...UI[l], ...BY_CITY[city]?.[l] });

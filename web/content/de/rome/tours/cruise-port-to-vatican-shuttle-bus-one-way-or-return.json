@@ -1,0 +1,64 @@
+{
+ "slug": "cruise-port-to-vatican-shuttle-bus-one-way-or-return",
+ "title": "Shuttlebus Kreuzfahrthafen - Vatikan, einfach oder hin und zurück",
+ "shortDescription": "Linienbus zwischen dem Kreuzfahrtterminal Civitavecchia und dem Viertel Prati am Vatikan, mit WLAN, Klimaanlage und Guide an Bord.",
+ "description": "Zwischen Kreuzfahrtschiff und Vatikan kommt man mit einem eigenen Reisebus einfacher als mit Zügen und Taxis. Dieser Service verkehrt zwischen dem Hafen von Civitavecchia und dem römischen Viertel Prati, und je nach Tagesplan können Sie eine einfache Fahrt oder Hin- und Rückfahrt buchen.\n\nZeigen Sie am Abfahrtsort Ihren Voucher vor, ein Mitarbeiter checkt Sie ein und beantwortet Fragen. Der Bus ist klimatisiert, hat USB-Ladeanschlüsse und kostenloses WLAN, und im Gepäckraum ist Platz für Taschen, was hilft, wenn Sie zwischen Schiff und Flughafen oder Hotel unterwegs sind. Ein Guide fährt mit, und wenn Sie nach der Ankunft etwas über die Gegend erfahren möchten, können Sie einen von ihm geführten Rundgang hinzubuchen.\n\nIn Richtung Rom liegt die Haltestelle in Prati, einem ruhigen Wohnviertel mit Cafés und Geschäften. Von dort sind es etwa zehn Gehminuten zum Platz vor dem Petersdom und zum Eingang der Vatikanischen Museen. In der Gegenrichtung bringt Sie der Bus bis zum Hafentor am Largo della Pace, Sie müssen also keine weiteren Verbindungen organisieren, um zu Ihrem Schiff zurückzukommen.\n\nDie Fahrt dauert je Richtung etwa eine Stunde, was bei Rückkehr am selben Tag ein vernünftiges Zeitfenster für Besichtigungen lässt. Planen Sie rund um den Check-in etwas Puffer ein und halten Sie Ihren Voucher auf dem Handy oder ausgedruckt bereit. So überbrücken Sie die Strecke unkompliziert, ohne sich im öffentlichen Nahverkehr zurechtfinden zu müssen, besonders beim ersten Besuch.",
+ "highlights": [
+  "Direkte Verbindung zwischen Hafen und Vatikanviertel",
+  "Klimatisierter Bus mit WLAN und USB-Anschlüssen",
+  "Gepäckraum unter dem Fahrzeug",
+  "Guide an Bord",
+  "Einfache Fahrt oder Hin- und Rückfahrt",
+  "Optional zubuchbarer Rundgang"
+ ],
+ "itinerary": [
+  {
+   "title": "Check-in beim Personal",
+   "description": "Zeigen Sie am Abfahrtsort Ihren Voucher vor, wo ein Mitarbeiter Sie eincheckt und Fragen beantwortet. Halten Sie den Voucher auf dem Handy oder ausgedruckt bereit."
+  },
+  {
+   "title": "Im Bus",
+   "description": "Nehmen Sie im klimatisierten Bus Platz, mit USB-Ladeanschlüssen, kostenlosem WLAN und Gepäckraum. Ein Guide fährt die gesamte Strecke mit."
+  },
+  {
+   "title": "Ankunft in Prati",
+   "description": "Richtung Rom hält der Bus in Prati, einem ruhigen Wohnviertel mit Cafés und Geschäften. Von dort sind es etwa zehn Gehminuten zum Platz vor dem Petersdom."
+  },
+  {
+   "title": "Rückkehr zum Hafen",
+   "description": "Wenn Sie die Rückfahrt gebucht haben, bringt Sie der Bus zum Hafentor am Largo della Pace, ohne weitere Verbindungen bis zu Ihrem Schiff."
+  }
+ ],
+ "inclusions": [
+  "Einfacher Transfer oder Hin- und Rückfahrt, je nach gebuchter Option",
+  "Klimatisierter Reisebus",
+  "WLAN und USB-Laden an Bord",
+  "Platz für Gepäck",
+  "Guide an Bord",
+  "Optionaler Rundgang mit dem Guide aus dem Bus"
+ ],
+ "exclusions": [],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "Wo steige ich in der Nähe des Vatikans aus?",
+   "answer": "Der Bus hält im Viertel Prati, etwa zehn Gehminuten vom Petersdom und den Vatikanischen Museen, sodass Sie nach dem Aussteigen bequem zu Fuß weitergehen können."
+  },
+  {
+   "question": "Wo steige ich bei der Rückfahrt zum Hafen aus?",
+   "answer": "Der Bus bringt Sie zum Hafeneingang am Largo della Pace. Sie müssen also keinen zusätzlichen Transport organisieren, um den Liegebereich Ihres Schiffes zu erreichen."
+  },
+  {
+   "question": "Kann ich Gepäck mitnehmen?",
+   "answer": "Ja, im Gepäckraum des Busses ist Platz. Wertsachen und Dokumente behalten Sie während der Fahrt am besten in einer kleinen Tasche bei sich."
+  },
+  {
+   "question": "Wie lange dauert die Fahrt?",
+   "answer": "Die Fahrt dauert je Richtung ungefähr eine Stunde, der Verkehr kann jedoch schwanken. Planen Sie großzügigen Puffer ein, wenn Sie zu einer bestimmten Zeit wieder an Bord sein müssen."
+  },
+  {
+   "question": "Muss ich meinen Voucher ausdrucken?",
+   "answer": "Das akzeptierte Format entnehmen Sie Ihrer Bestätigungs-E-Mail. Viele zeigen den Voucher am Treffpunkt auf dem Handy, eine offline gespeicherte Kopie ist aber sinnvoll."
+  }
+ ]
+}

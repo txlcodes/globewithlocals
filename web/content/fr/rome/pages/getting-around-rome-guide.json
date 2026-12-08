@@ -1,0 +1,66 @@
+{
+ "slug": "getting-around-rome-guide",
+ "title": "Se déplacer à Rome : métro, bus, taxi et marche",
+ "seoTitle": "Se déplacer à Rome : métro, bus, billets et pass expliqués",
+ "description": "Comment circuler à Rome : les trois lignes de métro, les bus et tramways, les tarifs des billets et pass, les taxis et quand la marche va plus vite.",
+ "intro": [
+  "Le centre de Rome est assez compact pour se parcourir à pied, et vous marcherez sans doute plus que prévu. Pour les liaisons plus longues, vers le Vatican ou la voie Appienne par exemple, le métro, les bus et les taxis prennent le relais."
+ ],
+ "sections": [
+  {
+   "h": "Métro",
+   "p": [
+    "Rome compte trois lignes de métro : A, B (avec la branche B1) et C. La ligne A dessert le secteur du Vatican, la place d'Espagne et Termini, et la ligne B le Colisée. Le métro est rapide mais couvre peu le centre historique, le sous-sol antique ayant rendu le percement difficile."
+   ]
+  },
+  {
+   "h": "Billets et pass",
+   "p": [
+    "Le billet simple (BIT) coûte 1,50 euro et reste valable 100 minutes, avec bus et tramways illimités et une entrée dans le métro ; une hausse étant prévue, vérifiez sur la borne ou l'application ATAC. Le pass 24 heures coûte 8,50 euros, le 48 heures 15, le 72 heures 22 et le pass 7 jours 29, selon l'opérateur des transports. Le paiement sans contact aux portiques fonctionne dans le métro, et le montant est plafonné au prix du pass journalier si vous validez souvent dans la journée.",
+    "Le billet de transport de 72 heures n'est pas une carte touristique. Les cartes touristiques regroupent des entrées de musées : calculez si vous en utiliserez assez avant d'en acheter une."
+   ]
+  },
+  {
+   "h": "Bus et tramways",
+   "p": [
+    "Les bus desservent des lieux que le métro n'atteint pas, mais peuvent être lents et bondés. Celui qui relie Termini à Saint-Pierre est prisé des pickpockets : gardez votre sac devant vous."
+   ]
+  },
+  {
+   "h": "Taxis",
+   "p": [
+    "Prenez des taxis blancs officiels à une station ou réservés par téléphone ou application. Ne hélez pas de taxi dans la rue, et convenez du tarif des trajets aéroport avant de partir."
+   ]
+  },
+  {
+   "h": "À pied",
+   "p": [
+    "Entre le Panthéon, la place Navone, la fontaine de Trevi et la place d'Espagne, la marche est plus rapide que n'importe quel transport. Portez des chaussures confortables : pavés et collines mettent les pieds à rude épreuve."
+   ]
+  }
+ ],
+ "choose": [
+  "Marchez dans le centre historique et prenez le métro pour les liaisons plus longues.",
+  "N'achetez un pass journalier que si vous prévoyez plusieurs trajets.",
+  "N'utilisez que des taxis officiels, à une station ou via une application.",
+  "Gardez votre sac fermé et devant vous dans les bus et sur la ligne A du métro."
+ ],
+ "faqs": [
+  {
+   "q": "Combien coûte un ticket de métro à Rome ?",
+   "a": "Le billet simple BIT coûte 1,50 euro et vaut 100 minutes, mais vérifiez un éventuel changement de tarif. Les pass d'un ou plusieurs jours coûtent plus cher."
+  },
+  {
+   "q": "Le métro de Rome est-il pratique pour visiter ?",
+   "a": "Il aide pour le Vatican, Termini et le Colisée, mais ignore l'essentiel du centre historique, qui se découvre mieux à pied."
+  },
+  {
+   "q": "Peut-on payer par carte sans contact dans le métro ?",
+   "a": "Oui, le paiement sans contact fonctionne aux portiques. Consultez les règles en vigueur sur le site de l'opérateur."
+  },
+  {
+   "q": "Les taxis de Rome sont-ils sûrs ?",
+   "a": "Les taxis blancs officiels, oui. Passez par une station ou une application et évitez les chauffeurs non officiels."
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "shared-coach-between-fiumicino-airport-and-the-vatican-area",
+ "title": "Pullman condiviso tra l'aeroporto di Fiumicino e la zona del Vaticano",
+ "shortDescription": "Pullman giornaliero tra Fiumicino e una fermata vicino al Vaticano, circa 50 minuti a tratta, con spazio bagagli e Wi-Fi. Solo andata o andata e ritorno.",
+ "description": "È un servizio di pullman di linea che collega l'aeroporto di Fiumicino con un punto di salita e discesa vicino al Vaticano. È attivo tutti i giorni dell'anno, quindi va bene per voli di primo mattino, arrivi in tarda serata e tutto quello che sta nel mezzo. In fase di prenotazione puoi scegliere la corsa singola o l'andata e ritorno; il viaggio dura circa cinquanta minuti, anche se il traffico di Roma può allungarlo.\n\nAll'arrivo in aeroporto, raggiungi l'area dei pullman fuori dal Terminal 3, dove il servizio parte dallo stallo 16. Il personale controlla il voucher e ti indica il veicolo giusto. Il pullman va poi direttamente verso la zona del Vaticano e ti lascia in Via Crescenzio, a pochi passi da hotel e appartamenti del quartiere.\n\nPer tornare in aeroporto, il punto di partenza è in Via Crescenzio, vicino a Piazza Cavour. Lì ti aspetta un addetto che controlla il voucher e ti mostra dove salire. Il pullman termina la corsa davanti agli arrivi del Terminal 3, da dove si raggiungono facilmente a piedi i gate di partenza.\n\nGli orari prevedono molte partenze durante la giornata. Le corse verso l'aeroporto iniziano prima delle quattro del mattino e proseguono fino a sera, con salite nella zona di Termini, al Vaticano e nel quartiere Aurelio. Le corse dall'aeroporto vanno dal primo mattino fino a dopo mezzanotte. Poiché il traffico a Roma è imprevedibile, parti con largo anticipo rispetto al volo e prenota il ritorno per tempo. È previsto lo spazio per i bagagli e a bordo c'è il Wi-Fi, che aiuta a passare il tempo nel traffico. Controlla l'orario allegato alla conferma, perché le partenze possono essere aggiornate durante l'anno, e tieni il voucher pronto sul telefono o stampato. Se alloggi in hotel, chiedi alla reception quanto ci vuole a piedi fino alla fermata di Via Crescenzio, così parti in tempo. Chi ha valigie pesanti tenga presente che il tragitto dalla fermata ad alcuni alloggi include marciapiedi acciottolati. Per le famiglie il servizio è semplice, perché non c'è da trattare sulla tariffa e il prezzo fisso aiuta a gestire il budget. Se hai un volo di primo mattino, valuta una delle prime corse della giornata anziché una successiva, perché una coincidenza persa è molto più difficile da rimediare di una lunga attesa al terminal.",
+ "highlights": [
+  "Servizio giornaliero tutto l'anno",
+  "Stallo 16 fuori dal Terminal 3 in aeroporto",
+  "Arrivo vicino al Vaticano, in Via Crescenzio",
+  "Partenza per il ritorno vicino a Piazza Cavour",
+  "Bagaglio compreso e Wi-Fi a bordo",
+  "Tariffe di sola andata o andata e ritorno"
+ ],
+ "itinerary": [
+  {
+   "title": "Raggiungi lo stallo",
+   "description": "In aeroporto, vai all'area dei pullman fuori dal Terminal 3 e cerca lo stallo 16, da cui parte il servizio. Il personale controlla il voucher e ti indica il veicolo giusto."
+  },
+  {
+   "title": "In viaggio verso il Vaticano",
+   "description": "Accomodati con i tuoi bagagli e usa il Wi-Fi a bordo mentre il pullman va direttamente verso la zona del Vaticano. Il viaggio dura circa cinquanta minuti, ma il traffico può allungarlo."
+  },
+  {
+   "title": "Discesa in Via Crescenzio",
+   "description": "Il pullman ti lascia in Via Crescenzio, a pochi passi da hotel e appartamenti del quartiere. Tieni presente che alcuni tragitti verso gli alloggi includono marciapiedi acciottolati."
+  },
+  {
+   "title": "Salita per il ritorno",
+   "description": "Per il ritorno, raggiungi Via Crescenzio vicino a Piazza Cavour, dove un addetto controlla il voucher e ti mostra dove salire."
+  },
+  {
+   "title": "Arrivo al Terminal 3",
+   "description": "Il pullman termina la corsa davanti agli arrivi del Terminal 3, da dove si raggiungono facilmente a piedi i gate di partenza. Parti con largo anticipo rispetto al volo."
+  }
+ ],
+ "inclusions": [
+  "Viaggio in pullman di sola andata o andata e ritorno, secondo l'opzione scelta",
+  "Bagaglio compreso",
+  "Wi-Fi a bordo"
+ ],
+ "exclusions": [],
+ "meetingPoint": "Area pullman dell'aeroporto di Fiumicino fuori dal Terminal 3, stallo 16. Per il ritorno, Via Crescenzio vicino a Piazza Cavour.",
+ "faqs": [
+  {
+   "question": "Dove trovo il pullman all'aeroporto di Fiumicino?",
+   "answer": "Esci dal Terminal 3, vai all'area dei pullman e cerca lo stallo 16, dove il personale controlla il voucher e ti indirizza al veicolo giusto per Roma."
+  },
+  {
+   "question": "Da dove parte il pullman per tornare in aeroporto?",
+   "answer": "Il ritorno parte da Via Crescenzio, vicino a Piazza Cavour, dove un addetto ti accoglie, controlla il voucher e ti mostra dove salire."
+  },
+  {
+   "question": "Quanto dura il viaggio?",
+   "answer": "Di solito il tragitto dura circa cinquanta minuti, ma il traffico di Roma può allungarlo, quindi tieniti un margine quando devi prendere un volo."
+  },
+  {
+   "question": "Il pullman è attivo tutti i giorni?",
+   "answer": "Sì, il servizio funziona tutti i giorni dell'anno con molte partenze dal primo mattino a tarda sera, ma conviene controllare nella conferma l'orario aggiornato."
+  },
+  {
+   "question": "Cosa comprende il biglietto?",
+   "answer": "La tariffa copre la corsa singola o l'andata e ritorno, secondo l'opzione scelta, insieme al bagaglio compreso e al Wi-Fi sul pullman durante il viaggio."
+  }
+ ]
+}

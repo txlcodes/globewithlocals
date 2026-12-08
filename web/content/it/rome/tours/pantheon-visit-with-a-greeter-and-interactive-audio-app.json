@@ -1,0 +1,57 @@
+{
+ "slug": "pantheon-visit-with-a-greeter-and-interactive-audio-app",
+ "title": "Pantheon con accoglienza all'ingresso e app audio interattiva",
+ "shortDescription": "Ingresso al Pantheon con un addetto locale che ti aiuta all'entrata e un'app audio interattiva multilingue per un'ora in autonomia.",
+ "description": "Questa opzione è una via di mezzo tra il semplice biglietto e la visita guidata completa. Un cordiale addetto locale ti accoglie vicino al Pantheon, ti aiuta a entrare e ti dà qualche consiglio per sfruttare al meglio il tempo. Poi entri da solo ed esplori al tuo ritmo con un'app audio interattiva sul telefono.\n\nIl Pantheon è uno degli edifici dell'antica Roma meglio conservati ed è in uso da circa duemila anni. All'interno alza lo sguardo verso l'immensa cupola e l'Oculus, l'apertura circolare alla sommità, e ammira le enormi colonne del pronao e gli interni in marmo. L'app ti parla di architettura, imperatori, artisti e storie legate al luogo, in diverse lingue, e puoi ascoltare le parti che ti interessano di più.\n\nIl punto d'incontro è in Piazza Capranica, a pochi passi dal monumento. La visita dura di solito circa un'ora, sufficiente per ascoltare il commento principale e girare con calma. È adatta a chi vuole un po' più di aiuto rispetto a un biglietto base, ma non desidera seguire una guida per un lungo tour.\n\nPorta le tue cuffie e assicurati che il telefono abbia una connessione dati o il contenuto già scaricato, perché non vengono forniti né cuffie né dispositivi audio. All'interno non c'è una guida dal vivo. Vestiti in modo rispettoso, dato che il Pantheon è una chiesa aperta al culto, e controlla gli orari di apertura nella conferma.",
+ "highlights": [
+  "Un addetto locale ti aiuta all'ingresso",
+  "App audio interattiva in diverse lingue",
+  "Cupola, Oculus e antiche colonne",
+  "Visita in autonomia al tuo ritmo",
+  "Punto d'incontro in Piazza Capranica"
+ ],
+ "itinerary": [
+  {
+   "title": "Punto d'incontro",
+   "description": "Incontra l'addetto in Piazza Capranica."
+  },
+  {
+   "title": "Pantheon",
+   "description": "Circa un'ora di visita con l'app audio."
+  }
+ ],
+ "inclusions": [
+  "Biglietto d'ingresso al Pantheon",
+  "Accesso all'app interattiva",
+  "Audioguida in diverse lingue",
+  "Assistenza al punto d'incontro"
+ ],
+ "exclusions": [
+  "Guida dal vivo",
+  "Cuffie",
+  "Dispositivo audio e connessione a internet"
+ ],
+ "meetingPoint": "Piazza Capranica, Roma, a pochi passi dal Pantheon.",
+ "faqs": [
+  {
+   "question": "C'è una guida dal vivo?",
+   "answer": "No, esplori in autonomia con l'app audio interattiva, ma prima un addetto ti accoglie per aiutarti con l'ingresso e spiegarti come funziona la visita."
+  },
+  {
+   "question": "Cosa devo portare?",
+   "answer": "Porta uno smartphone, una connessione dati o il contenuto scaricato in anticipo e le tue cuffie, perché l'esperienza non fornisce cuffie né dispositivi audio."
+  },
+  {
+   "question": "Dove incontro l'addetto?",
+   "answer": "Il punto d'incontro è Piazza Capranica, a pochi passi dal Pantheon; l'addetto ti aiuta con l'ingresso e con la configurazione dell'app audio."
+  },
+  {
+   "question": "Quanto dura la visita?",
+   "answer": "Calcola circa un'ora, il tempo per seguire il commento principale, ammirare la cupola e girare all'interno con calma."
+  },
+  {
+   "question": "Quali lingue supporta l'app?",
+   "answer": "L'esperienza audio è disponibile in più lingue e dovresti poter scegliere la tua nell'app; per l'elenco completo controlla la conferma."
+  }
+ ]
+}

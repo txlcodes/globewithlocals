@@ -1,0 +1,33 @@
+{
+ "slug": "best-appian-way-and-ostia-antica-tours",
+ "title": "Voie Appienne et Ostia Antica : les meilleures visites",
+ "seoTitle": "Visites de la voie Appienne, des catacombes et d'Ostia Antica",
+ "description": "Visites de la voie Appienne, des aqueducs et d'Ostia Antica, l'ancien port de Rome, avec des conseils sur les horaires et le transport.",
+ "intro": [
+  "Au sud de la ville, la voie Appienne est l'une des plus anciennes routes romaines, bordée de tombeaux et de catacombes. À l'ouest, près de la côte, se trouve Ostia Antica, l'ancien port."
+ ],
+ "sections": [
+  {
+   "h": "La voie Appienne",
+   "p": [
+    "La route est pavée, paisible et se découvre au mieux à vélo ou avec un guide. Les jours calmes, on se croirait loin de la ville."
+   ]
+  },
+  {
+   "h": "Ostia Antica",
+   "p": [
+    "Une ville romaine bien conservée, avec boutiques, thermes et théâtre. Moins fréquentée que le Forum, elle est à une demi-heure environ du centre de Rome en train."
+   ]
+  }
+ ],
+ "choose": [
+  "Vérifiez si le transport est inclus.",
+  "Protégez-vous du soleil."
+ ],
+ "faqs": [
+  {
+   "q": "Ostia Antica vaut-elle le déplacement ?",
+   "a": "Oui, surtout pour ceux qui aiment les ruines sans la grande foule."
+  }
+ ]
+}

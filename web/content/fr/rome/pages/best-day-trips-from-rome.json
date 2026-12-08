@@ -1,0 +1,45 @@
+{
+ "slug": "best-day-trips-from-rome",
+ "title": "Les meilleures excursions d'une journée depuis Rome",
+ "seoTitle": "Excursions depuis Rome : Pompéi, Tivoli, Orvieto, Florence et plus",
+ "description": "Les meilleures excursions depuis Rome : Pompéi, Tivoli, Orvieto, Florence, la Toscane et la côte amalfitaine, avec les temps de trajet.",
+ "intro": [
+  "Rome se trouve au cœur de l'Italie, et le réseau ferroviaire et routier rend réaliste une longue liste d'excursions. L'essentiel est d'adapter la distance au temps dont vous disposez.",
+  "Les destinations proches comme Tivoli et Ostia Antica demandent environ une heure de trajet dans chaque sens. Pompéi, Florence et Orvieto occupent la journée entière."
+ ],
+ "sections": [
+  {
+   "h": "Près de Rome : Tivoli et Ostia Antica",
+   "p": [
+    "Tivoli, à l'est de Rome, abrite la villa d'Este et ses fontaines ainsi que la villa d'Hadrien. Ostia Antica est l'ancien port de Rome, bien conservé et plus calme que le Forum."
+   ]
+  },
+  {
+   "h": "Journées complètes : Pompéi, Florence, Orvieto",
+   "p": [
+    "Pompéi et la baie de Naples sont à environ deux heures et demie par la route. Florence est une longue journée en train rapide. Orvieto, en Ombrie, est une ville perchée à la cathédrale célèbre, et l'échappée d'une journée la plus facile."
+   ]
+  },
+  {
+   "h": "Excursion guidée ou par vos propres moyens",
+   "p": [
+    "Les excursions guidées gèrent billets et transferts, un atout à Pompéi et pour les itinéraires combinés. Voyager seul en train revient à moindre coût mais demande plus de préparation."
+   ]
+  }
+ ],
+ "choose": [
+  "Comparez le temps de trajet total avec le temps de visite.",
+  "Vérifiez si les billets d'entrée et le déjeuner sont inclus.",
+  "Confirmez le point de départ à Rome."
+ ],
+ "faqs": [
+  {
+   "q": "Quelle est la meilleure excursion depuis Rome ?",
+   "a": "Orvieto et Tivoli sont les plus faciles. Pompéi est la plus célèbre, mais la journée est longue."
+  },
+  {
+   "q": "Peut-on réellement visiter Florence en une journée depuis Rome ?",
+   "a": "C'est faisable en train rapide, mais la journée est longue. Passer une nuit sur place est plus confortable."
+  }
+ ]
+}

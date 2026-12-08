@@ -1,0 +1,85 @@
+{
+ "slug": "tastes-of-trastevere-a-walking-food-tour",
+ "title": "Sabores de Trastevere: ruta gastronómica a pie",
+ "shortDescription": "Paseo de 2,5 horas por Trastevere con paradas en tiendas y hornos familiares: bocados locales, vino o cerveza y helado para terminar.",
+ "description": "Trastevere, en la orilla oeste del Tíber, todavía parece un viejo pueblo, y recorrerlo comiendo con un guía local es una forma muy agradable de conocerlo. Este paseo dura unas dos horas y media y se basa en pequeñas degustaciones en lugar de una comida sentados, así que puedes probar muchas cosas sin acabar empachado.\n\nEl grupo se reúne en la Isla Tiberina, la única isla habitada del río de Roma. Desde allí cruzas a las callejuelas medievales del barrio y haces la primera parada turística en una pequeña iglesia antes de pasar a la comida. Por el camino visitas negocios familiares de toda la vida: una charcutería donde se sirven embutido y queso con una copa de vino, un antiguo horno con pastas dulces y un local de supplì, las croquetas de arroz fritas que los romanos toman como tentempié.\n\nOtra parada ofrece porciones de pizza con una cerveza fría, y antes del final aparecen algunas especialidades locales más. Hay opciones vegetarianas en todas las paradas. Entre degustaciones, tu guía te muestra Santa Maria in Trastevere, la gran basílica del barrio con sus mosaicos dorados, y después te lleva a Piazza Trilussa, que debe su nombre a un poeta romano. Cerca de Ponte Sisto se ve claramente la cúpula de San Pedro, así que ten la cámara a mano.\n\nEl recorrido termina con helado artesano. Ven con hambre, lleva calzado cómodo para los adoquines y avisa al equipo de cualquier alergia al reservar para que puedan tenerla en cuenta.",
+ "highlights": [
+  "Encuentro en la Isla Tiberina y paseo por callejuelas medievales",
+  "Embutidos y queso con vino en una charcutería local",
+  "Prueba un supplì frito a mano y dulces de horno",
+  "Pizza acompañada de cerveza",
+  "Contempla los mosaicos del exterior de Santa Maria in Trastevere",
+  "Final con helado artesano cerca de Ponte Sisto"
+ ],
+ "itinerary": [
+  {
+   "title": "Salida en la Isla Tiberina",
+   "description": "Reuníos delante de la basílica de la isla."
+  },
+  {
+   "title": "Pequeña iglesia",
+   "description": "Breve parada turística de unos cinco minutos."
+  },
+  {
+   "title": "Horno del barrio",
+   "description": "Unos 20 minutos de degustaciones locales."
+  },
+  {
+   "title": "Parada sorpresa",
+   "description": "Unos 15 minutos para otro bocado regional."
+  },
+  {
+   "title": "Santa Maria in Trastevere",
+   "description": "Diez minutos para admirar la basílica."
+  },
+  {
+   "title": "Local de comida",
+   "description": "Unos 20 minutos de degustación."
+  },
+  {
+   "title": "Piazza Trilussa",
+   "description": "Breve paseo y momento para fotos."
+  },
+  {
+   "title": "Parada dulce",
+   "description": "Quince minutos con dulces y helado."
+  },
+  {
+   "title": "Ponte Sisto",
+   "description": "Vistas antes de terminar muy cerca."
+  }
+ ],
+ "inclusions": [
+  "Paseo guiado de 2,5 horas",
+  "Varias degustaciones de comida local",
+  "Catas de vino y cerveza",
+  "Guía local oficial"
+ ],
+ "exclusions": [
+  "Propinas",
+  "Bebidas extra"
+ ],
+ "meetingPoint": "Delante de la basílica de la Isla Tiberina (Isola Tiberina)",
+ "faqs": [
+  {
+   "question": "¿Cuánto dura la ruta gastronómica?",
+   "answer": "El paseo dura unas dos horas y media, con todas las paradas de degustación y los cortos trayectos entre ellas por las calles de Trastevere."
+  },
+  {
+   "question": "¿Dónde empieza y termina?",
+   "answer": "Te reúnes con el guía en la Isla Tiberina, junto a la basílica, y el paseo termina muy cerca, junto a Ponte Sisto, como figura en los datos de tu reserva."
+  },
+  {
+   "question": "¿Hay opciones vegetarianas?",
+   "answer": "Sí, en cada parada hay alternativas vegetarianas. Indica cualquier alergia o necesidad alimentaria al reservar para que el guía y las tiendas puedan prepararse."
+  },
+  {
+   "question": "¿Es suficiente comida para una comida completa?",
+   "answer": "Las degustaciones son generosas y muchos participantes quedan llenos, aunque se trata de raciones pequeñas y no de una cena sentados. Ven con hambre."
+  },
+  {
+   "question": "¿Qué debo llevar?",
+   "answer": "Basta con calzado cómodo para los adoquines, una cámara y algo de efectivo para bebidas extra o propinas. Vístete según el tiempo, ya que casi todo el paseo es al aire libre."
+  }
+ ]
+}

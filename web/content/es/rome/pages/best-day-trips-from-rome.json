@@ -1,0 +1,45 @@
+{
+ "slug": "best-day-trips-from-rome",
+ "title": "Las mejores excursiones de un día desde Roma",
+ "seoTitle": "Excursiones desde Roma: Pompeya, Tívoli, Orvieto, Florencia y más",
+ "description": "Las mejores excursiones desde Roma: Pompeya, Tívoli, Orvieto, Florencia, Toscana y la Costa Amalfitana, con tiempos de viaje y cómo elegir.",
+ "intro": [
+  "Roma está en el centro de Italia, y la red de trenes y carreteras hace posible una larga lista de excursiones de un día. La clave es ajustar la distancia al tiempo que tienes.",
+  "Las más cercanas, como Tívoli y Ostia Antica, quedan a una hora aproximadamente por trayecto. Pompeya, Florencia y Orvieto requieren el día entero."
+ ],
+ "sections": [
+  {
+   "h": "Cerca de Roma: Tívoli y Ostia Antica",
+   "p": [
+    "Tívoli, al este de Roma, tiene Villa de Este con sus fuentes y Villa Adriana. Ostia Antica es el antiguo puerto de Roma, bien conservado y más tranquilo que el Foro."
+   ]
+  },
+  {
+   "h": "Días completos: Pompeya, Florencia, Orvieto",
+   "p": [
+    "Pompeya y el golfo de Nápoles están a unas dos horas y media por carretera. Florencia es una excursión larga en tren de alta velocidad. Orvieto, en Umbría, es una ciudad sobre una colina con una famosa catedral, y la escapada de día completo más fácil."
+   ]
+  },
+  {
+   "h": "Excursión guiada o por libre",
+   "p": [
+    "Las excursiones guiadas se ocupan de entradas y traslados, algo importante en Pompeya y en los itinerarios combinados. Viajar en tren por tu cuenta sale más económico, pero exige más planificación."
+   ]
+  }
+ ],
+ "choose": [
+  "Compara el tiempo total de viaje con el tiempo de visita.",
+  "Comprueba si incluye entradas y comida.",
+  "Confirma el punto de recogida en Roma."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuál es la mejor excursión desde Roma?",
+   "a": "Orvieto y Tívoli son las más fáciles. Pompeya es la más famosa, pero supone un día largo."
+  },
+  {
+   "q": "¿Es realista ir a Florencia en el día desde Roma?",
+   "a": "Se puede en tren de alta velocidad, pero es un día largo. Es más cómodo pasar la noche allí."
+  }
+ ]
+}

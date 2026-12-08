@@ -1,0 +1,66 @@
+{
+ "slug": "pantheon-entry-with-audio-guide-and-host-support",
+ "title": "Entrada al Panteón con audioguía y ayuda de un anfitrión",
+ "shortDescription": "Entra en el Panteón con entrada reservada, un anfitrión local que te ayuda y una audioguía digital para verlo a tu ritmo.",
+ "description": "El Panteón es uno de los edificios mejor conservados de la antigua Roma, y esta entrada te ofrece una forma sencilla de visitarlo. Un anfitrión local te recibe fuera, te ayuda con los trámites de acceso y después te deja explorar por tu cuenta, con una audioguía digital en el móvil que explica lo que ves.\n\nEl audio relata cómo el edificio nació como templo romano y se convirtió con los siglos en un monumento célebre. Aborda el diseño de la estructura, la función que cumplía y las razones por las que ha perdurado tanto. Puedes pausar, repetir o saltar partes cuando quieras, y hay una versión escrita de la guía en tu idioma si prefieres leer.\n\nDentro, levanta la vista hacia la enorme cúpula y la abertura circular de su centro, el óculo, que deja caer la luz sobre el suelo de mármol. Tómate tiempo para observar las enormes columnas de la fachada, las equilibradas proporciones de la rotonda y las tumbas y capillas que rodean los muros. La guía te ayuda a fijarte en detalles que es fácil pasar por alto en una visita rápida.\n\nCalcula unos cuarenta y cinco minutos dentro y dedica el resto de la hora al obelisco cercano de la plaza exterior, un agradable lugar para hacer fotos y descansar. La experiencia es adecuada tanto para quien viene por primera vez como para quien repite y busca una visita cómoda y flexible. Ten en cuenta que es una visita libre sin guía en persona y que no garantiza acceso prioritario. No incluye transporte, comida, bebidas, conexión a internet ni gastos personales, así que organízalo por tu cuenta antes de ir.",
+ "highlights": [
+  "Entrada reservada al Panteón",
+  "Un anfitrión local te ayuda en la entrada",
+  "Audioguía digital en tu idioma",
+  "Explora la cúpula y el óculo a tu ritmo",
+  "Tiempo para ver el obelisco de la plaza"
+ ],
+ "itinerary": [
+  {
+   "title": "Encuentro con el anfitrión",
+   "description": "Busca a tu anfitrión en la placita junto al Panteón para que te ayude a entrar."
+  },
+  {
+   "title": "Visita libre al Panteón",
+   "description": "Recorre el interior con tu audioguía durante unos cuarenta y cinco minutos."
+  },
+  {
+   "title": "El obelisco de la plaza",
+   "description": "Aprovecha el tiempo restante para ver el obelisco egipcio del exterior y hacer fotos."
+  }
+ ],
+ "inclusions": [
+  "Entrada reservada al Panteón",
+  "Bienvenida y ayuda de un anfitrión local",
+  "Audioguía digital con versión escrita en tu idioma",
+  "Asistencia digital las 24 horas durante tu visita"
+ ],
+ "exclusions": [
+  "Acceso por la fila prioritaria",
+  "Guía en persona",
+  "Recogida y regreso al hotel",
+  "Comida y bebidas",
+  "Gastos personales",
+  "Internet o datos móviles",
+  "Gastos de teléfono",
+  "Transporte de ida y vuelta al monumento"
+ ],
+ "meetingPoint": "Piazza della Minerva, Roma",
+ "faqs": [
+  {
+   "question": "¿Es una visita con guía en persona?",
+   "answer": "No, es una visita libre. Un anfitrión te ayuda al principio y después usas una audioguía digital en tu propio móvil para conocer el edificio."
+  },
+  {
+   "question": "¿La entrada permite saltarse la cola?",
+   "answer": "El acceso prioritario no está incluido, así que puede que tengas que esperar en momentos de mucha afluencia. Ir a primera hora o a media tarde suele ayudar a reducir la espera."
+  },
+  {
+   "question": "¿Cuánto tiempo debo reservar para la visita?",
+   "answer": "La experiencia dura alrededor de una hora, con unos cuarenta y cinco minutos dentro del edificio y algo más fuera para ver el obelisco y disfrutar de la plaza."
+  },
+  {
+   "question": "¿Necesito internet para la audioguía?",
+   "answer": "La conexión a internet y los datos móviles no están incluidos, así que descarga la audioguía antes de llegar si puedes, y lleva auriculares y el móvil cargado."
+  },
+  {
+   "question": "¿Dónde me encuentro con el anfitrión?",
+   "answer": "En la Piazza della Minerva, junto al Panteón. El correo de confirmación da las instrucciones exactas, así que léelo antes y llega unos minutos antes de la hora."
+  }
+ ]
+}

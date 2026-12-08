@@ -1,0 +1,34 @@
+{
+ "slug": "best-walking-tours-rome",
+ "title": "I migliori tour a piedi di Roma",
+ "seoTitle": "Migliori tour a piedi a Roma: Roma antica, centro e quartieri",
+ "description": "Tour a piedi a Roma: il centro storico, i siti antichi e i quartieri, con consigli su ritmo, scarpe e dimensione del gruppo.",
+ "intro": [
+  "Il centro di Roma è raccolto e si vede al meglio a piedi. Un tour a piedi collega le attrazioni in un racconto facile da seguire.",
+  "Le passeggiate vanno dalle due ore tra i luoghi simbolo ai percorsi di un'intera giornata."
+ ],
+ "sections": [
+  {
+   "h": "I percorsi tipici",
+   "p": [
+    "Le passeggiate più richieste uniscono Piazza Navona, Pantheon, Fontana di Trevi e Piazza di Spagna, oppure attraversano il cuore antico dal Colosseo al Foro."
+   ]
+  },
+  {
+   "h": "Consigli pratici",
+   "p": [
+    "Indossa scarpe comode per i sampietrini. In estate porta acqua e protezione solare."
+   ]
+  }
+ ],
+ "choose": [
+  "Confronta durata e distanza.",
+  "Preferisci gruppi piccoli per sentire meglio."
+ ],
+ "faqs": [
+  {
+   "q": "Quanto si cammina nei tour a piedi?",
+   "a": "La maggior parte copre dai tre ai sei chilometri a passo rilassato."
+  }
+ ]
+}

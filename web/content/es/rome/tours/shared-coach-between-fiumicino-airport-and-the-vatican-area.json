@@ -1,0 +1,65 @@
+{
+ "slug": "shared-coach-between-fiumicino-airport-and-the-vatican-area",
+ "title": "Autobús compartido entre el aeropuerto de Fiumicino y el Vaticano",
+ "shortDescription": "Autobús diario entre el principal aeropuerto de Roma y una parada junto al Vaticano, unos 50 minutos, con maletero y wifi. Billete de ida o ida y vuelta.",
+ "description": "Se trata de un servicio regular de autobús que conecta el aeropuerto de Fiumicino con un punto de recogida y llegada cercano al Vaticano. Funciona todos los días del año, así que sirve para vuelos tempranos, llegadas nocturnas y todo lo que haya en medio. Al reservar puedes elegir billete sencillo o de ida y vuelta, y el viaje dura unos cincuenta minutos, aunque el tráfico de Roma puede alargarlo.\n\nAl llegar al aeropuerto, ve a la zona de autobuses en el exterior de la Terminal 3, donde el servicio sale de la dársena 16. Hay personal para comprobar tu bono e indicarte el vehículo correcto. El autobús va directo hacia el barrio del Vaticano y te deja en Via Crescenzio, a un corto paseo de los hoteles y apartamentos de la zona.\n\nPara volver al aeropuerto, el punto de salida está en Via Crescenzio, cerca de Piazza Cavour. Allí te esperará un empleado, que revisará tu bono y te indicará dónde subir. El autobús termina frente a la sala de llegadas de la Terminal 3, desde donde se llega caminando fácilmente a las puertas de salida.\n\nEl horario tiene muchas salidas a lo largo del día. Los servicios hacia el aeropuerto empiezan antes de las cuatro de la madrugada y continúan hasta la noche, con recogidas en la zona de Termini, el Vaticano y el barrio Aurelio. Los servicios desde el aeropuerto circulan desde primera hora de la mañana hasta pasada la medianoche. Como el estado del tráfico en Roma es impredecible, deja un buen margen antes de un vuelo y reserva la vuelta con antelación. Hay espacio para el equipaje y los vehículos tienen wifi a bordo, que ayuda a pasar el rato en los atascos. Revisa el horario que acompaña a tu confirmación, porque las horas de salida pueden actualizarse durante el año, y ten el bono preparado en el móvil o impreso. Si te alojas en un hotel, pregunta en recepción cuánto se tarda a pie hasta la parada de Via Crescenzio para salir a tiempo. Quienes viajen con maletas pesadas deben saber que el camino desde la parada hasta algunos alojamientos tiene aceras adoquinadas. A las familias les resultará un servicio sencillo, ya que no hay que negociar tarifas, y el precio fijo facilita el presupuesto. Si tu vuelo es temprano, plantéate coger una de las primeras salidas de la mañana en lugar de un autobús posterior, porque perder un vuelo es mucho más difícil de arreglar que una larga espera en la terminal.",
+ "highlights": [
+  "Servicio diario durante todo el año",
+  "Dársena 16 en el exterior de la Terminal 3 del aeropuerto",
+  "Llegada junto al Vaticano, en Via Crescenzio",
+  "Recogida de vuelta cerca de Piazza Cavour",
+  "Equipaje permitido y wifi a bordo",
+  "Billetes de ida o de ida y vuelta"
+ ],
+ "itinerary": [
+  {
+   "title": "Ve a la dársena",
+   "description": "En el aeropuerto, ve a la zona de autobuses fuera de la Terminal 3 y busca la dársena 16, de donde sale el servicio. El personal comprueba tu bono y te indica el vehículo."
+  },
+  {
+   "title": "Rumbo al Vaticano",
+   "description": "Acomódate con tu equipaje y usa el wifi mientras el autobús va directo al barrio del Vaticano. El viaje dura unos cincuenta minutos, aunque el tráfico puede alargarlo."
+  },
+  {
+   "title": "Bájate en Via Crescenzio",
+   "description": "El autobús te deja en Via Crescenzio, a un corto paseo de los hoteles y apartamentos de la zona. Ten en cuenta que algunos trayectos a los alojamientos tienen aceras adoquinadas."
+  },
+  {
+   "title": "Súbete para la vuelta",
+   "description": "Para regresar, ve a Via Crescenzio, cerca de Piazza Cavour, donde un empleado revisa tu bono y te indica dónde subir."
+  },
+  {
+   "title": "Llegada a la Terminal 3",
+   "description": "El autobús termina frente a la sala de llegadas de la Terminal 3, desde donde se llega fácilmente a pie a las puertas de salida. Deja un buen margen antes de tu vuelo."
+  }
+ ],
+ "inclusions": [
+  "Viaje en autobús de ida o de ida y vuelta, según la opción elegida",
+  "Equipaje permitido",
+  "Wifi a bordo"
+ ],
+ "exclusions": [],
+ "meetingPoint": "Zona de autobuses del aeropuerto de Fiumicino, fuera de la Terminal 3, dársena 16. Para la vuelta, Via Crescenzio, cerca de Piazza Cavour.",
+ "faqs": [
+  {
+   "question": "¿Dónde encuentro el autobús en el aeropuerto de Fiumicino?",
+   "answer": "Sal de la Terminal 3 hacia la zona de autobuses y busca la dársena 16, donde el personal comprobará tu bono y te dirigirá al vehículo correcto para ir a Roma."
+  },
+  {
+   "question": "¿De dónde sale el autobús para volver al aeropuerto?",
+   "answer": "El punto de salida de vuelta está en Via Crescenzio, cerca de Piazza Cavour, donde un empleado te recibirá, revisará tu bono y te indicará dónde subir."
+  },
+  {
+   "question": "¿Cuánto dura el trayecto?",
+   "answer": "El viaje suele durar unos cincuenta minutos, pero el tráfico de Roma puede alargarlo, así que cuenta con tiempo extra si vas a coger un vuelo."
+  },
+  {
+   "question": "¿El autobús funciona todos los días?",
+   "answer": "Sí, el servicio opera todos los días del año con muchas salidas entre primera hora de la mañana y última hora de la tarde, aunque conviene que mires el horario vigente en tu confirmación."
+  },
+  {
+   "question": "¿Qué incluye el billete?",
+   "answer": "La tarifa cubre un trayecto sencillo o de ida y vuelta, según la opción que hayas elegido, además del equipaje permitido y el wifi en el autobús durante el viaje."
+  }
+ ]
+}

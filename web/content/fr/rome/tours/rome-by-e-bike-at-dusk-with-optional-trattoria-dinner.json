@@ -1,0 +1,75 @@
+{
+ "slug": "rome-by-e-bike-at-dusk-with-optional-trattoria-dinner",
+ "title": "Rome en vélo électrique au crépuscule, dîner en option",
+ "shortDescription": "Balade guidée en vélo électrique Cannondale devant le Colisée, le Forum, le Panthéon et Trevi, avec halte dîner sur la version longue.",
+ "description": "L'assistance au pédalage rend les sept collines de Rome bien plus accueillantes : le vélo électrique est une façon détendue de découvrir la ville à la fraîche du soir. Cette balade guidée part d'une boutique près du Colisée, où l'on vous remet un vélo électrique Cannondale, un casque, une sacoche de guidon et de l'eau, avec une courte initiation avant de partir en petit groupe derrière votre guide local.\n\nPremier temps fort : le Colisée au coucher du soleil, puis un trajet le long de la large avenue des forums impériaux avec vue sur le Forum romain. L'itinéraire gagne ensuite des coins plus calmes : le théâtre de Marcellus, l'ancien ghetto juif et la Piazza Farnese. Si vous choisissez la version de quatre heures, le groupe s'arrête alors dans une trattoria pour un assortiment d'entrées à partager et une pizza ou des pâtes, de quoi reprendre des forces avant la seconde partie.\n\nAprès le dîner, les grands sites s'enchaînent : place Navone, Panthéon, Piazza di Pietra et place d'Espagne, avant le dernier arrêt photo à Trevi. À chaque étape, votre guide raconte une courte histoire et montre comment des édifices d'époques très différentes se côtoient. Guettez les détails cachés, comme l'église Sant'Ignazio et les colonnes du temple d'Hadrien. Le retour se fait le long des forums impériaux, en passant par la place de Venise et les ruines illuminées, jusqu'à la boutique.\n\nLe casque est obligatoire. Portez des vêtements confortables, prévoyez une petite couche pour la fraîcheur du soir et prévenez l'équipe si vous n'avez pas pédalé depuis longtemps pour qu'elle vous aide à prendre le vélo en main. Les arrêts sont courts : l'essentiel du temps se passe à rouler.",
+ "highlights": [
+  "Les vélos électriques rendent les collines faciles",
+  "Le Colisée au coucher du soleil",
+  "Recoins comme la Piazza Farnese et le ghetto",
+  "Dîner en option avec la version de quatre heures",
+  "Fontaine de Trevi, Panthéon et place d'Espagne"
+ ],
+ "itinerary": [
+  {
+   "title": "Départ à la boutique",
+   "description": "Rendez-vous Via Labicana pour récupérer vélo électrique et casque, avec un rapide briefing."
+  },
+  {
+   "title": "Colisée et vues sur le Forum",
+   "description": "Arrêts au coucher du soleil près de l'amphithéâtre et sur l'avenue des ruines."
+  },
+  {
+   "title": "Marcellus, ghetto et place Farnèse",
+   "description": "Courts arrêts dans les quartiers historiques plus calmes."
+  },
+  {
+   "title": "Place Navone et Panthéon",
+   "description": "Pause récits devant deux sites classiques."
+  },
+  {
+   "title": "Sant'Ignazio et Piazza di Pietra",
+   "description": "Brefs arrêts dans des recoins moins fréquentés."
+  },
+  {
+   "title": "Place d'Espagne et Trevi",
+   "description": "Photos du soir devant les monuments célèbres."
+  },
+  {
+   "title": "Place de Venise et forums",
+   "description": "Retour à la boutique le long des ruines illuminées."
+  }
+ ],
+ "inclusions": [
+  "Vélo électrique Cannondale",
+  "Casque",
+  "Guide professionnel",
+  "Dîner dans une trattoria italienne (version de quatre heures uniquement)",
+  "Sacoche de guidon",
+  "Bouteille d'eau biodégradable"
+ ],
+ "exclusions": [],
+ "meetingPoint": "Via Labicana 49, Rome",
+ "faqs": [
+  {
+   "question": "Le dîner est-il inclus dans toutes les versions ?",
+   "answer": "Non, le dîner à la trattoria ne fait partie que de la version de quatre heures : choisissez-la à la réservation si vous voulez une halte repas."
+  },
+  {
+   "question": "Faut-il être un cycliste confirmé ?",
+   "answer": "Il faut être à l'aise à vélo, mais le moteur électrique aide dans les côtes et l'équipe propose une courte initiation avant le départ."
+  },
+  {
+   "question": "Les casques sont-ils fournis ?",
+   "answer": "Oui, un casque est fourni et obligatoire pour tous, ainsi qu'une sacoche de guidon et une bouteille d'eau."
+  },
+  {
+   "question": "Où commence et se termine la balade ?",
+   "answer": "À la boutique de vélos de la Via Labicana, près du Colisée : après la boucle du soir, vous revenez à votre point de départ."
+  },
+  {
+   "question": "Comment dois-je m'habiller ?",
+   "answer": "Des vêtements confortables et des chaussures fermées, avec une couche supplémentaire, car les soirées peuvent être fraîches à vélo, surtout après le coucher du soleil."
+  }
+ ]
+}

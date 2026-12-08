@@ -1,0 +1,83 @@
+{
+ "slug": "express-rome-sightseeing-electric-golf-cart",
+ "title": "Rome express en voiturette de golf électrique",
+ "shortDescription": "Quatre-vingt-dix minutes devant les grands monuments de Rome en voiturette électrique avec un guide anglophone, idéal si le temps presse.",
+ "description": "Si vous ne disposez que de peu de temps à Rome, cette balade couvre une surface étonnante. Une voiturette de golf électrique vous mène d'un site célèbre à l'autre tandis qu'un guide anglophone explique ce que vous voyez : vous gardez votre énergie pour la vue plutôt que pour la marche.\n\nL'itinéraire part du nord du centre historique et rejoint le Panthéon, le temple debout depuis l'Antiquité dont la grande coupole est restée intacte. La voiturette glisse ensuite devant la Piazza Navona, avec ses fontaines et ses cafés, puis continue jusqu'à la Piazza Venezia, où l'immense monument blanc domine le paysage. De là, vous longez l'antique Forum et atteignez le Colisée pour un bref arrêt et quelques photos.\n\nVient ensuite la longue vallée ouverte du Circus Maximus, autrefois un stade de courses de chars, puis la fontaine de Trevi, où les visiteurs jettent une pièce par-dessus leur épaule dans l'espoir de revenir un jour. La balade se termine par une vue depuis la terrasse du Pincio, plongeant sur les toits en direction de la place d'Espagne et de la ville au-delà.\n\nLes arrêts durent entre cinq et dix minutes chacun : il s'agit d'un aperçu, pas d'une étude approfondie. La formule convient à ceux qui ont peu de temps, aux familles et à tous ceux que les longues marches fatiguent. Des audioguides sont disponibles sur demande lorsqu'ils sont fournis, et les transferts depuis l'hôtel peuvent être ajoutés en choisissant cette option. Les billets d'entrée des monuments, la nourriture, les boissons et les pourboires ne sont pas compris.",
+ "highlights": [
+  "Quatre-vingt-dix minutes de visite en voiturette électrique",
+  "Panthéon, places Navone et de Venise en une boucle",
+  "Vues au passage sur le Forum et le Colisée",
+  "Arrêts au Circus Maximus et à la fontaine de Trevi",
+  "Panorama final depuis la terrasse du Pincio",
+  "Aucune longue marche"
+ ],
+ "itinerary": [
+  {
+   "title": "Prise en charge",
+   "description": "Votre point de départ dépend de l'option choisie à la réservation."
+  },
+  {
+   "title": "Panthéon",
+   "description": "Court arrêt commenté devant le temple antique à la célèbre coupole."
+  },
+  {
+   "title": "Piazza Navona",
+   "description": "Passage devant l'élégante place et ses fontaines."
+  },
+  {
+   "title": "Piazza Venezia",
+   "description": "Pause près du grand monument blanc au cœur de la ville."
+  },
+  {
+   "title": "Forum et Colisée",
+   "description": "Passage lent le long des ruines, puis arrêt à l'amphithéâtre."
+  },
+  {
+   "title": "Circus Maximus",
+   "description": "Un regard sur la vallée herbeuse où se couraient jadis les courses de chars."
+  },
+  {
+   "title": "Fontaine de Trevi",
+   "description": "Arrêt pour découvrir la tradition de la pièce et prendre des photos."
+  },
+  {
+   "title": "Terrasse du Pincio et fin",
+   "description": "Panorama final au-dessus de la place d'Espagne, puis dépose près de la porte nord."
+  }
+ ],
+ "inclusions": [
+  "Balade guidée en voiturette de golf électrique",
+  "Chauffeur-guide anglophone",
+  "Arrêts photo aux principaux monuments",
+  "Audioguides sur demande, selon disponibilité",
+  "Prise en charge et retour à l'hôtel si cette option est choisie"
+ ],
+ "exclusions": [
+  "Pourboires (facultatifs)",
+  "Billets d'entrée des monuments et attractions",
+  "Nourriture et boissons"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "Combien de temps dure la visite en voiturette ?",
+   "answer": "La balade dure environ quatre-vingt-dix minutes au total, avec de courts arrêts aux principaux monuments le long d'une boucle fixe dans le centre historique."
+  },
+  {
+   "question": "Où commence la visite ?",
+   "answer": "Le point de départ dépend de l'option choisie à la réservation, et la prise en charge à l'hôtel est possible pour certains choix. Votre e-mail de confirmation précisera le lieu et l'heure."
+  },
+  {
+   "question": "Les billets d'entrée des monuments sont-ils compris ?",
+   "answer": "Non, les billets des monuments et attractions ne sont pas compris. La balade porte sur les vues extérieures et les arrêts photo : aucun billet n'est nécessaire pour le parcours."
+  },
+  {
+   "question": "Convient-elle aux personnes qui marchent difficilement ?",
+   "answer": "Oui, car vous restez assis dans la voiturette et les arrêts demandent très peu de marche. Signalez vos besoins de mobilité à l'opérateur à la réservation pour qu'il puisse vous aider."
+  },
+  {
+   "question": "Puis-je annuler ma réservation ?",
+   "answer": "L'annulation gratuite est possible aux conditions affichées lors du paiement, généralement jusqu'à un délai fixé avant le départ. Vérifiez l'échéance précise dans votre e-mail de confirmation."
+  }
+ ]
+}

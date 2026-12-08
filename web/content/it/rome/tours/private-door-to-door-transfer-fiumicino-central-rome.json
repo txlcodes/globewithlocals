@@ -1,0 +1,65 @@
+{
+ "slug": "private-door-to-door-transfer-fiumicino-central-rome",
+ "title": "Transfer privato porta a porta tra Fiumicino e il centro di Roma",
+ "shortDescription": "Auto o minivan privato nelle due direzioni tra Fiumicino e il tuo alloggio in centro, con cartello col tuo nome e novanta minuti di attesa.",
+ "description": "Questo servizio sostituisce le code per i taxi e le banchine dei treni con un veicolo che ti aspetta. Scegli l'opzione che corrisponde alla direzione del tuo viaggio e un autista professionista ti porta tra l'aeroporto di Fiumicino e il tuo hotel o appartamento in centro, senza fermate per altri passeggeri.\n\nAll'arrivo l'autista ti aspetta nella sala arrivi con un cartello con il tuo nome. Nel prezzo sono compresi novanta minuti di attesa, quindi un lento ritiro bagagli o una lunga fila al controllo passaporti non ti costano nulla in più. Per i viaggi in partenza da Roma, vieni prelevato al tuo hotel o alloggio all'interno delle antiche Mura Aureliane e portato direttamente al terminal.\n\nIl veicolo è un'auto o un minivan climatizzato, riservato solo al tuo gruppo. Su richiesta al momento della prenotazione si possono avere seggiolini per neonati e bambini, utile per le famiglie che non vogliono portarsi il proprio. Pedaggi e parcheggi sono già coperti: il prezzo che vedi è quello che paghi, a parte l'eventuale mancia che decidi di lasciare.\n\nIl servizio è attivo tutti i giorni dalle sette del mattino alle nove di sera. Dopo la prenotazione invia all'operatore il numero del volo, l'orario di arrivo o partenza e l'indirizzo del tuo alloggio a Roma, così l'autista può organizzare il viaggio per tempo. Per le partenze calcola un margine ampio per il traffico cittadino, soprattutto nelle mattine feriali, e tieni il telefono acceso per eventuali messaggi dell'autista.",
+ "highlights": [
+  "Transfer privato in entrambe le direzioni",
+  "Autista con cartello nella sala arrivi",
+  "Novanta minuti di attesa inclusi",
+  "Auto o minivan climatizzato solo per il tuo gruppo",
+  "Seggiolini su richiesta",
+  "Pedaggi e parcheggi già coperti"
+ ],
+ "itinerary": [
+  {
+   "title": "Comunica i dettagli",
+   "description": "Dopo la prenotazione invii all'operatore numero del volo, orario di arrivo o partenza e indirizzo dell'alloggio, così l'autista organizza il viaggio per tempo."
+  },
+  {
+   "title": "Incontro agli arrivi",
+   "description": "All'arrivo l'autista ti aspetta nella sala arrivi di Fiumicino con un cartello col tuo nome. Nel prezzo sono compresi novanta minuti di attesa."
+  },
+  {
+   "title": "Il viaggio privato",
+   "description": "Viaggi in un'auto o minivan climatizzato, riservato al tuo gruppo, fino all'hotel o appartamento. Pedaggi e parcheggi sono già coperti."
+  },
+  {
+   "title": "Partenza dall'alloggio",
+   "description": "Per i viaggi in uscita da Roma vieni prelevato al tuo alloggio entro le antiche Mura Aureliane e portato direttamente al terminal. Calcola un margine ampio per il traffico."
+  }
+ ],
+ "inclusions": [
+  "Accoglienza con cartello col nome",
+  "Fino a 90 minuti di attesa",
+  "Pedaggi e parcheggi",
+  "Transfer privato",
+  "Seggiolini per neonati o bambini su richiesta in fase di prenotazione"
+ ],
+ "exclusions": [
+  "Mance"
+ ],
+ "meetingPoint": "Sala arrivi dell'aeroporto di Fiumicino, oppure il tuo alloggio nel centro di Roma",
+ "faqs": [
+  {
+   "question": "Quali sono gli orari del servizio?",
+   "answer": "Il servizio è attivo tutti i giorni dalle sette del mattino alle nove di sera: prima di prenotare verifica che gli orari del volo rientrino in questa fascia."
+  },
+  {
+   "question": "Quanto mi aspetta l'autista?",
+   "answer": "Sono inclusi novanta minuti di attesa, che coprono ritiro bagagli e controllo passaporti; l'autista resta nella sala arrivi con un cartello col tuo nome."
+  },
+  {
+   "question": "Posso richiedere un seggiolino?",
+   "answer": "Sì, i seggiolini per neonati e bambini sono disponibili su richiesta, ma devi chiederli al momento della prenotazione perché a bordo ci sia l'attrezzatura giusta."
+  },
+  {
+   "question": "Quali dati devo inviare dopo la prenotazione?",
+   "answer": "Comunica numero del volo, orario di arrivo o partenza e indirizzo del tuo alloggio a Roma, così l'autista può pianificare il prelievo e controllare gli orari."
+  },
+  {
+   "question": "Dove vengo prelevato per la partenza?",
+   "answer": "Per andare in aeroporto il prelievo è all'hotel o alloggio entro le antiche mura, seguito da un tragitto diretto al terminal partenze."
+  }
+ ]
+}

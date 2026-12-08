@@ -1,0 +1,72 @@
+{
+ "slug": "pantheon-timed-entry-with-digital-audio-commentary",
+ "title": "Pantheon con ingresso a orario e audioguida digitale",
+ "shortDescription": "Biglietto per il Pantheon a orario prenotato e audioguida multilingue da scaricare sul telefono, con assistenza del personale al punto d'incontro.",
+ "description": "Il Pantheon si trova nel cuore di Roma da quasi duemila anni e questo biglietto ti permette di visitarlo all'orario che preferisci. Il personale ti aspetta in un punto prestabilito per cambiare il voucher di prenotazione con il biglietto d'ingresso e mostrarti come configurare l'audioguida, poi entri ed esplori senza gruppo.\n\nL'edificio nacque come tempio romano e fu poi trasformato in chiesa cristiana tuttora in uso, uno dei motivi per cui si è conservato così bene. Il commento audio, che scarichi sul tuo telefono, spiega come la struttura fu progettata e costruita, come la sua funzione cambiò nel corso dei secoli e chi vi è sepolto, tra cui il pittore Raffaello e alcuni dei primi re d'Italia. Una volta scaricato funziona offline, quindi non ti serve la connessione dati mentre giri.\n\nAll'interno, le protagoniste sono l'enorme cupola e l'oculo, l'apertura circolare al centro che lascia entrare la luce del giorno e talvolta la pioggia. I pavimenti e i rivestimenti in marmo sono ben conservati e puoi restare sotto la cupola quanto vuoi. La visita è in autonomia, senza guida dal vivo, e il ritmo lo decidi tu.\n\nPorta gli auricolari, perché non vengono forniti e con essi l'audioguida si ascolta al meglio. Ti serviranno anche uno smartphone e una connessione internet per il primo download. La visita dura di solito circa un'ora. Trasferimenti da e per l'hotel, pasti e assicurazione di viaggio non sono compresi.",
+ "highlights": [
+  "Ingresso nella fascia oraria che prenoti",
+  "Audioguida digitale in diverse lingue",
+  "Alla scoperta della cupola e dell'oculo",
+  "Le tombe di Raffaello e dei re d'Italia",
+  "Visita al tuo ritmo"
+ ],
+ "itinerary": [
+  {
+   "title": "Incontro con il personale",
+   "description": "All'orario prenotato raggiungi il punto d'incontro vicino al Pantheon. Il personale cambia il voucher con il biglietto d'ingresso e ti mostra come configurare l'audioguida."
+  },
+  {
+   "title": "Prepara l'audioguida",
+   "description": "Scarica sul tuo telefono l'audioguida multilingue e usa i tuoi auricolari. Una volta scaricata funziona offline, quindi all'interno non serve la connessione dati."
+  },
+  {
+   "title": "Ingresso al Pantheon",
+   "description": "Entra senza gruppo e scopri l'edificio nato come tempio romano e poi trasformato in chiesa cristiana tuttora in uso."
+  },
+  {
+   "title": "Sotto la cupola",
+   "description": "Alza lo sguardo verso l'enorme cupola e l'oculo, l'apertura circolare che fa entrare la luce del giorno, e ammira al tuo ritmo pavimenti e pareti di marmo ben conservati."
+  },
+  {
+   "title": "Le tombe",
+   "description": "Ascolta il commento su chi è sepolto all'interno, tra cui il pittore Raffaello e alcuni dei primi re d'Italia, poi concludi la visita quando vuoi."
+  }
+ ],
+ "inclusions": [
+  "Biglietto del Pantheon prenotato per la data e l'ora scelte",
+  "Audioguida digitale multilingue, utilizzabile offline dopo il download",
+  "Aiuto del personale al punto d'incontro per il cambio del voucher e la configurazione della guida",
+  "Visita in autonomia al tuo ritmo"
+ ],
+ "exclusions": [
+  "Guida dal vivo o privata",
+  "Dispositivo audio fisico",
+  "Auricolari, che devi portare tu",
+  "Prelievo e rientro in hotel",
+  "Cibo e bevande",
+  "Assicurazione di viaggio"
+ ],
+ "meetingPoint": "Un punto d'incontro prestabilito vicino al Pantheon; i dettagli sono nella conferma di prenotazione.",
+ "faqs": [
+  {
+   "question": "Cosa mi serve per l'audioguida?",
+   "answer": "Porta uno smartphone con connessione dati per il primo download e i tuoi auricolari, perché con questo biglietto non vengono forniti né un dispositivo né le cuffie."
+  },
+  {
+   "question": "C'è una guida dal vivo?",
+   "answer": "No, la visita è in autonomia: segui il commento digitale sul tuo telefono e puoi fermarti quanto vuoi in ogni parte dell'edificio."
+  },
+  {
+   "question": "Dove ritiro il biglietto?",
+   "answer": "Il personale ti aspetta in un punto d'incontro prestabilito, dove cambia il voucher con il biglietto d'ingresso e ti aiuta ad attivare l'audioguida prima di entrare."
+  },
+  {
+   "question": "Quanto tempo conviene prevedere?",
+   "answer": "La maggior parte delle persone resta circa un'ora, il tempo per ascoltare il commento, vedere le tombe e godersi qualche minuto di calma sotto la cupola."
+  },
+  {
+   "question": "L'audioguida funziona offline?",
+   "answer": "Sì, dopo il download il commento si può ascoltare senza connessione, un vantaggio se in viaggio non hai il roaming dati."
+  }
+ ]
+}

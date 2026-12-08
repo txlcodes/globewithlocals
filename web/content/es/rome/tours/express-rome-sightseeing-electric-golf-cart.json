@@ -1,0 +1,83 @@
+{
+ "slug": "express-rome-sightseeing-electric-golf-cart",
+ "title": "Roma exprés en carrito de golf eléctrico",
+ "shortDescription": "Un recorrido rápido de noventa minutos por los grandes monumentos de Roma en carrito eléctrico con guía en inglés, ideal si tienes poco tiempo.",
+ "description": "Si solo dispones de un rato en Roma, este recorrido abarca una cantidad sorprendente de terreno. Un carrito de golf eléctrico te lleva de un monumento famoso a otro mientras un guía que habla inglés te explica lo que estás viendo, así que dedicas tu energía a las vistas y no a caminar.\n\nLa ruta empieza en la parte norte del casco antiguo y se dirige al Panteón, el templo que sigue en pie desde la Antigüedad y conserva intacta su gran cúpula. El carrito pasa después por la Piazza Navona, con sus fuentes y cafés, y continúa hasta la Piazza Venezia, donde el enorme monumento blanco domina el horizonte. Desde allí avanzas junto al antiguo Foro y llegas al Coliseo para una breve parada y unas fotos.\n\nLuego viene el largo valle abierto del Circo Máximo, antiguo estadio de carreras de cuadrigas, seguido de la Fontana di Trevi, donde los visitantes lanzan una moneda por encima del hombro con la esperanza de volver algún día. El recorrido termina con una vista desde la terraza del Pincio, mirando por encima de los tejados hacia la escalinata de la Plaza de España y la ciudad que se extiende más allá.\n\nCada parada dura entre cinco y diez minutos, así que se trata de una primera toma de contacto y no de un estudio a fondo. Es adecuado para quienes tienen poco tiempo, para familias y para cualquiera a quien le cansen las caminatas largas. Hay audioguías a petición cuando están disponibles, y se pueden añadir traslados al hotel si eliges esa opción. Las entradas a los monumentos, la comida, la bebida y las propinas no están incluidas.",
+ "highlights": [
+  "Noventa minutos de visitas en carrito eléctrico",
+  "El Panteón y las plazas Navona y Venezia en un solo circuito",
+  "Vistas de paso del Foro y el Coliseo",
+  "Paradas en el Circo Máximo y la Fontana di Trevi",
+  "Panorámica final desde la terraza del Pincio",
+  "Sin caminatas largas"
+ ],
+ "itinerary": [
+  {
+   "title": "Recogida",
+   "description": "El punto de partida depende de la opción que elijas al reservar."
+  },
+  {
+   "title": "Panteón",
+   "description": "Breve parada guiada en el antiguo templo de la famosa cúpula."
+  },
+  {
+   "title": "Piazza Navona",
+   "description": "Paso en carrito por la elegante plaza y sus fuentes."
+  },
+  {
+   "title": "Piazza Venezia",
+   "description": "Pausa junto al gran monumento blanco en el corazón de la ciudad."
+  },
+  {
+   "title": "Foro y Coliseo",
+   "description": "Paso lento junto a las ruinas y parada en el anfiteatro."
+  },
+  {
+   "title": "Circo Máximo",
+   "description": "Un vistazo al valle cubierto de hierba donde se celebraban las carreras de cuadrigas."
+  },
+  {
+   "title": "Fontana di Trevi",
+   "description": "Parada para conocer la tradición de la moneda y hacer fotos."
+  },
+  {
+   "title": "Terraza del Pincio y final",
+   "description": "Panorámica de cierre sobre la escalinata de la Plaza de España y final cerca de la puerta norte."
+  }
+ ],
+ "inclusions": [
+  "Recorrido guiado en carrito de golf eléctrico",
+  "Conductor y guía de habla inglesa",
+  "Paradas para fotos en los principales monumentos",
+  "Audioguías a petición, según disponibilidad",
+  "Recogida y regreso al hotel si se elige esa opción"
+ ],
+ "exclusions": [
+  "Propinas (opcionales)",
+  "Entradas a monumentos y atracciones",
+  "Comida y bebida"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "¿Cuánto dura el tour en carrito de golf?",
+   "answer": "El recorrido dura unos noventa minutos en total, con paradas cortas en los principales monumentos a lo largo de un circuito fijo por el centro histórico."
+  },
+  {
+   "question": "¿Dónde empieza el tour?",
+   "answer": "El punto de partida depende de la opción elegida al reservar, y algunas opciones incluyen recogida en el hotel. Tu correo de confirmación indicará el lugar y la hora exactos."
+  },
+  {
+   "question": "¿Están incluidas las entradas a los monumentos?",
+   "answer": "No, las entradas a monumentos y atracciones no están cubiertas. El recorrido se centra en vistas exteriores y paradas para fotos, así que no necesitarás entradas para la ruta."
+  },
+  {
+   "question": "¿Es adecuado para personas con dificultades para caminar?",
+   "answer": "Sí, porque viajas sentado en el carrito y las paradas implican caminar muy poco. Indica al operador cualquier necesidad de movilidad al reservar para que pueda ayudarte."
+  },
+  {
+   "question": "¿Puedo cancelar mi reserva?",
+   "answer": "La cancelación gratuita está disponible según las condiciones mostradas al pagar, normalmente hasta cierto tiempo antes de la salida. Consulta el plazo exacto en tu correo de confirmación."
+  }
+ ]
+}

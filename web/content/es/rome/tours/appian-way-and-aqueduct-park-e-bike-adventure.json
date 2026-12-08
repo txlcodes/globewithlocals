@@ -1,0 +1,85 @@
+{
+ "slug": "appian-way-and-aqueduct-park-e-bike-adventure",
+ "title": "Ruta en bici eléctrica por la Vía Apia y el Parque de los Acueductos",
+ "shortDescription": "Ruta guiada en bici eléctrica por la antigua Vía Apia y el Parque de los Acueductos; la versión larga suma catacumbas (opcional) y comida o aperitivo.",
+ "description": "Deja atrás el tráfico y pedalea hasta el verde extremo sur de Roma, donde una calzada antigua todavía lleva a los visitantes sobre sus losas originales. La Vía Apia fue una de las primeras grandes vías construidas por Roma y se ganó el título de reina de las calzadas. Un guía te conduce por ella en una suave bicicleta eléctrica, de modo que las viejas piedras y las pendientes ligeras resultan fáciles.\n\nLa ruta entra también en el Parque de los Acueductos, un tramo protegido de campiña donde confluyen seis antiguas conducciones de agua. Allí el guía explica cómo Roma transportaba el agua a grandes distancias y por qué su ingeniería era tan impresionante. Otras paradas son el Parque de la Caffarella, el Ninfeo de Egeria, la Villa de los Quintili, la tumba de Cecilia Metella, el Circo de Majencio y las Termas de Caracalla, con tiempo para hacer fotos en cada una.\n\nHay dos duraciones. La versión de cinco horas añade una visita guiada a las Catacumbas de San Calixto, un gran complejo funerario de unas treinta hectáreas, e incluye una comida de platos romanos en restaurante en las salidas de mañana o un aperitivo cerca del parque en las de tarde.\n\nEl precio incluye una bici eléctrica de calidad, casco y soporte para el móvil. También se facilitan sillas infantiles para hasta 25 kg y una bici remolque para niños de seis a diez años, lo que la convierte en una salida viable para familias. El tour empieza y termina en la tienda del operador en Roma.",
+ "highlights": [
+  "La bici eléctrica hace fácil recorrer la calzada antigua",
+  "Pedalea sobre las piedras originales de la Vía Apia",
+  "Visita el parque donde convergen seis acueductos",
+  "Catacumbas y comida opcionales en el tour de cinco horas",
+  "Sillas infantiles y bicis remolque disponibles"
+ ],
+ "itinerary": [
+  {
+   "title": "Salida desde la tienda de bicis",
+   "description": "Recoge tu bici eléctrica, el casco y el soporte para el móvil."
+  },
+  {
+   "title": "Porta San Sebastiano",
+   "description": "Parada para fotos en la antigua puerta de la ciudad, unos 20 minutos."
+  },
+  {
+   "title": "Parque de la Caffarella",
+   "description": "Recorrido por el verde valle durante unos 50 minutos."
+  },
+  {
+   "title": "Ninfeo de Egeria",
+   "description": "Parada breve de unos 20 minutos."
+  },
+  {
+   "title": "Parque de los Acueductos",
+   "description": "La parada más larga, cerca de una hora entre los arcos."
+  },
+  {
+   "title": "Villa de los Quintili",
+   "description": "Visita de unos 20 minutos."
+  },
+  {
+   "title": "Tumba de Cecilia Metella",
+   "description": "Parada de unos 25 minutos en la Vía Apia."
+  },
+  {
+   "title": "Circo de Majencio",
+   "description": "Unos 25 minutos en la antigua pista de carreras."
+  },
+  {
+   "title": "Termas de Caracalla",
+   "description": "Última parada para fotos antes de volver."
+  }
+ ],
+ "inclusions": [
+  "Bici eléctrica de alta calidad",
+  "Casco",
+  "Soporte para el móvil",
+  "Guía",
+  "Sillas infantiles para hasta 25 kg",
+  "Bici remolque para niños de 6 a 10 años (unos 140 cm)",
+  "Visita a las catacumbas (solo opción de cinco horas)",
+  "Comida en las rutas de mañana o aperitivo en las de tarde (solo opción de cinco horas)"
+ ],
+ "exclusions": [],
+ "meetingPoint": "Tienda Roma Starbike, Roma (la dirección figura en tu confirmación)",
+ "faqs": [
+  {
+   "question": "¿Cuánto dura el tour?",
+   "answer": "La duración depende de la versión que reserves. La opción larga de cinco horas añade la visita a las catacumbas y una comida, mientras que la corta se centra en la calzada y el parque de los acueductos."
+  },
+  {
+   "question": "¿Las catacumbas están siempre incluidas?",
+   "answer": "No, la visita a las Catacumbas de San Calixto forma parte solo de la opción de cinco horas, junto con la comida o el aperitivo. Elige la opción correcta al reservar."
+  },
+  {
+   "question": "¿Pueden participar niños?",
+   "answer": "Sí, el tour ofrece sillas para niños de hasta 25 kg y bicis remolque para niños de seis a diez años, de unos 140 cm de altura."
+  },
+  {
+   "question": "¿Tengo que estar en forma para pedalear?",
+   "answer": "No especialmente. Las bicis eléctricas ayudan y hacen la ruta más relajada, aunque debes sentirte cómodo circulando sobre un pavimento histórico irregular."
+  },
+  {
+   "question": "¿Puedo cancelar mi reserva?",
+   "answer": "Sí, hay cancelación gratuita. Consulta el plazo en tu correo de confirmación, porque si cancelas después de la hora límite puede que no tengas derecho a reembolso."
+  }
+ ]
+}

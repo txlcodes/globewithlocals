@@ -1,0 +1,64 @@
+{
+ "slug": "fiumicino-airport-to-civitavecchia-cruise-terminal-by-coach",
+ "title": "Aéroport de Fiumicino vers le port de croisière en autocar",
+ "shortDescription": "Autocar direct du terminal 3 de l'aéroport à Civitavecchia, accueil à l'arrivée et dépose à l'arrêt des navettes gratuites du port.",
+ "description": "Atterrir à Rome et embarquer le jour même pour une croisière est bien plus simple avec un autocar réservé à l'avance. Ce service relie l'aéroport de Fiumicino à Civitavecchia, le principal port de croisière de la capitale, en une heure environ et sans aucun changement.\n\nUn membre de l'équipe vous attend au point de rendez-vous convenu et vous accompagne jusqu'à l'autocar, garé à quelques pas du terminal 3. Le chauffeur charge vos valises en soute pendant que vous prenez place : inutile de soulever de lourds bagages après un long vol. Une fois tout le monde à bord, le véhicule met le cap sur la côte.\n\nLe trajet dure environ une heure. Vous êtes déposé Largo della Pace à Civitavecchia, d'où des navettes gratuites desservent les différents quais. Ce dernier petit saut vous mène à la passerelle de votre navire : gardez vos documents de croisière à portée de main pour le contrôle au terminal.\n\nLe service est économique, mais les véhicules sont récents, avec sièges inclinables et climatisation, et les chauffeurs sont des professionnels qui connaissent la route. Le transfert comprend la prise en charge à l'aéroport, l'aide aux bagages et le trajet. Il ne couvre ni droits d'entrée, ni repas, ni pourboires.\n\nLes vols pouvant être retardés, laissez une marge confortable entre votre atterrissage et le départ du bateau. Si vos projets changent ou si vous hésitez sur le lieu de rendez-vous, consultez votre e-mail de confirmation ou contactez le prestataire avant de voyager.",
+ "highlights": [
+  "Trajet direct de l'aéroport au port",
+  "Prise en charge près du terminal 3",
+  "Bagages chargés par le chauffeur",
+  "Sièges inclinables et climatisation",
+  "Dépose à l'arrêt des navettes gratuites vers les quais"
+ ],
+ "itinerary": [
+  {
+   "title": "Accueil par l'équipe",
+   "description": "Un membre de l'équipe vous attend au point de rendez-vous convenu et vous mène à l'autocar, garé à quelques pas du terminal 3."
+  },
+  {
+   "title": "Montée à bord",
+   "description": "Le chauffeur charge vos valises en soute pendant que vous prenez place : pas de lourds bagages à soulever après un long vol."
+  },
+  {
+   "title": "Cap sur la côte",
+   "description": "Détendez-vous environ une heure pendant que l'autocar rejoint sans changement Civitavecchia, principal port de croisière de la capitale."
+  },
+  {
+   "title": "Arrivée Largo della Pace",
+   "description": "Vous êtes déposé Largo della Pace, d'où des navettes gratuites desservent les quais. Gardez vos documents de croisière à portée de main pour le contrôle au terminal."
+  }
+ ],
+ "inclusions": [
+  "Prise en charge à l'aéroport",
+  "Aide au chargement des valises",
+  "Transport en autocar"
+ ],
+ "exclusions": [
+  "Entrées aux attractions",
+  "Nourriture et boissons",
+  "Pourboires"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "Combien de temps dure le trajet jusqu'à Civitavecchia ?",
+   "answer": "Environ une heure en autocar. Prévoyez du temps en plus pour retrouver le personnel, embarquer et les éventuels embouteillages, surtout si votre navire part à heure fixe."
+  },
+  {
+   "question": "Où l'autocar me dépose-t-il ?",
+   "answer": "Largo della Pace à Civitavecchia, d'où des navettes gratuites desservent les quais de croisière et vous conduisent jusqu'à votre navire."
+  },
+  {
+   "question": "Où retrouver le personnel à l'aéroport ?",
+   "answer": "Un membre de l'équipe attend au point de rendez-vous puis vous accompagne à l'autocar près du terminal 3. Votre e-mail de confirmation détaille la marche à suivre après l'atterrissage."
+  },
+  {
+   "question": "Quelqu'un m'aide-t-il avec mes valises ?",
+   "answer": "Oui, le chauffeur place vos bagages en soute. Vous ne gardez avec vous que votre bagage à main et vos documents de voyage."
+  },
+  {
+   "question": "Et si mon vol est retardé ?",
+   "answer": "Prévenez le prestataire dès que possible grâce aux coordonnées figurant dans votre e-mail de confirmation, et veillez à disposer d'une large marge avant le départ de votre navire."
+  }
+ ]
+}
