@@ -76,7 +76,7 @@ export default async function AuthorityPageView({ page }: { page: AuthorityPage 
 
       <section id="tours" className="mt-10">
         <h2 className="text-2xl font-black">{page.guide ? 'Tours that fit this trip' : page.topRated ? 'Highest-rated tours' : 'Most-reviewed tours'}</h2>
-        <p className="mt-1 text-sm text-slate-500">Ordered by number of guest reviews. Reviews shown on tour pages are for the same tour on another booking platform. Prices are per person.</p>
+        <p className="mt-1 text-sm text-slate-500">{page.topRated ? 'Ordered by guest rating.' : 'Ordered by number of guest reviews.'}{' '}Reviews shown on tour pages are for the same tour on another booking platform. Prices are per person.</p>
         <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {tours.map((t: any) => (
             <Link key={t.id} href={`${base}/${t.slug}`} className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm hover:shadow-md">
@@ -98,8 +98,8 @@ export default async function AuthorityPageView({ page }: { page: AuthorityPage 
 
       </>) : (<>
       <section id="tours" className="mt-10">
-        <h2 className="text-2xl font-black">{page.guide ? 'Tours that fit this trip' : 'Most-reviewed tours'}</h2>
-        <p className="mt-1 text-sm text-slate-500">Ordered by number of guest reviews. Reviews shown on tour pages are for the same tour on another booking platform. Prices are per person.</p>
+        <h2 className="text-2xl font-black">{page.guide ? 'Tours that fit this trip' : page.topRated ? 'Highest-rated tours' : 'Most-reviewed tours'}</h2>
+        <p className="mt-1 text-sm text-slate-500">{page.topRated ? 'Ordered by guest rating.' : 'Ordered by number of guest reviews.'}{' '}Reviews shown on tour pages are for the same tour on another booking platform. Prices are per person.</p>
         <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {tours.map((t: any) => (
             <Link key={t.id} href={`${base}/${t.slug}`} className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm hover:shadow-md">
