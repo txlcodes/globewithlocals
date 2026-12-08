@@ -35,11 +35,11 @@
   },
   {
    "question": "Quelle est la taille du groupe ?",
-   "answer": "Il s'agit d'une visite en petit groupe. Aucun maximum exact n'est précisé ici : vérifiez les détails de réservation si ce nombre compte pour vous."
+   "answer": "Il s'agit d'une visite en petit groupe. Vérifiez les détails de réservation si la taille exacte du groupe compte pour vous."
   },
   {
    "question": "Où se retrouve-t-on ?",
-   "answer": "Le lieu exact du rendez-vous n'est pas indiqué ici : consultez votre e-mail de confirmation après la réservation et prévoyez un peu de marge pour le trouver."
+   "answer": "Votre e-mail de confirmation indique le lieu exact du rendez-vous. Consultez-le après la réservation et prévoyez un peu de marge pour le trouver."
   },
   {
    "question": "Puis-je annuler ma réservation ?",

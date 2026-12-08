@@ -284,7 +284,7 @@ export const VENICE_PAGES: AuthorityPage[] = [
       { h: 'Cannaregio and Castello', p: ['Cannaregio is residential, near the station and the Jewish Ghetto, and offers good value. Castello has quieter streets east of St Mark\'s and gardens used during the Biennale.'] },
       { h: 'The mainland', p: ['Mestre, on the mainland, is cheaper and has good train links, but you lose the atmosphere of staying in the old city.'] },
     ],
-    choose: ['Decide between atmosphere and price.', 'Check how far the nearest vaporetto stop is.', 'Look at the luggage route: some hotels need a walk with steps.', 'Book early for Carnival and summer weekends.'],
+    choose: ['Decide between atmosphere and price.', 'Check how far the nearest vaporetto stop is.', 'Look at the luggage route: some hotels need a walk with steps.', 'Compare prices for your dates, as Carnival and summer weekends differ from quieter weeks.'],
     faqs: [
       { q: 'What is the best area to stay in Venice for first-timers?', a: 'Dorsoduro, San Polo and the quieter parts of San Marco are popular, because they are central and close to the main sights.' },
       { q: 'Is it cheaper to stay on the mainland?', a: 'Usually yes, but the train and bus take time. For a short stay, staying in the old city is worth the extra cost.' },
