@@ -50,6 +50,17 @@ const ROME: Record<Lang, Record<string, string>> = {
     hubDesc: 'I tour di Roma con più recensioni: Colosseo, Musei Vaticani, Cappella Sistina, Galleria Borghese ed escursioni, con prezzi aggiornati.' },
 };
 
-const BY_CITY: Partial<Record<City, Record<Lang, Record<string, string>>>> = { venice: VENICE, rome: ROME };
+const MILAN: Record<Lang, Record<string, string>> = {
+  fr: { hubLink: 'Visites à Milan', hubTitle: 'Meilleures visites à Milan : billets, visites guidées et excursions', hubH1: 'Les meilleures visites à Milan', guides: 'Guides de Milan',
+    hubDesc: 'Les visites de Milan les plus commentées : cathédrale et toits, La Cène, château des Sforza, La Scala, San Siro et lac de Côme, avec les prix à jour.' },
+  de: { hubLink: 'Touren in Mailand', hubTitle: 'Die besten Touren in Mailand: Tickets, Führungen und Ausflüge', hubH1: 'Die besten Touren in Mailand', guides: 'Mailand-Ratgeber',
+    hubDesc: 'Die meistbewerteten Touren in Mailand: Dom und Dachterrassen, Das Abendmahl, Castello Sforzesco, La Scala, San Siro und Comer See, mit aktuellen Preisen.' },
+  es: { hubLink: 'Tours en Milán', hubTitle: 'Los mejores tours en Milán: entradas, visitas guiadas y excursiones', hubH1: 'Los mejores tours en Milán', guides: 'Guías de Milán',
+    hubDesc: 'Los tours de Milán con más opiniones: Duomo y terrazas, La Última Cena, Castillo Sforzesco, La Scala, San Siro y lago de Como, con precios actualizados.' },
+  it: { hubLink: 'Tour a Milano', hubTitle: 'I migliori tour a Milano: biglietti, visite guidate ed escursioni', hubH1: 'I migliori tour a Milano', guides: 'Guide di Milano',
+    hubDesc: 'I tour di Milano con più recensioni: Duomo e terrazze, Cenacolo, Castello Sforzesco, La Scala, San Siro e Lago di Como, con prezzi aggiornati.' },
+};
+
+const BY_CITY: Partial<Record<City, Record<Lang, Record<string, string>>>> = { venice: VENICE, rome: ROME, milan: MILAN };
 
 export const ui = (l: Lang, city: City = 'florence'): Record<string, string> => ({ ...UI[l], ...BY_CITY[city]?.[l] });

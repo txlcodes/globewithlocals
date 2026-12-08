@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-milan-guide",
+ "title": "Come muoversi a Milano e arrivare dagli aeroporti",
+ "seoTitle": "Come muoversi a Milano: metro, tram, stazioni e collegamenti aeroportuali",
+ "description": "Come muoversi a Milano: metro, tram e a piedi, le principali stazioni e come raggiungere la città dagli aeroporti di Malpensa, Linate e Bergamo.",
+ "intro": [
+  "Muoversi a Milano è facile: c'è la metropolitana, un'estesa rete di tram e un centro quasi tutto pianeggiante.",
+  "Tariffe e orari cambiano, quindi verificali con i gestori."
+ ],
+ "sections": [
+  {
+   "h": "Metro, tram e a piedi",
+   "p": [
+    "La metro è il modo più rapido per attraversare la città. I tram, tra cui alcune storiche vetture in legno, sono un modo piacevole per guardare le strade. Conserva il biglietto finché non sei uscito dalla rete."
+   ]
+  },
+  {
+   "h": "Aeroporti",
+   "p": [
+    "Da Malpensa il treno Malpensa Express raggiunge le stazioni di Cadorna e Centrale, e ci sono anche pullman per la città. Linate è l'aeroporto più vicino ed è servito dalla linea M4 della metro. Bergamo Orio al Serio è collegato a Milano in pullman."
+   ]
+  },
+  {
+   "h": "Stazioni",
+   "p": [
+    "Centrale, Porta Garibaldi e Cadorna servono tratte diverse. Controlla da quale parte il tuo treno o il tuo tour, e convalida i biglietti regionali cartacei prima di salire, dove richiesto."
+   ]
+  },
+  {
+   "h": "Zone a traffico limitato",
+   "p": [
+    "Il centro ha zone a traffico limitato con accesso a pagamento. Se guidi, controlla le regole in vigore prima di entrare. La maggior parte dei visitatori non ha bisogno dell'auto."
+   ]
+  }
+ ],
+ "choose": [
+  "Controlla quale aeroporto userai.",
+  "Controlla da quale stazione parte la tua gita.",
+  "Compra i biglietti da distributori o app ufficiali.",
+  "Tieni d'occhio le borse in stazioni e tram affollati."
+ ],
+ "faqs": [
+  {
+   "q": "Come si arriva da Malpensa al centro di Milano?",
+   "a": "Con il treno Malpensa Express, con il pullman aeroportuale oppure in taxi o con un transfer privato. Controlla gli orari aggiornati."
+  },
+  {
+   "q": "Serve l'auto a Milano?",
+   "a": "No. Con i mezzi pubblici e a piedi si gira tutta la città, e le gite si fanno in treno o in pullman."
+  }
+ ]
+}

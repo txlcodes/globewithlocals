@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-milan",
+ "title": "Dónde alojarse en Milán: guía de barrios",
+ "seoTitle": "Dónde alojarse en Milán: centro, Brera, Navigli, Porta Venezia y Centrale",
+ "description": "Dónde alojarse en Milán: centro histórico, Brera, Navigli, Porta Venezia, Isola y la zona de la estación Centrale, con los pros y contras de cada una.",
+ "intro": [
+  "Milán tiene una buena red de transporte público, así que no hace falta dormir al lado del Duomo. Importa más estar cerca de una parada de metro.",
+  "Esta guía describe zonas sin recomendar hoteles concretos."
+ ],
+ "sections": [
+  {
+   "h": "Centro y Brera",
+   "p": [
+    "El centro te deja a poca distancia a pie del Duomo y La Scala. Brera es más bonito y está lleno de restaurantes. Ambos figuran entre las zonas más caras."
+   ]
+  },
+  {
+   "h": "Navigli",
+   "p": [
+    "Buena elección para salir por la noche. Puede ser ruidoso a esas horas, sobre todo los fines de semana."
+   ]
+  },
+  {
+   "h": "Porta Venezia e Isola",
+   "p": [
+    "Porta Venezia tiene bonitos edificios, jardines y muchos sitios para comer. Isola es animada y contemporánea, cerca de la estación Porta Garibaldi."
+   ]
+  },
+  {
+   "h": "Alrededores de Centrale",
+   "p": [
+    "Práctica para trenes tempranos y conexiones con los aeropuertos, con una amplia oferta de hoteles. Tiene menos encanto, y las calles que rodean cualquier gran estación exigen el cuidado habitual con las bolsas."
+   ]
+  }
+ ],
+ "choose": [
+  "Alójate cerca de una parada de metro.",
+  "Piensa en el punto de salida de tus excursiones.",
+  "Decide entre vida nocturna o tranquilidad.",
+  "Consulta las fechas de los eventos, que afectan a los precios."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuál es la mejor zona de Milán para una primera visita?",
+   "a": "El centro o Brera si el presupuesto lo permite. Porta Venezia es una buena alternativa con transporte fácil."
+  },
+  {
+   "q": "¿Es conveniente alojarse cerca de Milano Centrale?",
+   "a": "Sí por el transporte. Elígela más por las conexiones que por el ambiente."
+  }
+ ]
+}

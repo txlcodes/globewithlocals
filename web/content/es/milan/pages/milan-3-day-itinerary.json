@@ -1,0 +1,46 @@
+{
+ "slug": "milan-3-day-itinerary",
+ "title": "Itinerario de 3 días en Milán",
+ "seoTitle": "Milán en 3 días: La Última Cena, Duomo, Brera, Navigli y lago de Como",
+ "description": "Un itinerario práctico de tres días en Milán: Duomo y La Scala, La Última Cena, Castillo Sforzesco, Brera y Navigli, y un día en el lago de Como.",
+ "intro": [
+  "Tres días te dan dos en la ciudad y uno fuera de ella.",
+  "Reserva primero La Última Cena y mueve los días siguientes para que encaje su hora. Comprueba los días de cierre de cada museo antes de decidir el orden."
+ ],
+ "sections": [
+  {
+   "h": "Día 1: el centro",
+   "p": [
+    "Visita el Duomo y sus terrazas, atraviesa la Galería Vittorio Emanuele II hasta Piazza della Scala y ve el museo de La Scala. Termina con un aperitivo."
+   ]
+  },
+  {
+   "h": "Día 2: Leonardo, el castillo y los canales",
+   "p": [
+    "Ve La Última Cena a la hora reservada. Camina hasta el Castillo Sforzesco y el parque Sempione y sigue hasta Brera, con sus callejuelas y su pinacoteca. Pasa la velada en Navigli."
+   ]
+  },
+  {
+   "h": "Día 3: fuera de la ciudad",
+   "p": [
+    "Dedica un día al lago de Como. Si prefieres la montaña, elige St. Moritz con la línea del Bernina. Si prefieres quedarte, reserva una clase de cocina y visita el museo de la ciencia o San Siro."
+   ]
+  }
+ ],
+ "choose": [
+  "Fija primero la hora de La Última Cena.",
+  "Comprueba los días de cierre de los museos.",
+  "Deja una tarde libre.",
+  "Elige una excursión en lugar de dos."
+ ],
+ "faqs": [
+  {
+   "q": "¿Son suficientes tres días para Milán?",
+   "a": "Sí. Permiten ver con calma lo principal y dejan un día para los lagos."
+  },
+  {
+   "q": "¿Se puede ver Milán en un día?",
+   "a": "Puedes ver el Duomo, la Galería y La Scala, además de La Última Cena si tienes una reserva que encaje."
+  }
+ ]
+}

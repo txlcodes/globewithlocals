@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-milan-guide",
+ "title": "Unterwegs in Mailand und ab den Flughäfen",
+ "seoTitle": "Unterwegs in Mailand: Metro, Tram, Bahnhöfe und Flughafentransfers",
+ "description": "So kommen Sie in Mailand voran: Metro, Tram und zu Fuß, die wichtigsten Bahnhöfe und die Anreise ab den Flughäfen Malpensa, Linate und Bergamo.",
+ "intro": [
+  "In Mailand kommt man leicht herum: mit der Metro, einem ausgedehnten Tramnetz und in einem weitgehend ebenen Zentrum.",
+  "Fahrpreise und Fahrpläne ändern sich, prüfen Sie sie also bei den Betreibern."
+ ],
+ "sections": [
+  {
+   "h": "Metro, Tram und zu Fuß",
+   "p": [
+    "Die Metro ist der schnellste Weg quer durch die Stadt. Trams, darunter einige historische Holzwagen, sind eine angenehme Art, die Straßen zu sehen. Bewahren Sie Ihr Ticket auf, bis Sie das Netz verlassen haben."
+   ]
+  },
+  {
+   "h": "Flughäfen",
+   "p": [
+    "Von Malpensa fährt der Zug Malpensa Express zu den Bahnhöfen Cadorna und Centrale, außerdem verkehren Busse in die Stadt. Linate ist der nächstgelegene Flughafen und liegt an der Metrolinie M4. Bergamo Orio al Serio ist per Bus mit Mailand verbunden."
+   ]
+  },
+  {
+   "h": "Bahnhöfe",
+   "p": [
+    "Centrale, Porta Garibaldi und Cadorna bedienen unterschiedliche Strecken. Prüfen Sie, von welchem Ihr Zug oder Ihre Tour abfährt, und entwerten Sie Regionaltickets aus Papier vor dem Einsteigen, wo dies vorgeschrieben ist."
+   ]
+  },
+  {
+   "h": "Verkehrsbeschränkungen",
+   "p": [
+    "Im Zentrum gibt es gebührenpflichtige verkehrsbeschränkte Zonen. Wenn Sie mit dem Auto fahren, prüfen Sie vor der Einfahrt die aktuellen Regeln. Die meisten Besucher brauchen kein Auto."
+   ]
+  }
+ ],
+ "choose": [
+  "Prüfen Sie, welchen Flughafen Sie nutzen.",
+  "Prüfen Sie, von welchem Bahnhof Ihre Fahrt abgeht.",
+  "Kaufen Sie Tickets an offiziellen Automaten oder in offiziellen Apps.",
+  "Achten Sie in vollen Bahnhöfen und Trams auf Ihre Taschen."
+ ],
+ "faqs": [
+  {
+   "q": "Wie komme ich von Malpensa ins Zentrum von Mailand?",
+   "a": "Mit dem Zug Malpensa Express, dem Flughafenbus, per Taxi oder privatem Transfer. Prüfen Sie die aktuellen Fahrpläne."
+  },
+  {
+   "q": "Brauche ich in Mailand ein Auto?",
+   "a": "Nein. Mit Nahverkehr und zu Fuß erreichen Sie die ganze Stadt, und Tagesausflüge laufen per Zug oder Bus."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-milan-guide",
+ "title": "Cómo moverse por Milán y llegar desde los aeropuertos",
+ "seoTitle": "Moverse por Milán: metro, tranvías, estaciones y aeropuertos",
+ "description": "Cómo moverse por Milán: metro, tranvías y a pie, las principales estaciones de tren y cómo llegar desde los aeropuertos de Malpensa, Linate y Bérgamo.",
+ "intro": [
+  "Moverse por Milán es fácil: hay metro, una extensa red de tranvías y un centro casi todo llano.",
+  "Las tarifas y los horarios cambian, así que consúltalos con las compañías."
+ ],
+ "sections": [
+  {
+   "h": "Metro, tranvías y a pie",
+   "p": [
+    "El metro es la forma más rápida de cruzar la ciudad. Los tranvías, entre ellos algunos históricos de madera, son una manera agradable de ver las calles. Conserva el billete hasta que hayas salido de la red."
+   ]
+  },
+  {
+   "h": "Aeropuertos",
+   "p": [
+    "Desde Malpensa, el tren Malpensa Express llega a las estaciones de Cadorna y Centrale, y también hay autocares a la ciudad. Linate es el aeropuerto más cercano y está en la línea M4 del metro. Bérgamo Orio al Serio está conectado con Milán por autocar."
+   ]
+  },
+  {
+   "h": "Estaciones",
+   "p": [
+    "Centrale, Porta Garibaldi y Cadorna dan servicio a rutas distintas. Comprueba de cuál sale tu tren o tour, y valida los billetes regionales en papel antes de subir cuando sea obligatorio."
+   ]
+  },
+  {
+   "h": "Tráfico restringido",
+   "p": [
+    "El centro tiene zonas de tráfico restringido de pago. Si vas en coche, consulta las normas vigentes antes de entrar. La mayoría de los visitantes no necesita coche."
+   ]
+  }
+ ],
+ "choose": [
+  "Comprueba qué aeropuerto vas a usar.",
+  "Comprueba de qué estación sale tu viaje.",
+  "Compra los billetes en máquinas o aplicaciones oficiales.",
+  "Vigila tus bolsas en estaciones y tranvías llenos."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cómo voy de Malpensa al centro de Milán?",
+   "a": "En el tren Malpensa Express, en autocar del aeropuerto, o en taxi o traslado privado. Consulta los horarios vigentes."
+  },
+  {
+   "q": "¿Necesito coche en Milán?",
+   "a": "No. El transporte público y los paseos cubren la ciudad, y las excursiones se hacen en tren o autocar."
+  }
+ ]
+}

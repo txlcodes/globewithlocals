@@ -1,0 +1,46 @@
+{
+ "slug": "milan-3-day-itinerary",
+ "title": "Itinerario di 3 giorni a Milano",
+ "seoTitle": "Milano in 3 giorni: Cenacolo, Duomo, Brera, Navigli e Lago di Como",
+ "description": "Un itinerario pratico di tre giorni: Duomo e La Scala, il Cenacolo, il Castello Sforzesco, Brera e i Navigli, e una giornata sul Lago di Como.",
+ "intro": [
+  "Tre giorni ti permettono di passarne due in città e uno fuori.",
+  "Prenota prima il Cenacolo e sposta le giornate qui sotto in modo da far combaciare il suo orario. Controlla i giorni di chiusura di ogni museo prima di decidere l'ordine."
+ ],
+ "sections": [
+  {
+   "h": "Giorno 1: il centro",
+   "p": [
+    "Visita il Duomo e le sue terrazze, attraversa la Galleria Vittorio Emanuele II fino a Piazza della Scala e vedi il museo della Scala. Concludi con un aperitivo."
+   ]
+  },
+  {
+   "h": "Giorno 2: Leonardo, il castello e i canali",
+   "p": [
+    "Vedi il Cenacolo all'orario prenotato. Raggiungi a piedi il Castello Sforzesco e Parco Sempione, poi prosegui fino a Brera per le sue vie e la pinacoteca. Passa la serata sui Navigli."
+   ]
+  },
+  {
+   "h": "Giorno 3: fuori città",
+   "p": [
+    "Dedica una giornata al Lago di Como. Se preferisci la montagna, scegli St. Moritz con la linea del Bernina. Se invece vuoi restare, prenota un corso di cucina e visita il museo della scienza o San Siro."
+   ]
+  }
+ ],
+ "choose": [
+  "Fissa prima l'orario del Cenacolo.",
+  "Controlla i giorni di chiusura dei musei.",
+  "Tieni una serata libera.",
+  "Scegli una sola gita fuori porta invece di due."
+ ],
+ "faqs": [
+  {
+   "q": "Tre giorni bastano per Milano?",
+   "a": "Sì. Permettono di vedere con calma le attrazioni principali e lasciano un giorno per i laghi."
+  },
+  {
+   "q": "Si può vedere Milano in un giorno?",
+   "a": "Puoi vedere il Duomo, la Galleria e La Scala, più il Cenacolo se hai una prenotazione con un orario compatibile."
+  }
+ ]
+}

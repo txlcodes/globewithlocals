@@ -1,0 +1,52 @@
+{
+ "slug": "best-time-to-visit-milan",
+ "title": "La mejor época para visitar Milán, estación por estación",
+ "seoTitle": "Cuándo viajar a Milán: tiempo, gente, semana de la moda y del diseño",
+ "description": "Cuándo visitar Milán: el tiempo en cada estación, las semanas de la moda y del diseño, cierres de agosto y los meses ideales para lagos y montaña.",
+ "intro": [
+  "La primavera y el principio del otoño son las épocas más agradables para caminar y hacer excursiones.",
+  "Las grandes ferias y citas de la moda importan tanto como el tiempo, porque afectan a los precios del alojamiento."
+ ],
+ "sections": [
+  {
+   "h": "Primavera",
+   "p": [
+    "Temperaturas suaves y jardines que empiezan a florecer en los lagos. La feria del mueble y la Semana del Diseño, normalmente en abril, atraen a mucha gente y suben los precios de los hoteles."
+   ]
+  },
+  {
+   "h": "Verano",
+   "p": [
+    "Calor húmedo en la ciudad. Los lagos están muy concurridos, sobre todo los fines de semana. En agosto muchos milaneses se marchan y algunas tiendas y restaurantes independientes cierran por vacaciones."
+   ]
+  },
+  {
+   "h": "Otoño",
+   "p": [
+    "Septiembre y octubre son agradables, con la semana de la moda en septiembre. Noviembre suele ser gris y húmedo."
+   ]
+  },
+  {
+   "h": "Invierno",
+   "p": [
+    "Frío, a veces con niebla, y buen momento para los museos. La Scala suele inaugurar su temporada a principios de diciembre, en torno a la fiesta de Sant'Ambrogio. En invierno algunas villas, jardines y servicios de barco de los lagos se interrumpen o se reducen."
+   ]
+  }
+ ],
+ "choose": [
+  "Consulta el calendario de eventos antes de elegir fechas.",
+  "Elige primavera o principios de otoño para los lagos.",
+  "En invierno, confirma que las visitas de los lagos estén abiertas.",
+  "En verano, deja los museos para las horas de más calor."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuál es el mejor mes para visitar Milán?",
+   "a": "Mayo, junio, septiembre y octubre son buenas opciones, siempre que compruebes si hay grandes eventos."
+  },
+  {
+   "q": "¿Merece la pena visitar Milán en invierno?",
+   "a": "Sí por el arte, la ópera, la comida y las compras. Las excursiones a los lagos son más tranquilas, con menos sitios abiertos."
+  }
+ ]
+}

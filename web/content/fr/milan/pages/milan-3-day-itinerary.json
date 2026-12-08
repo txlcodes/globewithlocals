@@ -1,0 +1,46 @@
+{
+ "slug": "milan-3-day-itinerary",
+ "title": "Itinéraire de 3 jours à Milan",
+ "seoTitle": "3 jours à Milan : La Cène, Duomo, Brera, les Navigli et lac de Côme",
+ "description": "Un itinéraire pratique de trois jours à Milan : Duomo et La Scala, La Cène, château des Sforza, Brera et les Navigli, et une journée au lac de Côme.",
+ "intro": [
+  "Trois jours vous en laissent deux en ville et un à l'extérieur.",
+  "Réservez d'abord La Cène, puis réorganisez les journées ci-dessous pour que son horaire convienne. Vérifiez les jours de fermeture de chaque musée avant d'arrêter l'ordre."
+ ],
+ "sections": [
+  {
+   "h": "Jour 1 : le centre",
+   "p": [
+    "Visitez le Duomo et ses terrasses, traversez la galerie Victor-Emmanuel II jusqu'à la Piazza della Scala et voyez le musée de La Scala. Terminez par un aperitivo."
+   ]
+  },
+  {
+   "h": "Jour 2 : Léonard, le château et les canaux",
+   "p": [
+    "Voyez La Cène à l'heure réservée. Gagnez à pied le château des Sforza et le parc Sempione, puis Brera pour ses ruelles et sa pinacothèque. Passez la soirée sur les Navigli."
+   ]
+  },
+  {
+   "h": "Jour 3 : hors de la ville",
+   "p": [
+    "Offrez-vous une journée au lac de Côme. Si vous préférez la montagne, choisissez Saint-Moritz avec la ligne de la Bernina. Si vous préférez rester, réservez un cours de cuisine et visitez le musée des sciences ou San Siro."
+   ]
+  }
+ ],
+ "choose": [
+  "Fixez d'abord l'heure de La Cène.",
+  "Vérifiez les jours de fermeture des musées.",
+  "Gardez une soirée libre.",
+  "Choisissez une seule excursion plutôt que deux."
+ ],
+ "faqs": [
+  {
+   "q": "Trois jours suffisent-ils pour Milan ?",
+   "a": "Oui. Ils permettent de voir confortablement les principaux sites et laissent une journée pour les lacs."
+  },
+  {
+   "q": "Peut-on voir Milan en une journée ?",
+   "a": "Vous pouvez voir le Duomo, la Galleria et La Scala, ainsi que La Cène si vous avez une réservation compatible."
+  }
+ ]
+}

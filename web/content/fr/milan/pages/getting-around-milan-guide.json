@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-milan-guide",
+ "title": "Se déplacer à Milan et depuis les aéroports",
+ "seoTitle": "Se déplacer à Milan : métro, tramways, gares et transferts aéroport",
+ "description": "Comment se déplacer à Milan : métro, tramways et marche, les principales gares et comment rejoindre la ville depuis les aéroports de Malpensa, Linate et Bergame.",
+ "intro": [
+  "Il est facile de circuler à Milan : un métro, un vaste réseau de tramways et un centre essentiellement plat.",
+  "Les tarifs et les horaires changent, vérifiez-les auprès des opérateurs."
+ ],
+ "sections": [
+  {
+   "h": "Métro, tramways et marche",
+   "p": [
+    "Le métro est le moyen le plus rapide de traverser la ville. Les tramways, dont quelques anciennes voitures en bois, sont une façon agréable de voir les rues. Conservez votre ticket jusqu'à la sortie du réseau."
+   ]
+  },
+  {
+   "h": "Les aéroports",
+   "p": [
+    "Depuis Malpensa, le train Malpensa Express dessert les gares de Cadorna et Centrale, et des autocars rejoignent aussi la ville. Linate est l'aéroport le plus proche et se trouve sur la ligne de métro M4. Bergame Orio al Serio est relié à Milan par autocar."
+   ]
+  },
+  {
+   "h": "Les gares",
+   "p": [
+    "Centrale, Porta Garibaldi et Cadorna desservent des lignes différentes. Vérifiez de laquelle part votre train ou votre excursion, et compostez les billets régionaux en papier avant de monter lorsque c'est exigé."
+   ]
+  },
+  {
+   "h": "Circulation restreinte",
+   "p": [
+    "Le centre comporte des zones à trafic limité avec péage. Si vous conduisez, vérifiez les règles en vigueur avant d'y entrer. La plupart des visiteurs n'ont pas besoin de voiture."
+   ]
+  }
+ ],
+ "choose": [
+  "Vérifiez quel aéroport vous utilisez.",
+  "Vérifiez de quelle gare part votre trajet.",
+  "Achetez vos billets aux distributeurs ou sur les applications officielles.",
+  "Surveillez vos sacs dans les gares et tramways bondés."
+ ],
+ "faqs": [
+  {
+   "q": "Comment aller de Malpensa au centre de Milan ?",
+   "a": "Par le train Malpensa Express, en autocar d'aéroport, en taxi ou en transfert privé. Vérifiez les horaires en vigueur."
+  },
+  {
+   "q": "Faut-il une voiture à Milan ?",
+   "a": "Non. Les transports en commun et la marche suffisent pour la ville, et les excursions se font en train ou en autocar."
+  }
+ ]
+}
