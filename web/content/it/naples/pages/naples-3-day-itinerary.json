@@ -1,0 +1,52 @@
+{
+ "slug": "naples-3-day-itinerary",
+ "title": "Itinerario di 3 giorni a Napoli",
+ "seoTitle": "Itinerario di 3 giorni a Napoli: centro storico, Pompei e Costiera Amalfitana o Capri",
+ "description": "Un piano di tre giorni per Napoli: centro storico e cibo il primo giorno, Pompei e Vesuvio il secondo, Costiera Amalfitana o Capri il terzo.",
+ "intro": [
+  "Tre giorni ti permettono di vedere la città e due delle sue grandi escursioni. Questo piano bilancia visite, cibo e tempi di spostamento.",
+  "Scambia i giorni per adattarli al meteo e agli orari dei biglietti."
+ ],
+ "sections": [
+  {
+   "h": "Giorno 1: la città vecchia",
+   "p": [
+    "Cammina per Spaccanapoli e il centro storico, visita il Duomo o il museo archeologico e mangia una pizza a pranzo. La sera passeggia sul lungomare vicino a Castel dell'Ovo."
+   ]
+  },
+  {
+   "h": "Giorno 2: Pompei e Vesuvio",
+   "p": [
+    "Fai una visita guidata a Pompei al mattino, poi prosegui verso il vulcano o una cantina sulle sue pendici. Rientra a Napoli per cena."
+   ]
+  },
+  {
+   "h": "Giorno 3: costa o isola",
+   "p": [
+    "Scegli la Costiera Amalfitana per il paesaggio via terra o Capri per una giornata sull'acqua. Sono entrambe giornate lunghe, quindi parti presto."
+   ]
+  },
+  {
+   "h": "Se hai un quarto giorno",
+   "p": [
+    "Aggiungi Ercolano, la città sotterranea o un corso di cucina."
+   ]
+  }
+ ],
+ "choose": [
+  "Prenota prima le grandi gite in giornata.",
+  "Lascia flessibilità per il meteo.",
+  "Tieni leggera la prima serata.",
+  "Porta scarpe comode."
+ ],
+ "faqs": [
+  {
+   "q": "Tre giorni bastano per Napoli?",
+   "a": "Sì per una prima visita con due escursioni. Un quarto giorno aggiunge un po' di respiro."
+  },
+  {
+   "q": "Meglio alloggiare a Napoli o a Sorrento?",
+   "a": "Napoli è adatta a cultura e cibo. Sorrento è più tranquilla e più vicina alla costa."
+  }
+ ]
+}

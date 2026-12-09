@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-naples-guide",
+ "title": "Se déplacer à Naples",
+ "seoTitle": "Se déplacer à Naples : métro, Circumvesuviana, ferries, taxis et marche",
+ "description": "Comment se déplacer à Naples : métro et funiculaires, Circumvesuviana vers Pompéi et Sorrente, ferries vers les îles, taxis et conseils de sécurité.",
+ "intro": [
+  "Le centre de Naples se parcourt à pied, et les transports en commun couvrent le reste. Les trains et les ferries vers Pompéi, Sorrente et les îles partent d'ici.",
+  "Consultez les horaires et les règles de billetterie actuels sur les sites des opérateurs officiels."
+ ],
+ "sections": [
+  {
+   "h": "Métro et funiculaires",
+   "p": [
+    "Le métro relie la gare, le centre et les quartiers périphériques, et des funiculaires montent à Vomero. Certaines stations sont décorées comme de l'art public."
+   ]
+  },
+  {
+   "h": "Trains vers Pompéi et Sorrente",
+   "p": [
+    "La Circumvesuviana relie Naples à Herculanum, Pompéi et Sorrente. Elle peut être bondée, gardez donc vos sacs près de vous."
+   ]
+  },
+  {
+   "h": "Ferries et bateaux",
+   "p": [
+    "Les ferries pour Capri, Ischia et Procida partent du port. Les services dépendent de la saison et de la mer."
+   ]
+  },
+  {
+   "h": "Taxis et sécurité",
+   "p": [
+    "Utilisez les taxis officiels, demandez le tarif avant de monter et gardez vos objets de valeur hors de vue, surtout dans les trains bondés."
+   ]
+  }
+ ],
+ "choose": [
+  "Achetez vos billets aux distributeurs officiels.",
+  "Compostez-les là où c'est requis.",
+  "Prévoyez du temps supplémentaire en cas de retard.",
+  "Gardez vos sacs devant vous."
+ ],
+ "faqs": [
+  {
+   "q": "Faut-il une voiture à Naples ?",
+   "a": "Non. Conduire est difficile et les places de stationnement sont rares. Utilisez les trains, les ferries ou une visite avec transport."
+  },
+  {
+   "q": "Les transports en commun sont-ils sûrs ?",
+   "a": "Oui, avec les précautions habituelles. Méfiez-vous des pickpockets dans la foule."
+  }
+ ]
+}

@@ -26,8 +26,8 @@ const COUNTRY_META: Record<string, {
   cities: { name: string; slug: string; image: string; tagline: string }[];
 }> = {
   italy: {
-    title: 'Italy Tours & Experiences | Rome, Florence, Venice & Milan | GlobeWithLocals',
-    description: 'Book Italy tours and tickets in Rome, Florence, Venice and Milan: skip-the-line Colosseum and Vatican entry, Uffizi and Duomo visits, gondola and lagoon trips, Last Supper tours and Tuscan day trips.',
+    title: 'Italy Tours & Experiences | Rome, Florence, Venice, Milan & Naples | GlobeWithLocals',
+    description: 'Book Italy tours and tickets in Rome, Florence, Venice, Milan and Naples: skip-the-line Colosseum and Vatican entry, Uffizi and Duomo visits, gondola and lagoon trips, Last Supper tours, Pompeii and Amalfi Coast trips and Tuscan day trips.',
     cities: [
       { name: 'Rome', slug: 'rome', image: 'https://images.globewithlocals.com/site/city-rome/1600.webp', tagline: 'The Colosseum, the Vatican and the Roman Forum' },
       { name: 'Florence', slug: 'florence', image: 'https://images.globewithlocals.com/site/city-florence/1600.webp', tagline: 'The Uffizi, the Duomo and Tuscan day trips' },

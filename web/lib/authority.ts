@@ -23,6 +23,7 @@ import { GUIDE_PAGES } from './authorityGuides';
 import { FLORENCE_PAGES } from './authorityFlorence';
 import { VENICE_PAGES } from './authorityVenice';
 import { MILAN_PAGES } from './authorityMilan';
+import { NAPLES_PAGES } from './authorityNaples';
 
 const R = { country: 'italy', city: 'rome' };
 
@@ -353,6 +354,7 @@ export const AUTHORITY_PAGES: AuthorityPage[] = [
   ...FLORENCE_PAGES,
   ...VENICE_PAGES,
   ...MILAN_PAGES,
+  ...NAPLES_PAGES,
 ];
 
 export const AUTH_BY_CITY: Record<string, { name: string; slug: string; image: string }[]> = {

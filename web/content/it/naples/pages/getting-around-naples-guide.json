@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-naples-guide",
+ "title": "Come spostarsi a Napoli",
+ "seoTitle": "Come spostarsi a Napoli: metropolitana, Circumvesuviana, traghetti, taxi e a piedi",
+ "description": "Come spostarsi a Napoli: metropolitana e funicolari, la Circumvesuviana per Pompei e Sorrento, i traghetti per le isole, taxi e consigli di sicurezza.",
+ "intro": [
+  "Il centro di Napoli si gira a piedi e i trasporti pubblici coprono il resto. I treni e i traghetti per Pompei, Sorrento e le isole partono da qui.",
+  "Controlla orari aggiornati e regole sui biglietti sui siti ufficiali degli operatori."
+ ],
+ "sections": [
+  {
+   "h": "Metropolitana e funicolari",
+   "p": [
+    "La metropolitana collega la stazione, il centro e i quartieri periferici, e le funicolari salgono al Vomero. Alcune stazioni sono decorate come opere d'arte pubblica."
+   ]
+  },
+  {
+   "h": "Treni per Pompei e Sorrento",
+   "p": [
+    "La Circumvesuviana collega Napoli a Ercolano, Pompei e Sorrento. Può essere affollata, quindi tieni le borse vicino a te."
+   ]
+  },
+  {
+   "h": "Traghetti e barche",
+   "p": [
+    "I traghetti per Capri, Ischia e Procida partono dal porto. I servizi dipendono dalla stagione e dal mare."
+   ]
+  },
+  {
+   "h": "Taxi e sicurezza",
+   "p": [
+    "Usa i taxi ufficiali, chiedi la tariffa prima di salire e tieni gli oggetti di valore fuori vista, soprattutto sui treni affollati."
+   ]
+  }
+ ],
+ "choose": [
+  "Compra i biglietti dalle macchinette ufficiali.",
+  "Convalida dove richiesto.",
+  "Prevedi tempo extra per i ritardi.",
+  "Tieni le borse davanti a te."
+ ],
+ "faqs": [
+  {
+   "q": "Serve l'auto a Napoli?",
+   "a": "No. Guidare è difficile e i parcheggi scarseggiano. Usa treni, traghetti o un tour con trasporto."
+  },
+  {
+   "q": "I trasporti pubblici sono sicuri?",
+   "a": "Sì, con la normale attenzione. Occhio ai borseggiatori tra la folla."
+  }
+ ]
+}

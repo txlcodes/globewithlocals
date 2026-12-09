@@ -3,7 +3,7 @@ import { ITINERARY_COUNTRIES, getItinerarySlugs } from '@/lib/itineraries';
 
 const H = 'https://www.globewithlocals.com';
 const COUNTRIES: Record<string, string[]> = {
-  italy: ['rome', 'florence', 'venice', 'milan'],
+  italy: ['rome', 'florence', 'venice', 'milan', 'naples'],
   spain: ['madrid', 'barcelona', 'seville', 'valencia', 'granada'],
   france: ['paris'],
   portugal: ['lisbon', 'porto'],

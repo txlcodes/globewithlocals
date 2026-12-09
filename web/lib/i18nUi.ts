@@ -61,6 +61,17 @@ const MILAN: Record<Lang, Record<string, string>> = {
     hubDesc: 'I tour di Milano con più recensioni: Duomo e terrazze, Cenacolo, Castello Sforzesco, La Scala, San Siro e Lago di Como, con prezzi aggiornati.' },
 };
 
-const BY_CITY: Partial<Record<City, Record<Lang, Record<string, string>>>> = { venice: VENICE, rome: ROME, milan: MILAN };
+const NAPLES: Record<Lang, Record<string, string>> = {
+  fr: { hubLink: 'Visites à Naples', hubTitle: 'Meilleures visites à Naples : Pompéi, Vésuve, côte amalfitaine et gastronomie', hubH1: 'Les meilleures visites à Naples', guides: 'Guides de Naples',
+    hubDesc: 'Les visites de Naples les plus commentées : Pompéi, Herculanum, Vésuve, côte amalfitaine, Capri, pizza et centre historique, avec les prix à jour.' },
+  de: { hubLink: 'Touren in Neapel', hubTitle: 'Die besten Touren in Neapel: Pompeji, Vesuv, Amalfiküste und Kulinarik', hubH1: 'Die besten Touren in Neapel', guides: 'Neapel-Ratgeber',
+    hubDesc: 'Die meistbewerteten Touren in Neapel: Pompeji, Herculaneum, Vesuv, Amalfiküste, Capri, Pizza und Altstadt, mit aktuellen Preisen.' },
+  es: { hubLink: 'Tours en Nápoles', hubTitle: 'Los mejores tours en Nápoles: Pompeya, Vesubio, costa amalfitana y gastronomía', hubH1: 'Los mejores tours en Nápoles', guides: 'Guías de Nápoles',
+    hubDesc: 'Los tours de Nápoles con más opiniones: Pompeya, Herculano, Vesubio, costa amalfitana, Capri, pizza y centro histórico, con precios actualizados.' },
+  it: { hubLink: 'Tour a Napoli', hubTitle: 'I migliori tour a Napoli: Pompei, Vesuvio, Costiera Amalfitana e gastronomia', hubH1: 'I migliori tour a Napoli', guides: 'Guide di Napoli',
+    hubDesc: 'I tour di Napoli con più recensioni: Pompei, Ercolano, Vesuvio, Costiera Amalfitana, Capri, pizza e centro storico, con prezzi aggiornati.' },
+};
+
+const BY_CITY: Partial<Record<City, Record<Lang, Record<string, string>>>> = { venice: VENICE, rome: ROME, milan: MILAN, naples: NAPLES };
 
 export const ui = (l: Lang, city: City = 'florence'): Record<string, string> => ({ ...UI[l], ...BY_CITY[city]?.[l] });

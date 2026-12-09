@@ -1,0 +1,73 @@
+{
+ "slug": "street-food-stroll-through-central-naples",
+ "title": "Balade street food dans le centre de Naples",
+ "shortDescription": "Deux heures à pied de la place Municipio à la place Carità avec un guide local : snacks napolitains classiques, grandes places et marchés de la ville.",
+ "description": "Cette promenade de deux heures relie les grandes places du centre de Naples à la cuisine que les habitants mangent sur le pouce. Un guide local vous conduit à pied, vous explique ce que vous voyez de l'extérieur et s'arrête pour des dégustations en chemin.\n\nVous commencez place Municipio, dominée par le château du Maschio Angioino et proche du port. La via San Carlo vous mène ensuite à la galerie Umberto Ier, une galerie de style Liberty avec une haute coupole de verre, des boutiques et des cafés. Au-delà se trouve la place du Plébiscite, avec le palais royal d'un côté et l'église San Francesco di Paola de l'autre, un excellent endroit pour les photos.\n\nL'itinéraire se poursuit le long de la via Toledo, la longue rue commerçante où ateliers d'artisans, petites boutiques et musiciens de rue ajoutent à l'ambiance. Un temps fort est le marché de la Pignasecca, un mélange animé de couleurs et d'odeurs avec des produits frais, des fruits de mer et des étals de snacks. La promenade se termine place Carità, où le Naples historique et le Naples moderne se rencontrent.\n\nAu menu de la dégustation, vous goûterez une pizza a portafoglio, pliée pour se manger à la main, une frittatina, une pâtisserie sfogliatella et un espresso. Vous avez aussi une boisson, avec la possibilité de goûter une limonata servie à la façon locale traditionnelle.\n\nNotez que tous les sites de ce parcours se voient uniquement de l'extérieur et qu'aucun billet de musée ou de monument n'est nécessaire. Les repas ou boissons supplémentaires en plus de ceux indiqués, les pourboires et les transferts ne sont pas compris dans le prix. Portez des chaussures confortables, car vous serez debout pendant les deux heures.",
+ "highlights": [
+  "Promenade guidée avec un habitant dans le centre de Naples",
+  "Goûter une sfogliatella, une frittatina et une pizza a portafoglio",
+  "Parcourir l'animé marché de la Pignasecca",
+  "Voir la galerie Umberto Ier et la place du Plébiscite",
+  "Goûter la limonade napolitaine traditionnelle"
+ ],
+ "itinerary": [
+  {
+   "title": "Place Municipio",
+   "description": "Commencez sur la place à côté du château du Maschio Angioino, près du port."
+  },
+  {
+   "title": "Via San Carlo et galerie Umberto Ier",
+   "description": "Rejoignez à pied la galerie de style Liberty à coupole de verre, remplie de boutiques et de cafés."
+  },
+  {
+   "title": "Place du Plébiscite",
+   "description": "Traversez la vaste place, avec le palais royal d'un côté et une église à coupole en face."
+  },
+  {
+   "title": "Via Toledo et marché de la Pignasecca",
+   "description": "Suivez la rue commerçante animée jusqu'à un marché vivant où l'on goûte de la street food."
+  },
+  {
+   "title": "Place Carità",
+   "description": "Terminez la promenade sur une place animée où le Naples ancien et moderne se rencontrent."
+  }
+ ],
+ "inclusions": [
+  "Guide local professionnel",
+  "Visite à pied des principaux quartiers de Naples (visites extérieures uniquement)",
+  "Pizza a portafoglio",
+  "Frittatina",
+  "Boisson (limonade comprise)",
+  "Sfogliatella",
+  "Café espresso"
+ ],
+ "exclusions": [
+  "Prise en charge/dépose",
+  "Pourboires",
+  "Billets d'entrée des monuments ou musées",
+  "Repas ou boissons supplémentaires en plus de ceux indiqués comme compris"
+ ],
+ "meetingPoint": "Piazza Municipio, Naples",
+ "faqs": [
+  {
+   "question": "Qu'est-ce que je vais goûter pendant cette promenade ?",
+   "answer": "Vous goûtez une pizza a portafoglio, une frittatina, une pâtisserie sfogliatella, un espresso et une boisson, avec la limonade comme choix rafraîchissant compris."
+  },
+  {
+   "question": "Entre-t-on dans des monuments ?",
+   "answer": "Non, toutes les visites de ce parcours se font uniquement de l'extérieur. L'accent est mis sur l'architecture, les rues et les saveurs : aucun billet de musée ou de monument n'est donc nécessaire."
+  },
+  {
+   "question": "Où commence et où se termine la promenade ?",
+   "answer": "Elle commence place Municipio et se termine place Carità, toutes deux dans le centre de Naples : aucun transport n'est donc nécessaire entre les deux."
+  },
+  {
+   "question": "Combien de temps dure la visite et quelle distance faut-il marcher ?",
+   "answer": "La visite dure environ deux heures à pied à travers le centre : des chaussures confortables sont donc recommandées et il faut s'attendre à être debout et à marcher la plupart du temps."
+  },
+  {
+   "question": "La prise en charge à l'hôtel est-elle proposée ?",
+   "answer": "La prise en charge et la dépose ne sont pas comprises. Prévoyez de rejoindre par vos propres moyens la place de départ et servez-vous des informations de la confirmation pour trouver le lieu exact."
+  }
+ ]
+}

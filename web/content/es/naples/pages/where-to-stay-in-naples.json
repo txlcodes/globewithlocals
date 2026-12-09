@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-naples",
+ "title": "Dónde alojarse en Nápoles",
+ "seoTitle": "Dónde alojarse en Nápoles: las mejores zonas para visitas, comida y excursiones",
+ "description": "Dónde alojarse en Nápoles: el centro histórico, Chiaia, el paseo marítimo, la zona de la estación y el Vomero, y cuál encaja con tu viaje.",
+ "intro": [
+  "Nápoles es extensa y cada zona tiene un ambiente distinto. Elige según lo que más te importe: monumentos, tranquilidad, comida o transporte.",
+  "Consulta tú mismo los datos actuales de los hoteles, ya que nosotros no vendemos habitaciones."
+ ],
+ "sections": [
+  {
+   "h": "Centro histórico",
+   "p": [
+    "Justo entre los principales monumentos, animado y ruidoso. Lo mejor para quienes visitan la ciudad por primera vez y quieren ir a todas partes a pie."
+   ]
+  },
+  {
+   "h": "Chiaia y el paseo marítimo",
+   "p": [
+    "Más tranquilo y elegante, con tiendas, el paseo junto al mar y vistas de la bahía. Una buena base para parejas."
+   ]
+  },
+  {
+   "h": "Cerca de la estación central",
+   "p": [
+    "Práctico para los trenes a Pompeya y Sorrento y a menudo más barato, pero el entorno es más duro."
+   ]
+  },
+  {
+   "h": "Vomero",
+   "p": [
+    "Una colina residencial con vistas y un ambiente más tranquilo, conectada con el centro por funicular y metro."
+   ]
+  }
+ ],
+ "choose": [
+  "Elige según tus necesidades de transporte.",
+  "Comprueba el nivel de ruido.",
+  "Lee reseñas recientes.",
+  "Ten en cuenta la hora de llegada si es de noche."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuál es la mejor zona para alojarse en Nápoles?",
+   "a": "El centro histórico o Chiaia para la mayoría de quienes visitan la ciudad por primera vez."
+  },
+  {
+   "q": "¿Es mejor alojarse en Nápoles o en Sorrento?",
+   "a": "Nápoles para la cultura y la comida, Sorrento para una base más tranquila en la costa."
+  }
+ ]
+}

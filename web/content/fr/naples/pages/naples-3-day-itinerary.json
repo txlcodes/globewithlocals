@@ -1,0 +1,52 @@
+{
+ "slug": "naples-3-day-itinerary",
+ "title": "Naples en 3 jours : itinéraire",
+ "seoTitle": "Naples en 3 jours : vieille ville, Pompéi et côte amalfitaine ou Capri",
+ "description": "Un programme de trois jours à Naples : centre historique et gastronomie le premier jour, Pompéi et le Vésuve le deuxième, côte amalfitaine ou Capri le troisième.",
+ "intro": [
+  "Trois jours vous donnent la ville et deux de ses grandes excursions. Ce programme équilibre visites, repas et temps de trajet.",
+  "Changez l'ordre des jours selon la météo et les horaires des billets."
+ ],
+ "sections": [
+  {
+   "h": "Jour 1 : la vieille ville",
+   "p": [
+    "Parcourez Spaccanapoli et le centre historique, visitez la cathédrale ou le musée archéologique, et mangez une pizza à midi. Le soir, promenez-vous sur le front de mer près du Castel dell'Ovo."
+   ]
+  },
+  {
+   "h": "Jour 2 : Pompéi et le Vésuve",
+   "p": [
+    "Faites une visite guidée de Pompéi le matin, puis poursuivez vers le volcan ou un domaine viticole sur ses pentes. Retour à Naples pour le dîner."
+   ]
+  },
+  {
+   "h": "Jour 3 : côte ou île",
+   "p": [
+    "Choisissez la côte amalfitaine pour les paysages par la route, ou Capri pour une journée sur l'eau. Les deux font de longues journées : partez tôt."
+   ]
+  },
+  {
+   "h": "Si vous avez un quatrième jour",
+   "p": [
+    "Ajoutez Herculanum, la ville souterraine ou un cours de cuisine."
+   ]
+  }
+ ],
+ "choose": [
+  "Réservez d'abord les grandes excursions.",
+  "Laissez de la souplesse pour la météo.",
+  "Gardez la première soirée légère.",
+  "Prévoyez des chaussures confortables."
+ ],
+ "faqs": [
+  {
+   "q": "Trois jours suffisent-ils pour Naples ?",
+   "a": "Oui pour une première visite avec deux excursions. Un quatrième jour laisse plus de marge."
+  },
+  {
+   "q": "Vaut-il mieux loger à Naples ou à Sorrente ?",
+   "a": "Naples convient à la culture et à la gastronomie. Sorrente est plus calme et plus proche de la côte."
+  }
+ ]
+}

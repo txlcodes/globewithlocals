@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-naples-guide",
+ "title": "Unterwegs in Neapel",
+ "seoTitle": "Unterwegs in Neapel: Metro, Circumvesuviana, Fähren, Taxis und zu Fuß",
+ "description": "So kommen Sie in Neapel herum: Metro und Standseilbahnen, die Circumvesuviana nach Pompeji und Sorrent, Fähren zu den Inseln, Taxis und Sicherheitstipps.",
+ "intro": [
+  "Das Zentrum von Neapel ist zu Fuß gut erkundbar, und der öffentliche Nahverkehr deckt den Rest ab. Die Züge und Fähren nach Pompeji, Sorrent und zu den Inseln starten hier.",
+  "Prüfen Sie aktuelle Fahrpläne und Ticketregeln auf den Websites der offiziellen Betreiber."
+ ],
+ "sections": [
+  {
+   "h": "Metro und Standseilbahnen",
+   "p": [
+    "Die Metro verbindet den Bahnhof, das Zentrum und die äußeren Viertel, und Standseilbahnen führen hinauf nach Vomero. Manche Stationen sind als öffentliche Kunst gestaltet."
+   ]
+  },
+  {
+   "h": "Züge nach Pompeji und Sorrent",
+   "p": [
+    "Die Circumvesuviana fährt von Neapel nach Herculaneum, Pompeji und Sorrent. Sie kann voll sein, halten Sie Ihre Taschen daher dicht bei sich."
+   ]
+  },
+  {
+   "h": "Fähren und Boote",
+   "p": [
+    "Die Fähren nach Capri, Ischia und Procida legen im Hafen ab. Die Verbindungen hängen von der Jahreszeit und vom Seegang ab."
+   ]
+  },
+  {
+   "h": "Taxis und Sicherheit",
+   "p": [
+    "Nutzen Sie offizielle Taxis, fragen Sie vor dem Einsteigen nach dem Fahrpreis und halten Sie Wertsachen außer Sicht, besonders in vollen Zügen."
+   ]
+  }
+ ],
+ "choose": [
+  "Kaufen Sie Tickets an offiziellen Automaten.",
+  "Entwerten Sie, wo es vorgeschrieben ist.",
+  "Planen Sie zusätzliche Zeit für Verspätungen ein.",
+  "Tragen Sie Taschen vor dem Körper."
+ ],
+ "faqs": [
+  {
+   "q": "Brauche ich in Neapel ein Auto?",
+   "a": "Nein. Autofahren ist schwierig, und Parkplätze sind knapp. Nutzen Sie Züge, Fähren oder eine Tour mit Transport."
+  },
+  {
+   "q": "Sind die öffentlichen Verkehrsmittel sicher?",
+   "a": "Ja, mit der üblichen Vorsicht. Achten Sie im Gedränge auf Taschendiebe."
+  }
+ ]
+}

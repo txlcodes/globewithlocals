@@ -1,0 +1,52 @@
+{
+ "slug": "naples-3-day-itinerary",
+ "title": "Itinerario de 3 días en Nápoles",
+ "seoTitle": "Itinerario de 3 días en Nápoles: casco antiguo, Pompeya y la costa amalfitana o Capri",
+ "description": "Un plan de tres días en Nápoles: el centro histórico y la comida el primer día, Pompeya y el Vesubio el segundo, y la costa amalfitana o Capri el tercero.",
+ "intro": [
+  "Tres días te dan la ciudad y dos de sus grandes excursiones. Este plan equilibra visitas, comida y tiempo de desplazamiento.",
+  "Cambia el orden de los días según el tiempo y los horarios de las entradas."
+ ],
+ "sections": [
+  {
+   "h": "Día 1: la ciudad antigua",
+   "p": [
+    "Recorre Spaccanapoli y el centro histórico, visita la catedral o el museo arqueológico y come pizza. Por la tarde, pasea por el paseo marítimo cerca del Castel dell’Ovo."
+   ]
+  },
+  {
+   "h": "Día 2: Pompeya y el Vesubio",
+   "p": [
+    "Haz una visita guiada a Pompeya por la mañana y sigue después hacia el volcán o una bodega en sus laderas. Vuelve a Nápoles para cenar."
+   ]
+  },
+  {
+   "h": "Día 3: costa o isla",
+   "p": [
+    "Elige la costa amalfitana para disfrutar del paisaje por carretera o Capri para pasar un día en el agua. Ambos son días largos, así que sal temprano."
+   ]
+  },
+  {
+   "h": "Si tienes un cuarto día",
+   "p": [
+    "Añade Herculano, la ciudad subterránea o una clase de cocina."
+   ]
+  }
+ ],
+ "choose": [
+  "Reserva primero las grandes excursiones.",
+  "Deja margen por si cambia el tiempo.",
+  "Mantén suave la primera tarde.",
+  "Lleva calzado cómodo."
+ ],
+ "faqs": [
+  {
+   "q": "¿Bastan tres días para Nápoles?",
+   "a": "Sí, para una primera visita con dos excursiones. Un cuarto día aporta más margen."
+  },
+  {
+   "q": "¿Es mejor alojarse en Nápoles o en Sorrento?",
+   "a": "Nápoles va bien para la cultura y la comida. Sorrento es más tranquila y está más cerca de la costa."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-naples",
+ "title": "Où loger à Naples",
+ "seoTitle": "Où loger à Naples : meilleurs quartiers pour les visites, la gastronomie et les excursions",
+ "description": "Où loger à Naples : centre historique, Chiaia, front de mer, quartier de la gare et Vomero, et lequel convient à votre séjour.",
+ "intro": [
+  "Naples est étendue, et chaque quartier a son ambiance. Choisissez selon ce qui compte le plus : les sites, le calme, la gastronomie ou les transports.",
+  "Vérifiez vous-même les détails des hôtels, car nous ne vendons pas de chambres."
+ ],
+ "sections": [
+  {
+   "h": "Centre historique",
+   "p": [
+    "Au cœur des principaux sites, animé et bruyant. Idéal pour les voyageurs qui viennent pour la première fois et veulent tout faire à pied."
+   ]
+  },
+  {
+   "h": "Chiaia et le front de mer",
+   "p": [
+    "Plus calme et plus élégant, avec des boutiques, la promenade du bord de mer et des vues sur la baie. Une bonne base pour les couples."
+   ]
+  },
+  {
+   "h": "Près de la gare centrale",
+   "p": [
+    "Pratique pour les trains vers Pompéi et Sorrente et souvent moins cher, mais les environs sont plus rudes."
+   ]
+  },
+  {
+   "h": "Vomero",
+   "p": [
+    "Une colline résidentielle avec des vues et une ambiance plus tranquille, reliée au centre par le funiculaire et le métro."
+   ]
+  }
+ ],
+ "choose": [
+  "Choisissez selon vos besoins de transport.",
+  "Vérifiez le niveau de bruit.",
+  "Lisez les avis récents.",
+  "Pensez à votre heure d'arrivée, surtout de nuit."
+ ],
+ "faqs": [
+  {
+   "q": "Quel est le meilleur quartier pour loger à Naples ?",
+   "a": "Le centre historique ou Chiaia pour la plupart des voyageurs qui viennent pour la première fois."
+  },
+  {
+   "q": "Vaut-il mieux loger à Naples ou à Sorrente ?",
+   "a": "Naples pour la culture et la gastronomie, Sorrente pour une base plus calme sur la côte."
+  }
+ ]
+}

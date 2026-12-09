@@ -1,0 +1,73 @@
+{
+ "slug": "street-food-stroll-through-central-naples",
+ "title": "Paseo de comida callejera por el centro de Nápoles",
+ "shortDescription": "Paseo de dos horas con guía local de la plaza del Municipio a la plaza Carità, con tentempiés napolitanos clásicos, plazas y mercados conocidos.",
+ "description": "Este paseo de dos horas une las grandes plazas del centro de Nápoles con la comida que los napolitanos toman sobre la marcha. Un guía local te lleva a pie, explicando lo que ves desde fuera y haciendo pausas para degustar por el camino.\n\nEmpiezas en la plaza del Municipio (Piazza Municipio), dominada por el castillo del Maschio Angioino y cerca del puerto. La Via San Carlo te lleva después a la Galleria Umberto I, una galería de estilo Liberty con una alta cúpula de cristal, tiendas y cafés. Más allá queda la plaza del Plebiscito, con el palacio real a un lado y la iglesia de San Francesco di Paola al otro, un excelente lugar para hacer fotos.\n\nLa ruta sigue por la Via Toledo, la larga calle comercial donde talleres de artesanía, pequeñas boutiques y músicos callejeros añaden ambiente. Uno de los puntos fuertes es el mercado de Pignasecca, una mezcla animada de color y aroma con productos frescos, marisco y puestos de comida para llevar. El paseo termina en la plaza Carità, donde se encuentran la Nápoles histórica y la moderna.\n\nEn el menú de degustación probarás una pizza a portafoglio, doblada para comerla con la mano, una frittatina, una sfogliatella y un espresso. También recibes una bebida, con la posibilidad de probar la limonata servida al estilo tradicional de la zona.\n\nTen en cuenta que todos los lugares de esta ruta se ven solo desde fuera y no hacen falta entradas a museos ni monumentos. La comida o bebida adicional a la indicada, las propinas y los traslados no forman parte del precio. Lleva calzado cómodo, ya que estarás de pie las dos horas completas.",
+ "highlights": [
+  "Paseo guiado con un local por el centro de Nápoles",
+  "Prueba una sfogliatella, una frittatina y pizza a portafoglio",
+  "Recorre el animado mercado de Pignasecca",
+  "Ve la Galleria Umberto I y la plaza del Plebiscito",
+  "Prueba la limonada tradicional napolitana"
+ ],
+ "itinerary": [
+  {
+   "title": "Piazza Municipio",
+   "description": "Empieza en la plaza junto al castillo del Maschio Angioino, cerca del puerto."
+  },
+  {
+   "title": "Via San Carlo y Galleria Umberto I",
+   "description": "Camina hasta la galería de estilo Liberty con cúpula de cristal, llena de tiendas y cafés."
+  },
+  {
+   "title": "Plaza del Plebiscito",
+   "description": "Cruza la inmensa plaza con el palacio real a un lado y una iglesia con cúpula enfrente."
+  },
+  {
+   "title": "Via Toledo y mercado de Pignasecca",
+   "description": "Sigue la animada calle comercial hasta un vibrante mercado donde se prueba comida callejera."
+  },
+  {
+   "title": "Plaza Carità",
+   "description": "Termina el paseo en una plaza animada donde se encuentran la Nápoles antigua y la moderna."
+  }
+ ],
+ "inclusions": [
+  "Guía local profesional",
+  "Paseo por las principales zonas de Nápoles (solo visitas exteriores)",
+  "Pizza a portafoglio",
+  "Frittatina",
+  "Bebida (limonada incluida)",
+  "Sfogliatella",
+  "Café espresso"
+ ],
+ "exclusions": [
+  "Recogida y regreso",
+  "Propinas",
+  "Entradas a monumentos o museos",
+  "Comida o bebida adicional a la indicada como incluida"
+ ],
+ "meetingPoint": "Piazza Municipio, Nápoles",
+ "faqs": [
+  {
+   "question": "¿Qué comida voy a probar en este paseo?",
+   "answer": "Pruebas pizza a portafoglio, una frittatina, una sfogliatella, un espresso y una bebida, con la limonada incluida como opción refrescante."
+  },
+  {
+   "question": "¿Entramos en algún monumento?",
+   "answer": "No, todas las visitas de esta ruta son solo exteriores. El enfoque está en la arquitectura, las calles y los sabores, por lo que no se necesitan entradas a museos ni monumentos."
+  },
+  {
+   "question": "¿Dónde empieza y termina el paseo?",
+   "answer": "Empieza en la plaza del Municipio y termina en la plaza Carità, ambas en el centro de Nápoles, así que no hace falta transporte entre ellas."
+  },
+  {
+   "question": "¿Cuánto dura la visita y cuánto se camina?",
+   "answer": "La visita dura unas dos horas a pie por el centro, por lo que se recomienda calzado cómodo y debes esperar estar de pie y caminando durante casi todo el tiempo."
+  },
+  {
+   "question": "¿Se ofrece recogida en el hotel?",
+   "answer": "La recogida y el regreso no están incluidos. Cuenta con llegar por tu cuenta a la plaza de inicio y usa los datos de la confirmación para encontrar el punto exacto."
+  }
+ ]
+}

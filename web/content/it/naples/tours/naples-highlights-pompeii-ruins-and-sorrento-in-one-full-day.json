@@ -1,0 +1,81 @@
+{
+ "slug": "naples-highlights-pompeii-ruins-and-sorrento-in-one-full-day",
+ "title": "I punti forti di Napoli, gli scavi di Pompei e Sorrento in un giorno",
+ "shortDescription": "Una giornata di nove ore in minibus tra giro di Napoli, visita guidata di Pompei con pranzo e un pomeriggio a Sorrento.",
+ "description": "Questo tour di un'intera giornata in piccolo gruppo collega tre luoghi molto diversi in un unico comodo giro. Al mattino un minibus ti ritira in hotel, al porto o alla stazione ferroviaria principale e passi circa due ore a vedere Napoli con una guida professionista. La prima tappa è il Duomo, dove puoi entrare nella cappella che custodisce il tesoro del patrono della città, San Gennaro, oltre alla basilica di Santa Restituta. Il viaggio prosegue oltre la piazza del Municipio fino al Maschio Angioino, costruito sotto la dinastia francese degli Angioini, poi sale sulla collina di Posillipo e alla chiesa di Sant'Antonio per un'ampia vista sulla città e sul golfo. Tornato in centro raggiungi Piazza del Plebiscito, dove vedi la facciata del Palazzo Reale, la chiesa neoclassica dedicata a San Francesco di Paola, la Galleria Umberto con il tetto di vetro e il teatro d'opera di San Carlo. La guida riempie il tragitto di informazioni su ogni luogo, così il giro in auto funziona come una vera introduzione alla città prima di lasciarla.\n\nPoi è la volta di Pompei, dove la guida ti accompagna nel Foro, alle terme, alla Casa dei Vettii e al Lupanare, tutti conservati dopo l'eruzione del 79 d.C. Segue un pranzo con pizza e una bevanda.\n\nNel pomeriggio percorri la costa verso Sorrento, passando per Castellammare di Stabia, le piccole spiagge vicino a Vico Equense e Seiano e i frutteti di limoni e aranci. Dopo una sosta panoramica a Meta di Sorrento, trascorri circa un'ora a Sorrento, passeggiando per i vicoli stretti e concludendo alla Villa Comunale con vista sul mare verso Punta Campanella e Capri. Il rientro a Napoli è verso le 17:15.",
+ "highlights": [
+  "Giro panoramico di Napoli con una guida professionista",
+  "Visita guidata agli scavi di Pompei",
+  "Biglietto di Pompei e pranzo con pizza inclusi",
+  "Percorso costiero panoramico fino a Sorrento",
+  "Circa un'ora per passeggiare tra i vicoli di Sorrento",
+  "Ritiro in hotel, al porto crociere o in stazione"
+ ],
+ "itinerary": [
+  {
+   "title": "Ritiro a Napoli",
+   "description": "Al mattino un minibus ti ritira in hotel, al porto o alla stazione ferroviaria principale e inizia il tour in minibus in piccolo gruppo."
+  },
+  {
+   "title": "Duomo e Cappella Reale",
+   "description": "La prima tappa è il Duomo, dove puoi visitare la cappella che custodisce il tesoro del santo e la basilica di Santa Restituta."
+  },
+  {
+   "title": "Castel Nuovo e panorama di Posillipo",
+   "description": "Passi davanti al castello vicino alla piazza del Municipio, poi prosegui verso Posillipo per un'ampia vista sulla città e sul golfo dalla chiesa di Sant'Antonio."
+  },
+  {
+   "title": "Piazza del Plebiscito",
+   "description": "Di nuovo in centro vedi l'esterno del palazzo, la chiesa neoclassica dedicata a San Francesco di Paola, la Galleria Umberto con il tetto di vetro e il teatro d'opera di San Carlo."
+  },
+  {
+   "title": "Visita guidata di Pompei",
+   "description": "Una guida ti porta al Foro, alle terme, alla Casa dei Vettii e al Lupanare nella città sepolta dall'eruzione del 79 d.C."
+  },
+  {
+   "title": "Pranzo con pizza",
+   "description": "Dopo Pompei c'è una breve pausa per un pranzo con pizza e una bevanda."
+  },
+  {
+   "title": "Percorso costiero verso Sorrento",
+   "description": "Viaggi lungo la costa passando per Castellammare di Stabia e per le località balneari di Vico Equense e Seiano, con una sosta panoramica a Meta di Sorrento."
+  },
+  {
+   "title": "Tempo a Sorrento",
+   "description": "Trascorri circa un'ora in città, passeggiando tra vicoli con negozi e botteghe, poi visiti la Villa Comunale con vista verso Capri prima di rientrare a Napoli verso le 17:15."
+  }
+ ],
+ "inclusions": [
+  "Ritiro e riaccompagnamento all'alloggio, al porto o alla stazione",
+  "Minivan o pullman condiviso con aria condizionata",
+  "Guida professionista",
+  "Biglietto d'ingresso a Pompei",
+  "Pranzo con pizza e una bevanda"
+ ],
+ "exclusions": [
+  "Mance"
+ ],
+ "meetingPoint": "Ritiro nel tuo hotel, al porto o alla stazione ferroviaria principale di Napoli",
+ "faqs": [
+  {
+   "question": "Quanto dura il tour di un'intera giornata?",
+   "answer": "Il tour dura circa nove ore, con il rientro a Napoli previsto verso le 17:15 dopo il tempo a Sorrento."
+  },
+  {
+   "question": "Dove vengo ritirato?",
+   "answer": "Puoi essere ritirato dal tuo alloggio, dal terminal crociere o dalla Stazione Centrale di Napoli e vieni riportato allo stesso tipo di luogo."
+  },
+  {
+   "question": "Il pranzo è incluso?",
+   "answer": "Sì, dopo la visita a Pompei sono inclusi un pranzo con pizza e una bevanda. Altro cibo, bevande extra e mance non sono coperti dal prezzo."
+  },
+  {
+   "question": "Il biglietto di Pompei è incluso?",
+   "answer": "Sì, il biglietto d'ingresso a Pompei è compreso nella prenotazione e una guida ti accompagna tra i principali punti di interesse del sito."
+  },
+  {
+   "question": "Quanto tempo passiamo a Sorrento?",
+   "answer": "Hai circa un'ora a Sorrento, tra i vicoli stretti con la tua guida, e concludi ai giardini della Villa Comunale con vista sul golfo."
+  }
+ ]
+}

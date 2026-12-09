@@ -1,0 +1,81 @@
+{
+ "slug": "naples-highlights-pompeii-ruins-and-sorrento-in-one-full-day",
+ "title": "Lo mejor de Nápoles, Pompeya y Sorrento en un día completo",
+ "shortDescription": "Jornada de nueve horas en minibús: recorrido por Nápoles, visita guiada a Pompeya con almuerzo y tarde en Sorrento.",
+ "description": "Este tour de día completo en grupo reducido une tres lugares muy distintos en un único circuito cómodo. Por la mañana un minibús te recoge en tu hotel, en el puerto o en la estación central, y dedicas unas dos horas a conocer Nápoles con un guía profesional. La primera parada es la catedral, donde puedes entrar en la capilla que guarda el tesoro del santo patrón de la ciudad, san Genaro, así como la basílica de Santa Restituta. El recorrido continúa por la plaza del Ayuntamiento hasta el Maschio Angioino, construido bajo la dinastía francesa de los Anjou, y después sube a la colina de Posillipo y a la iglesia de San Antonio para disfrutar de una amplia vista de la ciudad y la bahía. De vuelta en el centro llegas a la Piazza del Plebiscito, donde puedes ver la fachada del Palacio Real, la iglesia neoclásica dedicada a san Francisco de Paula, la Galleria Umberto con su techo de cristal y el teatro de ópera de San Carlo. Tu guía llena el trayecto de contexto sobre cada lugar, de modo que el recorrido funciona como una buena introducción a la ciudad antes de dejarla atrás.\n\nA continuación llega Pompeya, donde tu guía te lleva por el Foro, las termas, la Casa de los Vetii y el Lupanar, todos conservados tras la erupción del año 79 d. C. Después sigue un almuerzo de pizza con una bebida.\n\nPor la tarde sigues la costa de Sorrento, pasando por Castellammare di Stabia, pequeñas playas cerca de Vico Equense y Seiano y huertos de limoneros y naranjos. Tras una parada en un mirador en Meta di Sorrento, pasas aproximadamente una hora en Sorrento, paseando por sus callejuelas y terminando en la Villa Comunale con vistas al mar hacia Punta Campanella y Capri. El regreso a Nápoles es hacia las 17:15.",
+ "highlights": [
+  "Recorrido panorámico por Nápoles con un guía profesional",
+  "Visita guiada por las ruinas de Pompeya",
+  "Entrada a Pompeya y almuerzo de pizza incluidos",
+  "Recorrido costero panorámico hasta Sorrento",
+  "Aproximadamente una hora para pasear por las callejuelas de Sorrento",
+  "Recogida en el hotel, el puerto de cruceros o la estación"
+ ],
+ "itinerary": [
+  {
+   "title": "Recogida en Nápoles",
+   "description": "Por la mañana un minibús te recoge en tu hotel, en el puerto o en la estación central, y comienza el tour en minibús en grupo reducido."
+  },
+  {
+   "title": "La catedral y la Capilla Real",
+   "description": "Tu primera parada es la catedral, donde puedes visitar la capilla que guarda el tesoro del santo y la basílica de Santa Restituta."
+  },
+  {
+   "title": "Castel Nuovo y mirador de Posillipo",
+   "description": "Pasas junto al castillo cercano a la plaza del Ayuntamiento y continúas hasta Posillipo para disfrutar de una amplia vista de la ciudad y la bahía desde la iglesia de San Antonio."
+  },
+  {
+   "title": "Piazza del Plebiscito",
+   "description": "De vuelta en el centro ves el exterior del palacio, la iglesia neoclásica dedicada a san Francisco de Paula, la Galleria Umberto con techo de cristal y el teatro de ópera de San Carlo."
+  },
+  {
+   "title": "Visita guiada a Pompeya",
+   "description": "Un guía te lleva al Foro, las termas, la Casa de los Vetii y el Lupanar en la ciudad sepultada por la erupción del año 79 d. C."
+  },
+  {
+   "title": "Almuerzo de pizza",
+   "description": "Tras Pompeya hay una breve pausa para un almuerzo de pizza con una bebida."
+  },
+  {
+   "title": "Recorrido costero hasta Sorrento",
+   "description": "Viajas por la costa pasando por Castellammare di Stabia y las localidades playeras de Vico Equense y Seiano, con una parada en un mirador en Meta di Sorrento."
+  },
+  {
+   "title": "Tiempo en Sorrento",
+   "description": "Pasas aproximadamente una hora en la ciudad, paseando por callejuelas con tiendas y talleres, y después visitas la Villa Comunale para ver Capri antes de regresar a Nápoles hacia las 17:15."
+  }
+ ],
+ "inclusions": [
+  "Recogida y regreso en el alojamiento, el puerto o la estación",
+  "Minivan o autocar compartido con aire acondicionado",
+  "Guía profesional",
+  "Entrada a Pompeya",
+  "Almuerzo de pizza y una bebida"
+ ],
+ "exclusions": [
+  "Propinas"
+ ],
+ "meetingPoint": "Recogida en tu hotel, en el puerto o en la estación central de Nápoles",
+ "faqs": [
+  {
+   "question": "¿Cuánto dura el tour de día completo?",
+   "answer": "El tour dura unas nueve horas, con el regreso a Nápoles previsto hacia las 17:15 tras tu tiempo en Sorrento."
+  },
+  {
+   "question": "¿Dónde me recogen?",
+   "answer": "Puedes ser recogido en tu alojamiento, en la terminal de cruceros o en la estación central de Nápoles, y te devuelven al mismo tipo de lugar."
+  },
+  {
+   "question": "¿Está incluido el almuerzo?",
+   "answer": "Sí, un almuerzo de pizza y una bebida están incluidos tras la visita a Pompeya. Otra comida, bebidas extra y propinas no están cubiertas en el precio."
+  },
+  {
+   "question": "¿Está incluida la entrada a Pompeya?",
+   "answer": "Sí, tu entrada a Pompeya forma parte de la reserva, y un guía te acompaña por los puntos principales del yacimiento."
+  },
+  {
+   "question": "¿Cuánto tiempo pasamos en Sorrento?",
+   "answer": "Tienes aproximadamente una hora en Sorrento, paseando por sus calles estrechas con tu guía y terminando en los jardines de la Villa Comunale con vistas al golfo."
+  }
+ ]
+}

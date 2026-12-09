@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-naples-guide",
+ "title": "Cómo moverse por Nápoles",
+ "seoTitle": "Cómo moverse por Nápoles: metro, Circumvesuviana, ferris, taxis y a pie",
+ "description": "Cómo moverse por Nápoles: el metro y los funiculares, la Circumvesuviana a Pompeya y Sorrento, los ferris a las islas, los taxis y consejos de seguridad.",
+ "intro": [
+  "El centro de Nápoles se puede recorrer a pie, y el transporte público cubre el resto. Aquí empiezan los trenes y ferris a Pompeya, Sorrento y las islas.",
+  "Consulta los horarios y las normas de los billetes vigentes en las webs de los operadores oficiales."
+ ],
+ "sections": [
+  {
+   "h": "Metro y funiculares",
+   "p": [
+    "El metro conecta la estación, el centro y los barrios periféricos, y los funiculares suben hasta el Vomero. Algunas estaciones están decoradas como arte público."
+   ]
+  },
+  {
+   "h": "Trenes a Pompeya y Sorrento",
+   "p": [
+    "La Circumvesuviana va de Nápoles a Herculano, Pompeya y Sorrento. Puede ir llena, así que lleva los bolsos pegados al cuerpo."
+   ]
+  },
+  {
+   "h": "Ferris y barcos",
+   "p": [
+    "Los ferris a Capri, Isquia y Prócida salen del puerto. Los servicios dependen de la temporada y del estado del mar."
+   ]
+  },
+  {
+   "h": "Taxis y seguridad",
+   "p": [
+    "Usa taxis oficiales, pregunta por la tarifa antes de subir y mantén los objetos de valor fuera de la vista, sobre todo en los trenes llenos."
+   ]
+  }
+ ],
+ "choose": [
+  "Compra los billetes en las máquinas oficiales.",
+  "Valida el billete donde sea obligatorio.",
+  "Calcula tiempo extra por posibles retrasos.",
+  "Lleva los bolsos por delante."
+ ],
+ "faqs": [
+  {
+   "q": "¿Necesito coche en Nápoles?",
+   "a": "No. Conducir es difícil y aparcar escasea. Usa trenes, ferris o un tour con transporte."
+  },
+  {
+   "q": "¿Es seguro el transporte público?",
+   "a": "Sí, con las precauciones normales. Ojo con los carteristas entre multitudes."
+  }
+ ]
+}

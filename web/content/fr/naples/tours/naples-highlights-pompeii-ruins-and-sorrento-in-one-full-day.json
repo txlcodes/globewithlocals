@@ -1,0 +1,81 @@
+{
+ "slug": "naples-highlights-pompeii-ruins-and-sorrento-in-one-full-day",
+ "title": "Naples, ruines de Pompéi et Sorrente en une journée complète",
+ "shortDescription": "Journée de neuf heures en minibus : tour de Naples, visite guidée de Pompéi avec déjeuner, puis après-midi à Sorrente.",
+ "description": "Cette excursion d'une journée en petit groupe relie trois lieux très différents en une seule boucle confortable. Le matin, un minibus vous prend en charge à votre hôtel, au port ou à la gare centrale, et vous passez environ deux heures à découvrir Naples avec un guide professionnel. La première étape est la cathédrale, où vous pouvez entrer dans la chapelle qui renferme le trésor du saint patron de la ville, saint Janvier, ainsi que dans la basilique Santa Restituta. Le trajet se poursuit devant la place de l'hôtel de ville jusqu'au Maschio Angioino, château construit sous la dynastie française des Anjou, puis monte sur la colline de Posillipo et jusqu'à l'église Saint-Antoine pour une large vue sur la ville et la baie. De retour dans le centre, vous arrivez sur la Piazza del Plebiscito, où vous voyez la façade du palais royal, l'église néoclassique dédiée à saint François de Paule, la Galleria Umberto à verrière et l'opéra San Carlo. Votre guide enrichit le trajet de contexte sur chaque lieu : la route sert ainsi de véritable introduction à la ville avant de la quitter.\n\nVient ensuite Pompéi, où votre guide vous conduit à travers le Forum, les thermes, la Maison des Vettii et le Lupanare, tous préservés depuis l'éruption de l'an 79. Un déjeuner pizza avec une boisson suit.\n\nL'après-midi, vous prenez la route de la côte de Sorrente, en passant par Castellammare di Stabia, de petites plages près de Vico Equense et de Seiano, et des bosquets de citronniers et d'orangers. Après un arrêt panoramique à Meta di Sorrento, vous passez environ une heure à Sorrente même, à flâner dans les ruelles étroites et à terminer à la Villa Comunale, avec une vue sur la mer en direction de la Punta Campanella et de Capri. Le retour à Naples se fait vers 17h15.",
+ "highlights": [
+  "Tour panoramique de Naples avec un guide professionnel",
+  "Visite guidée des ruines de Pompéi",
+  "Billet de Pompéi et déjeuner pizza inclus",
+  "Route côtière pittoresque jusqu'à Sorrente",
+  "Environ une heure pour flâner dans les ruelles de Sorrente",
+  "Prise en charge à l'hôtel, au port de croisière ou à la gare"
+ ],
+ "itinerary": [
+  {
+   "title": "Prise en charge à Naples",
+   "description": "Le matin, un minibus vous prend en charge à votre hôtel, au port ou à la gare centrale, et vous commencez l'excursion en minibus en petit groupe."
+  },
+  {
+   "title": "Cathédrale et chapelle royale",
+   "description": "Votre première étape est la cathédrale, où vous pouvez visiter la chapelle qui abrite le trésor du saint et la basilique Santa Restituta."
+  },
+  {
+   "title": "Château Neuf et point de vue de Posillipo",
+   "description": "Vous passez devant le château près de la place de l'hôtel de ville, puis continuez jusqu'à Posillipo pour une large vue sur la ville et la baie depuis l'église Saint-Antoine."
+  },
+  {
+   "title": "Piazza del Plebiscito",
+   "description": "De retour dans le centre, vous voyez l'extérieur du palais, l'église néoclassique dédiée à saint François de Paule, la Galleria Umberto à verrière et l'opéra San Carlo."
+  },
+  {
+   "title": "Visite guidée de Pompéi",
+   "description": "Un guide vous conduit au Forum, aux thermes, à la Maison des Vettii et au Lupanare dans la ville ensevelie par l'éruption de l'an 79."
+  },
+  {
+   "title": "Déjeuner pizza",
+   "description": "Après Pompéi, une courte pause est prévue pour un déjeuner pizza avec une boisson."
+  },
+  {
+   "title": "Route côtière vers Sorrente",
+   "description": "Vous longez le rivage en passant par Castellammare di Stabia et les stations balnéaires de Vico Equense et de Seiano, avec un arrêt panoramique à Meta di Sorrento."
+  },
+  {
+   "title": "Temps libre à Sorrente",
+   "description": "Vous passez environ une heure dans la ville, à flâner dans les ruelles bordées de boutiques et d'ateliers, puis vous visitez la Villa Comunale pour la vue sur Capri avant de rentrer à Naples vers 17h15."
+  }
+ ],
+ "inclusions": [
+  "Prise en charge et dépose à l'hébergement, au port ou à la gare",
+  "Minivan ou autocar climatisé partagé",
+  "Guide professionnel",
+  "Billet d'entrée à Pompéi",
+  "Déjeuner pizza et une boisson"
+ ],
+ "exclusions": [
+  "Pourboires"
+ ],
+ "meetingPoint": "Prise en charge à votre hôtel, au port ou à la gare centrale de Naples",
+ "faqs": [
+  {
+   "question": "Combien de temps dure l'excursion d'une journée ?",
+   "answer": "L'excursion dure environ neuf heures, avec un retour à Naples prévu vers 17h15 après votre temps à Sorrente."
+  },
+  {
+   "question": "Où suis-je pris en charge ?",
+   "answer": "Vous pouvez être pris en charge à votre hébergement, au terminal de croisière ou à la gare centrale de Naples, et vous êtes ramené au même type de lieu."
+  },
+  {
+   "question": "Le déjeuner est-il compris ?",
+   "answer": "Oui, un déjeuner pizza et une boisson sont compris après la visite de Pompéi. Les autres repas, les boissons supplémentaires et les pourboires ne sont pas inclus dans le prix."
+  },
+  {
+   "question": "Le billet de Pompéi est-il compris ?",
+   "answer": "Oui, votre billet d'entrée à Pompéi est compris dans la réservation, et un guide vous accompagne à travers les principaux points d'intérêt du site."
+  },
+  {
+   "question": "Combien de temps passe-t-on à Sorrente ?",
+   "answer": "Vous disposez d'environ une heure à Sorrente, pour parcourir ses rues étroites avec votre guide et terminer dans les jardins de la Villa Comunale avec vue sur le golfe."
+  }
+ ]
+}
