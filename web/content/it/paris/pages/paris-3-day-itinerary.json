@@ -1,0 +1,52 @@
+{
+ "slug": "paris-3-day-itinerary",
+ "title": "Parigi in 3 giorni: l’itinerario",
+ "seoTitle": "Parigi in 3 giorni: Torre Eiffel, Louvre, Montmartre e Versailles",
+ "description": "Un piano di tre giorni a Parigi: le isole e il Louvre, la Torre Eiffel e l’Orsay, poi Montmartre o Versailles, con una crociera sul fiume.",
+ "intro": [
+  "Tre giorni regalano un primo sguardo appagante su Parigi. Questo piano raggruppa le attrazioni vicine per ridurre gli spostamenti.",
+  "Controlla i giorni di chiusura prima di fissare l’ordine, perché i grandi musei e Versailles non aprono tutti i giorni."
+ ],
+ "sections": [
+  {
+   "h": "Giorno 1: le isole, il Louvre e il Marais",
+   "p": [
+    "Inizia da Notre-Dame sull’Île de la Cité, poi attraversa il fiume fino al Louvre. Chiudi con una passeggiata serale e una cena nel Marais."
+   ]
+  },
+  {
+   "h": "Giorno 2: l’Orsay, la Torre Eiffel e il fiume",
+   "p": [
+    "Trascorri la mattina al Museo d’Orsay, nel pomeriggio spostati alla Torre Eiffel e al tramonto fai una crociera sulla Senna."
+   ]
+  },
+  {
+   "h": "Giorno 3: Montmartre o Versailles",
+   "p": [
+    "Scegli Montmartre e una serata di cabaret per restare in città, oppure dedica la giornata a Versailles per la reggia e i giardini."
+   ]
+  },
+  {
+   "h": "Se hai un quarto giorno",
+   "p": [
+    "Aggiungi Giverny in stagione, un corso di pasticceria o un tour gastronomico a Saint-Germain."
+   ]
+  }
+ ],
+ "choose": [
+  "Fissa per primi i biglietti a orario.",
+  "Raggruppa le attrazioni per zona.",
+  "Lascia un pasto senza programmi.",
+  "Metti in valigia scarpe comode."
+ ],
+ "faqs": [
+  {
+   "q": "Tre giorni bastano per Parigi?",
+   "a": "Bastano per le attrazioni principali. Un quarto o quinto giorno ti permette di rallentare e aggiungere un’escursione."
+  },
+  {
+   "q": "Si può inserire Versailles in tre giorni?",
+   "a": "Sì, dedicandole un giorno e togliendo qualcosa in città."
+  }
+ ]
+}

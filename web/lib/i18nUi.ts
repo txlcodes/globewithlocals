@@ -72,6 +72,17 @@ const NAPLES: Record<Lang, Record<string, string>> = {
     hubDesc: 'I tour di Napoli con più recensioni: Pompei, Ercolano, Vesuvio, Costiera Amalfitana, Capri, pizza e centro storico, con prezzi aggiornati.' },
 };
 
-const BY_CITY: Partial<Record<City, Record<Lang, Record<string, string>>>> = { venice: VENICE, rome: ROME, milan: MILAN, naples: NAPLES };
+const PARIS: Record<Lang, Record<string, string>> = {
+  fr: { hubLink: 'Visites à Paris', hubTitle: 'Meilleures visites à Paris : tour Eiffel, Louvre, Seine et Versailles', hubH1: 'Les meilleures visites à Paris', guides: 'Guides de Paris',
+    hubDesc: 'Les visites de Paris les plus commentées : tour Eiffel, Louvre, croisières sur la Seine, Versailles, Montmartre et gastronomie, avec les prix à jour.' },
+  de: { hubLink: 'Touren in Paris', hubTitle: 'Die besten Touren in Paris: Eiffelturm, Louvre, Seine und Versailles', hubH1: 'Die besten Touren in Paris', guides: 'Paris-Ratgeber',
+    hubDesc: 'Die meistbewerteten Touren in Paris: Eiffelturm, Louvre, Seine-Fahrten, Versailles, Montmartre und Kulinarik, mit aktuellen Preisen.' },
+  es: { hubLink: 'Tours en París', hubTitle: 'Los mejores tours en París: torre Eiffel, Louvre, Sena y Versalles', hubH1: 'Los mejores tours en París', guides: 'Guías de París',
+    hubDesc: 'Los tours de París con más opiniones: torre Eiffel, Louvre, cruceros por el Sena, Versalles, Montmartre y gastronomía, con precios actualizados.' },
+  it: { hubLink: 'Tour a Parigi', hubTitle: 'I migliori tour a Parigi: Torre Eiffel, Louvre, Senna e Versailles', hubH1: 'I migliori tour a Parigi', guides: 'Guide di Parigi',
+    hubDesc: 'I tour di Parigi con più recensioni: Torre Eiffel, Louvre, crociere sulla Senna, Versailles, Montmartre e gastronomia, con prezzi aggiornati.' },
+};
+
+const BY_CITY: Partial<Record<City, Record<Lang, Record<string, string>>>> = { venice: VENICE, rome: ROME, milan: MILAN, naples: NAPLES, paris: PARIS };
 
 export const ui = (l: Lang, city: City = 'florence'): Record<string, string> => ({ ...UI[l], ...BY_CITY[city]?.[l] });

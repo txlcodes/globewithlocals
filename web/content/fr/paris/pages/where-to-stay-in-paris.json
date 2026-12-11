@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-paris",
+ "title": "Où loger à Paris",
+ "seoTitle": "Où loger à Paris : les meilleurs quartiers pour visiter, manger et se déplacer",
+ "description": "Où loger à Paris : le secteur du Louvre, le Marais, Saint-Germain, le Quartier latin, près de la tour Eiffel, l’Opéra et Montmartre.",
+ "intro": [
+  "Paris est divisé en quartiers numérotés appelés arrondissements, qui s’enroulent en spirale à partir du centre. Une bonne base se situe près d’une station de métro et correspond à la façon dont vous aimez passer vos soirées.",
+  "Vérifiez vous-même les informations à jour sur les hôtels, car nous ne vendons pas de chambres."
+ ],
+ "sections": [
+  {
+   "h": "Le Louvre et le Marais",
+   "p": [
+    "Des secteurs centraux et faciles à parcourir à pied. Le côté Louvre est pratique pour les visites, tandis que le Marais offre de vieilles rues, des boutiques et des tables animées."
+   ]
+  },
+  {
+   "h": "Saint-Germain et le Quartier latin",
+   "p": [
+    "Des quartiers classiques de la rive gauche avec cafés et librairies. Saint-Germain a une allure chic et le Quartier latin une ambiance plus étudiante."
+   ]
+  },
+  {
+   "h": "Près de la tour Eiffel",
+   "p": [
+    "Un secteur surtout résidentiel et calme, bien pour les familles qui veulent des vues sur la tour, mais plus éloigné de certains lieux de sortie."
+   ]
+  },
+  {
+   "h": "L’Opéra et Montmartre",
+   "p": [
+    "L’Opéra est bien desservi et proche des grands magasins. Montmartre a le charme d’un village mais aussi des côtes et des escaliers : vérifiez la rue exacte."
+   ]
+  }
+ ],
+ "choose": [
+  "Vérifiez la distance à pied jusqu’à la station la plus proche.",
+  "Demandez s’il y a un ascenseur si vous avez des bagages lourds.",
+  "Vérifiez la climatisation en été.",
+  "Lisez des avis récents."
+ ],
+ "faqs": [
+  {
+   "q": "Quel est le meilleur quartier pour un premier séjour ?",
+   "a": "Le Marais, Saint-Germain ou le secteur du Louvre vous placent près de nombreux sites."
+  },
+  {
+   "q": "Faut-il loger hors du centre pour économiser ?",
+   "a": "Cela peut convenir si vous êtes près d’une station de métro ou de RER. Comparez le temps de trajet avec l’économie réalisée."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { CITY_URL_MAP, VALID_COUNTRIES } from '@/lib/cityCountryMap';
 import { EUROPE_GUIDES } from '@/lib/guides';
-import { I18N_CITIES, LANGS, langBase, listSlugs } from '@/lib/i18nTours';
+import { I18N_CITIES, LANGS, enBase, langBase, listSlugs } from '@/lib/i18nTours';
 import { ITINERARY_COUNTRIES, getItinerarySlugs } from '@/lib/itineraries';
 
 const BASE_URL = 'https://www.globewithlocals.com';
@@ -15,7 +15,7 @@ export const SITEMAP_CHUNK_SIZE = Number(process.env.SITEMAP_CHUNK_SIZE) || 4500
 // Fresh-start rollout: only tours in these cities are submitted. A city is added here
 // once its tours are rewritten and checked. Other cities stay live but leave the sitemap.
 const SITEMAP_CITIES = new Set(
-  (process.env.SITEMAP_CITIES || 'rome,florence,venice,milan,naples').split(',').map(c => c.trim().toLowerCase()).filter(Boolean),
+  (process.env.SITEMAP_CITIES || 'rome,florence,venice,milan,naples,paris').split(',').map(c => c.trim().toLowerCase()).filter(Boolean),
 );
 
 // Everything below is derived from CITY_URL_MAP (or fetched from the API).
@@ -119,7 +119,7 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
   // Translated city pages: tours that are also live in English, plus guide pages.
   const liveUrls = new Set(tourPages.map(t => t.url));
   const langPages = I18N_CITIES.flatMap(c => LANGS.flatMap(l => {
-    const tours = listSlugs(l, c, 'tours').filter(s => liveUrls.has(`${BASE_URL}/italy/${c}/${s}`));
+    const tours = listSlugs(l, c, 'tours').filter(s => liveUrls.has(`${BASE_URL}${enBase(c)}/${s}`));
     if (!tours.length) return [];
     return ['', ...[...tours, ...listSlugs(l, c, 'pages')].map(s => `/${s}`)].map(p => ({
       url: `${BASE_URL}${langBase(l, c)}${p}`,

@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-paris-guide",
+ "title": "Unterwegs in Paris",
+ "seoTitle": "Unterwegs in Paris: Metro, RER, Busse, Fahrräder, Boote und Flughäfen",
+ "description": "So kommen Sie in Paris voran: Metro und RER, Busse, zu Fuß, Leihräder, Taxis, Flughafenanbindungen und Sicherheitstipps.",
+ "intro": [
+  "Das Zentrum von Paris lässt sich sehr gut zu Fuß erkunden, und die Metro übernimmt, was Ihre Füße nicht schaffen. Die RER-Vorortzüge erreichen die Flughäfen und Orte wie Versailles.",
+  "Ticketarten und Fahrpreise ändern sich, prüfen Sie sie daher beim offiziellen Betreiber des Pariser Nahverkehrs."
+ ],
+ "sections": [
+  {
+   "h": "Metro und RER",
+   "p": [
+    "Das Metronetz ist dicht und die Züge fahren häufig. Die RER durchquert die Region mit weniger Halten im Zentrum. Bewahren Sie Ticket oder Pass auf, bis Sie das Netz verlassen."
+   ]
+  },
+  {
+   "h": "Busse, Fahrräder und zu Fuß",
+   "p": [
+    "Busse sind langsamer, bieten aber schöne Ausblicke. Das öffentliche Leihradsystem ist für kurze Strecken nützlich, und zwischen vielen zentralen Sehenswürdigkeiten liegt nur ein angenehmer Spaziergang."
+   ]
+  },
+  {
+   "h": "Von den Flughäfen",
+   "p": [
+    "Charles de Gaulle wird von der Linie RER B bedient, und Orly ist mit der Linie 14 an die Metro angebunden. Prüfen Sie vor der Reise, ob es Bauarbeiten oder Störungen gibt."
+   ]
+  },
+  {
+   "h": "Taxis und Sicherheit",
+   "p": [
+    "Nutzen Sie offizielle Taxis oder seriöse Fahrdienst-Apps und ignorieren Sie Fahrer, die Sie im Ankunftsbereich ansprechen. Achten Sie auf stark genutzten Linien und nahe den großen Sehenswürdigkeiten auf Taschendiebe."
+   ]
+  }
+ ],
+ "choose": [
+  "Planen Sie die Route, bevor Sie losgehen.",
+  "Rechnen Sie Zeit für Treppen und Umsteigen ein.",
+  "Halten Sie Taschen geschlossen und vor dem Körper.",
+  "Prüfen Sie Hinweise zu Streiks oder Bauarbeiten."
+ ],
+ "faqs": [
+  {
+   "q": "Brauche ich in Paris ein Auto?",
+   "a": "Nein. Wegen Parkplatzsuche und Verkehr ist ein Auto beim Sightseeing mehr Last als Hilfe."
+  },
+  {
+   "q": "Ist die Metro barrierefrei?",
+   "a": "Viele Stationen haben Treppen und keinen Aufzug. Prüfen Sie die Informationen zur Barrierefreiheit beim Verkehrsbetreiber."
+  }
+ ]
+}

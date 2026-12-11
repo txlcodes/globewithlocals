@@ -1,0 +1,52 @@
+{
+ "slug": "paris-3-day-itinerary",
+ "title": "Itinéraire de 3 jours à Paris",
+ "seoTitle": "Itinéraire de 3 jours à Paris : tour Eiffel, Louvre, Montmartre et Versailles",
+ "description": "Un programme de trois jours à Paris : les îles et le Louvre, la tour Eiffel et Orsay, puis Montmartre ou Versailles, avec une croisière sur la Seine.",
+ "intro": [
+  "Trois jours offrent une belle première découverte de Paris. Ce programme regroupe les sites proches les uns des autres pour réduire les trajets.",
+  "Vérifiez les jours de fermeture avant d’arrêter l’ordre des visites, car les grands musées et Versailles n’ouvrent pas tous les jours."
+ ],
+ "sections": [
+  {
+   "h": "Jour 1 : les îles, le Louvre et le Marais",
+   "p": [
+    "Commencez par Notre-Dame sur l’île de la Cité, puis traversez vers le Louvre. Terminez par une promenade en soirée et un dîner dans le Marais."
+   ]
+  },
+  {
+   "h": "Jour 2 : Orsay, la tour Eiffel et la Seine",
+   "p": [
+    "Passez la matinée au musée d’Orsay, rejoignez la tour Eiffel l’après-midi et faites une croisière sur la Seine au crépuscule."
+   ]
+  },
+  {
+   "h": "Jour 3 : Montmartre ou Versailles",
+   "p": [
+    "Choisissez Montmartre et un cabaret en soirée pour rester dans Paris, ou consacrez la journée au château et aux jardins de Versailles."
+   ]
+  },
+  {
+   "h": "Si vous avez un quatrième jour",
+   "p": [
+    "Ajoutez Giverny en saison, un cours de pâtisserie ou une balade gourmande à Saint-Germain."
+   ]
+  }
+ ],
+ "choose": [
+  "Fixez d’abord les billets à horaire précis.",
+  "Regroupez les visites par secteur.",
+  "Laissez un repas sans programme.",
+  "Emportez des chaussures confortables."
+ ],
+ "faqs": [
+  {
+   "q": "Trois jours suffisent-ils pour Paris ?",
+   "a": "Assez pour les incontournables. Un quatrième ou un cinquième jour permet de ralentir et d’ajouter une excursion."
+  },
+  {
+   "q": "Peut-on intégrer Versailles dans un séjour de trois jours ?",
+   "a": "Oui, en lui consacrant une journée et en retirant quelque chose du programme parisien."
+  }
+ ]
+}

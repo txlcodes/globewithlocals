@@ -1,0 +1,50 @@
+{
+ "slug": "top-rated-tours-in-paris",
+ "title": "Les visites les mieux notées à Paris",
+ "seoTitle": "Les visites les mieux notées à Paris : visites guidées et expériences les mieux évaluées",
+ "description": "Les visites les mieux notées à Paris, classées selon la note des voyageurs avec un nombre minimal d’avis : musées, balades, gastronomie, cours et Seine, prix en direct.",
+ "intro": [
+  "Voici les visites les mieux notées que nous proposons à Paris, classées selon la note des voyageurs. Pour que la liste reste pertinente, une visite doit réunir un nombre minimal d’avis pour y figurer, et les transferts, les excursions en autocar et les circuits en bus à impériale en sont exclus afin de comparer des expériences similaires.",
+  "Les notes viennent de voyageurs qui ont fait la même visite en passant par une autre plateforme de réservation. GlobeWithLocals est un nouveau service : il ne s’agit donc pas d’avis sur des réservations faites chez nous, et chaque fiche le précise. Les prix sont indiqués par personne et actualisés en direct."
+ ],
+ "sections": [
+  {
+   "h": "Notre méthode de classement",
+   "p": [
+    "Nous trions d’abord par note moyenne, puis par nombre d’avis, et nous exigeons un nombre minimal d’avis afin qu’une poignée de notes cinq étoiles ne puisse pas propulser une visite en tête."
+   ]
+  },
+  {
+   "h": "Ce que les notes disent et ne disent pas",
+   "p": [
+    "Une note élevée signifie que la plupart des voyageurs ont été satisfaits de leur hôte, du minutage et de l’organisation. Elle ne dit pas si la visite vous conviendra. Un cours de pâtisserie et une journée à Versailles peuvent être tous deux très bien notés et offrir des journées complètement différentes. Consultez la page de la visite pour connaître la durée, le point de rendez-vous et ce qui est compris."
+   ]
+  },
+  {
+   "h": "Si votre monument préféré ne figure pas dans la liste",
+   "p": [
+    "Les grands sites très fréquentés obtiennent souvent une note un peu plus basse que les petites balades et les cours, à cause des files d’attente et de la foule qu’aucun guide ne maîtrise. Chaque grand monument a sa propre page avec toutes les options que nous proposons."
+   ]
+  }
+ ],
+ "choose": [
+  "Regardez le nombre d’avis autant que la note.",
+  "Choisissez la visite selon le type de journée que vous souhaitez, et pas seulement selon la note.",
+  "Vérifiez la langue de la visite.",
+  "Écrivez-nous sur WhatsApp si vous souhaitez de l’aide pour choisir une date."
+ ],
+ "faqs": [
+  {
+   "q": "Quelles sont les visites les mieux notées à Paris ?",
+   "a": "La liste ci-dessus les classe par note, avec un nombre minimal d’avis. Elle évolue au fil des changements dans les avis."
+  },
+  {
+   "q": "Les avis sur ces visites proviennent-ils de clients de GlobeWithLocals ?",
+   "a": "Non. GlobeWithLocals est un nouveau service. Lorsqu’une visite affiche des avis, il s’agit d’avis de voyageurs sur cette même visite, publiés sur une autre plateforme de réservation, et chaque page l’indique. Les avis des clients qui réservent chez nous s’ajoutent au fur et à mesure."
+  },
+  {
+   "q": "Les prix de cette page sont-ils à jour ?",
+   "a": "Oui. Les prix sont indiqués par personne et lus en direct depuis la page de chaque visite."
+  }
+ ]
+}

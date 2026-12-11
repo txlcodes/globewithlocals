@@ -1,0 +1,52 @@
+{
+ "slug": "paris-3-day-itinerary",
+ "title": "Itinerario de 3 días en París",
+ "seoTitle": "Itinerario de 3 días en París: torre Eiffel, Louvre, Montmartre y Versalles",
+ "description": "Un plan de tres días en París: las islas y el Louvre, la torre Eiffel y el Orsay, y luego Montmartre o Versalles, con un crucero por el río.",
+ "intro": [
+  "Tres días te dan una primera visión muy satisfactoria de París. Este plan agrupa los lugares cercanos para reducir los desplazamientos.",
+  "Comprueba los días de cierre antes de fijar el orden, porque los grandes museos y Versalles no abren todos los días."
+ ],
+ "sections": [
+  {
+   "h": "Día 1: las islas, el Louvre y el Marais",
+   "p": [
+    "Empieza en Notre-Dame, en la Île de la Cité, y cruza después hasta el Louvre. Termina con un paseo al atardecer y cena en el Marais."
+   ]
+  },
+  {
+   "h": "Día 2: Orsay, torre Eiffel y el río",
+   "p": [
+    "Pasa la mañana en el Museo de Orsay, sigue hasta la torre Eiffel por la tarde y haz un crucero por el Sena al anochecer."
+   ]
+  },
+  {
+   "h": "Día 3: Montmartre o Versalles",
+   "p": [
+    "Elige Montmartre y un cabaret por la noche para quedarte en la ciudad, o dedica el día a Versalles para ver el palacio y los jardines."
+   ]
+  },
+  {
+   "h": "Si tienes un cuarto día",
+   "p": [
+    "Añade Giverny en temporada, una clase de repostería o un paseo gastronómico por Saint-Germain."
+   ]
+  }
+ ],
+ "choose": [
+  "Fija primero las entradas con hora.",
+  "Agrupa las visitas por zona.",
+  "Deja una comida sin planear.",
+  "Mete calzado cómodo en la maleta."
+ ],
+ "faqs": [
+  {
+   "q": "¿Son suficientes tres días para París?",
+   "a": "Suficientes para lo más destacado. Un cuarto o quinto día te permite ir con más calma y añadir una excursión."
+  },
+  {
+   "q": "¿Puedo encajar Versalles en tres días?",
+   "a": "Sí, dedicándole un día y recortando algo en la ciudad."
+  }
+ ]
+}

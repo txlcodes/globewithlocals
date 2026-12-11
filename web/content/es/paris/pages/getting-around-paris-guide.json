@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-paris-guide",
+ "title": "Cómo moverse por París",
+ "seoTitle": "Cómo moverse por París: metro, RER, autobús, bici, barco y aeropuertos",
+ "description": "Cómo moverse por París: metro y RER, autobuses, a pie, bicis compartidas, taxis, conexiones con los aeropuertos y consejos de seguridad.",
+ "intro": [
+  "El centro de París se recorre muy bien a pie, y el metro cubre lo que tus pies no alcanzan. Los trenes de cercanías RER llegan a los aeropuertos y a lugares como Versalles.",
+  "Los tipos de billete y las tarifas cambian, así que consúltalos con el operador oficial de transporte público de París."
+ ],
+ "sections": [
+  {
+   "h": "Metro y RER",
+   "p": [
+    "El metro es denso y frecuente. El RER cruza la región con menos paradas céntricas. Conserva tu billete o abono hasta salir de la red."
+   ]
+  },
+  {
+   "h": "Autobús, bici y a pie",
+   "p": [
+    "Los autobuses son más lentos pero tienen buenas vistas. El servicio público de bicicletas compartidas es útil para trayectos cortos, y entre muchos de los monumentos céntricos hay un agradable paseo."
+   ]
+  },
+  {
+   "h": "Desde los aeropuertos",
+   "p": [
+    "Al aeropuerto Charles de Gaulle llega la línea B del RER, y Orly tiene conexión de metro con la línea 14. Comprueba si hay obras o incidencias antes de viajar."
+   ]
+  },
+  {
+   "h": "Taxis y seguridad",
+   "p": [
+    "Usa taxis oficiales o aplicaciones de transporte de confianza e ignora a los conductores que te aborden en llegadas. Cuidado con los carteristas en las líneas concurridas y cerca de los grandes monumentos."
+   ]
+  }
+ ],
+ "choose": [
+  "Planifica la ruta antes de salir.",
+  "Cuenta con tiempo para escaleras y transbordos.",
+  "Lleva las bolsas cerradas y delante de ti.",
+  "Consulta los avisos de huelgas u obras."
+ ],
+ "faqs": [
+  {
+   "q": "¿Necesito coche en París?",
+   "a": "No. El aparcamiento y el tráfico hacen que un coche dé más problemas que ayuda para hacer turismo."
+  },
+  {
+   "q": "¿Es accesible el metro?",
+   "a": "Muchas estaciones tienen escaleras y no tienen ascensor. Consulta la información de accesibilidad del operador de transporte."
+  }
+ ]
+}

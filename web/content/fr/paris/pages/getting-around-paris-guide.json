@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-paris-guide",
+ "title": "Se déplacer à Paris",
+ "seoTitle": "Se déplacer à Paris : métro, RER, bus, vélos, bateaux et liaisons aéroports",
+ "description": "Comment se déplacer à Paris : métro et RER, bus, marche, vélos en libre-service, taxis, liaisons avec les aéroports et conseils de sécurité.",
+ "intro": [
+  "Le centre de Paris se parcourt très bien à pied, et le métro prend le relais là où vos jambes s’arrêtent. Les trains de banlieue du RER desservent les aéroports et des lieux comme Versailles.",
+  "Les types de billets et les tarifs évoluent : vérifiez-les auprès de l’opérateur officiel des transports en commun parisiens."
+ ],
+ "sections": [
+  {
+   "h": "Métro et RER",
+   "p": [
+    "Le métro est dense et fréquent. Le RER traverse la région avec moins d’arrêts dans le centre. Conservez votre billet ou votre forfait jusqu’à la sortie du réseau."
+   ]
+  },
+  {
+   "h": "Bus, vélos et marche",
+   "p": [
+    "Les bus sont plus lents mais offrent de belles vues. Les vélos en libre-service sont utiles pour les petits trajets, et beaucoup de sites du centre sont reliés par une agréable promenade à pied."
+   ]
+  },
+  {
+   "h": "Depuis les aéroports",
+   "p": [
+    "Charles de Gaulle est desservi par la ligne B du RER, et Orly est relié au métro par la ligne 14. Vérifiez les travaux ou les perturbations avant votre trajet."
+   ]
+  },
+  {
+   "h": "Taxis et sécurité",
+   "p": [
+    "Prenez des taxis officiels ou des applications de VTC reconnues et ignorez les chauffeurs qui vous abordent aux arrivées. Méfiez-vous des pickpockets sur les lignes chargées et près des grands sites."
+   ]
+  }
+ ],
+ "choose": [
+  "Préparez l’itinéraire avant de partir.",
+  "Prévoyez du temps pour les escaliers et les correspondances.",
+  "Gardez vos sacs fermés et devant vous.",
+  "Consultez les avis de grève ou de travaux."
+ ],
+ "faqs": [
+  {
+   "q": "A-t-on besoin d’une voiture à Paris ?",
+   "a": "Non. Avec le stationnement et la circulation, une voiture gêne plus qu’elle n’aide pour visiter."
+  },
+  {
+   "q": "Le métro est-il accessible ?",
+   "a": "De nombreuses stations ont des escaliers et pas d’ascenseur. Consultez les informations d’accessibilité de l’opérateur de transport."
+  }
+ ]
+}

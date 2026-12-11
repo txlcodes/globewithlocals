@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-paris-guide",
+ "title": "Muoversi a Parigi",
+ "seoTitle": "Muoversi a Parigi: metro, RER, bus, bici, battelli e aeroporti",
+ "description": "Come muoversi a Parigi: metro e RER, autobus, a piedi, bici condivise, taxi, collegamenti con gli aeroporti e consigli di sicurezza.",
+ "intro": [
+  "Il centro di Parigi si gira benissimo a piedi, e la metro copre dove le gambe non arrivano. I treni suburbani RER raggiungono gli aeroporti e luoghi come Versailles.",
+  "Tipi di biglietto e tariffe cambiano, quindi controllali con l’operatore ufficiale del trasporto pubblico di Parigi."
+ ],
+ "sections": [
+  {
+   "h": "Metro e RER",
+   "p": [
+    "La metro è capillare e frequente. La RER attraversa la regione con meno fermate in centro. Conserva il biglietto o l’abbonamento finché non esci dalla rete."
+   ]
+  },
+  {
+   "h": "Autobus, bici e a piedi",
+   "p": [
+    "Gli autobus sono più lenti ma panoramici. Il servizio pubblico di bike sharing è utile per i tragitti brevi, e molte attrazioni del centro distano una piacevole passeggiata l’una dall’altra."
+   ]
+  },
+  {
+   "h": "Dagli aeroporti",
+   "p": [
+    "Charles de Gaulle è servito dalla linea RER B, mentre Orly è collegato alla metro con la linea 14. Controlla lavori o interruzioni prima di partire."
+   ]
+  },
+  {
+   "h": "Taxi e sicurezza",
+   "p": [
+    "Usa taxi ufficiali o app di trasporto affidabili e ignora gli autisti che ti avvicinano agli arrivi. Attenzione ai borseggiatori sulle linee affollate e vicino alle attrazioni principali."
+   ]
+  }
+ ],
+ "choose": [
+  "Pianifica il percorso prima di uscire.",
+  "Metti in conto il tempo per scale e cambi.",
+  "Tieni le borse chiuse e davanti a te.",
+  "Controlla gli avvisi di scioperi o lavori."
+ ],
+ "faqs": [
+  {
+   "q": "Serve l’auto a Parigi?",
+   "a": "No. Per visitare la città, parcheggio e traffico rendono l’auto più un problema che un aiuto."
+  },
+  {
+   "q": "La metro è accessibile?",
+   "a": "Molte stazioni hanno scale e nessun ascensore. Controlla le informazioni sull’accessibilità dell’operatore dei trasporti."
+  }
+ ]
+}

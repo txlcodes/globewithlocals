@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-paris",
+ "title": "Dónde alojarse en París",
+ "seoTitle": "Dónde alojarse en París: mejores zonas para turismo, comida y transporte",
+ "description": "Dónde alojarse en París: la zona del Louvre, el Marais, Saint-Germain, el Barrio Latino, cerca de la torre Eiffel, Opéra y Montmartre.",
+ "intro": [
+  "París se divide en distritos numerados llamados arrondissements, que se disponen en espiral desde el centro. Una buena base es la que está cerca de una estación de metro y encaja con cómo te gusta pasar las noches.",
+  "Consulta tú mismo los datos actuales de los hoteles, ya que no vendemos habitaciones."
+ ],
+ "sections": [
+  {
+   "h": "El Louvre y el Marais",
+   "p": [
+    "Céntricos y fáciles de recorrer a pie. El lado del Louvre es práctico para las visitas, mientras que el Marais tiene calles antiguas, tiendas y muchos sitios animados para comer."
+   ]
+  },
+  {
+   "h": "Saint-Germain y el Barrio Latino",
+   "p": [
+    "Zonas clásicas de la orilla izquierda con cafés y librerías. Saint-Germain tiene un aire elegante y el Barrio Latino un ambiente más estudiantil."
+   ]
+  },
+  {
+   "h": "Cerca de la torre Eiffel",
+   "p": [
+    "Sobre todo residencial y tranquila, buena para familias que quieren vistas de la torre, aunque más alejada de parte de la vida nocturna."
+   ]
+  },
+  {
+   "h": "Opéra y Montmartre",
+   "p": [
+    "Opéra está bien comunicada y cerca de los grandes almacenes. Montmartre tiene encanto de pueblo pero cuestas y escaleras, así que comprueba la calle exacta."
+   ]
+  }
+ ],
+ "choose": [
+  "Comprueba cuánto se tarda a pie hasta la estación más cercana.",
+  "Pregunta si hay ascensor si llevas maletas pesadas.",
+  "Comprueba si hay aire acondicionado en verano.",
+  "Lee opiniones recientes."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuál es la mejor zona para una primera visita?",
+   "a": "El Marais, Saint-Germain o la zona del Louvre te dejan cerca de muchos lugares de interés."
+  },
+  {
+   "q": "¿Conviene alojarse fuera del centro para ahorrar?",
+   "a": "Puede funcionar si estás cerca de una estación de metro o de RER. Compara el tiempo de trayecto con lo que ahorras."
+  }
+ ]
+}
