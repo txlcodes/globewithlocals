@@ -20,8 +20,13 @@ export interface AttractionData {
 export const CITIES: CityData[] = [
   // City by city launch. Only cities with live tours appear here; add the next
   // one the day its supply is imported and reviewed.
-  { id: 'rome', name: 'Rome', image: 'https://images.globewithlocals.com/site/city-rome/1600.webp', localAngle: '2,000+ tours and day trips', guidesCount: 2048 },
-  { id: 'florence', name: 'Florence', image: 'https://images.globewithlocals.com/site/city-florence/1600.webp', localAngle: 'Pasta classes, the Duomo and Chianti trips', guidesCount: 7 },
+  { id: 'rome', name: 'Rome', image: 'https://images.globewithlocals.com/site/city-rome/1600.webp', localAngle: 'Colosseum, Vatican and day trips', guidesCount: 299 },
+  { id: 'florence', name: 'Florence', image: 'https://images.globewithlocals.com/site/city-florence/1600.webp', localAngle: 'Pasta classes, the Duomo and Chianti trips', guidesCount: 300 },
+  { id: 'venice', name: 'Venice', image: 'https://images.globewithlocals.com/site/city-venice/1600.webp', localAngle: 'Canals, lagoon islands and gondolas', guidesCount: 300 },
+  { id: 'milan', name: 'Milan', image: 'https://images.globewithlocals.com/site/city-milan/1600.webp', localAngle: 'The Last Supper, the Duomo and Lake Como', guidesCount: 300 },
+  { id: 'naples', name: 'Naples', image: 'https://images.globewithlocals.com/site/city-naples/1600.webp', localAngle: 'Pompeii, Capri and pizza classes', guidesCount: 300 },
+  { id: 'paris', name: 'Paris', image: 'https://images.globewithlocals.com/site/city-paris/1600.webp', localAngle: 'The Louvre, the Eiffel Tower and Versailles', guidesCount: 302 },
+  { id: 'barcelona', name: 'Barcelona', image: 'https://images.globewithlocals.com/site/city-barcelona/1600.webp', localAngle: 'Gaudi, tapas and Montserrat', guidesCount: 302 },
 ];
 
 export const ATTRACTIONS: AttractionData[] = [

@@ -118,7 +118,7 @@ async function moreTourLinks(countryName: string, cityName: string, skip: number
   return out;
 }
 
-const CITY_PAGE_TOUR_CAP = 200;
+const CITY_PAGE_TOUR_CAP = 320;
 
 export default async function CityPage({ params }: Props) {
   const { country, city } = await params;

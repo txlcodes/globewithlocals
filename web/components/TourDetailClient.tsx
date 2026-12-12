@@ -1712,38 +1712,6 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
                       </div>
                     </div>
 
-                    {/* High-Conversion Feature Bar for Entry Tickets */}
-                    {(tour.category === 'Entry Ticket' || tour.title.toLowerCase().includes('ticket')) && (
-                      <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
-                        <div className="flex items-center gap-3 p-3 bg-[#10B981]/5 border border-[#10B981]/20 rounded-xl">
-                          <div className="w-8 h-8 rounded-full bg-[#10B981] flex items-center justify-center text-white shrink-0">
-                            <Zap size={16} fill="white" />
-                          </div>
-                          <div>
-                            <div className="text-[13px] font-black text-[#001A33]">Skip the ticket line</div>
-                            <div className="text-[11px] text-gray-500 font-semibold">Avoid long queues</div>
-                          </div>
-                        </div>
-                        <div className="flex items-center gap-3 p-3 bg-[#10B981]/5 border border-[#10B981]/20 rounded-xl">
-                          <div className="w-8 h-8 rounded-full bg-[#25D366] flex items-center justify-center text-white shrink-0">
-                            <MessageCircle size={16} fill="white" />
-                          </div>
-                          <div>
-                            <div className="text-[13px] font-black text-[#001A33]">Instant WhatsApp PDF</div>
-                            <div className="text-[11px] text-gray-500 font-semibold">Safe on your phone</div>
-                          </div>
-                        </div>
-                        <div className="flex items-center gap-3 p-3 bg-[#10B981]/5 border border-[#10B981]/20 rounded-xl">
-                          <div className="w-8 h-8 rounded-full bg-[#10B981] flex items-center justify-center text-white shrink-0">
-                            <ShieldCheck size={16} fill="white" />
-                          </div>
-                          <div>
-                            <div className="text-[13px] font-black text-[#001A33]">Official Admission</div>
-                            <div className="text-[11px] text-gray-500 font-semibold">100% Guaranteed Entry</div>
-                          </div>
-                        </div>
-                      </div>
-                    )}
                   </div>
                 </div>
               </div>
@@ -2529,15 +2497,6 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
                           </div>
                         </div>
                       )}
-                      {/* Wheelchair accessible - can be added as a tour field later */}
-                      <div className="flex items-start gap-4">
-                        <div className="w-6 h-6 rounded-full bg-[#10B981]/10 flex items-center justify-center shrink-0 mt-1">
-                          <CheckCircle2 className="text-[#10B981]" size={16} />
-                        </div>
-                        <div>
-                          <div className="font-black text-[#001A33] text-[16px] mb-1">Wheelchair accessible</div>
-                        </div>
-                      </div>
                       {tour.guideType === 'Tour Guide' && (
                         <div className="flex items-start gap-4">
                           <div className="w-6 h-6 rounded-full bg-[#10B981]/10 flex items-center justify-center shrink-0 mt-1">
