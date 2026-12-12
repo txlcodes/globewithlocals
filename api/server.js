@@ -6693,7 +6693,7 @@ app.post('/api/admin/tours/import', verifyAdmin, async (req, res) => {
         meetingPoint: t.meetingPoint || null, guideType: 'Local Guide', tourTypes: JSON.stringify([]), images: JSON.stringify(images),
         languages: JSON.stringify(['English']), itineraryItems: itinerary.length ? JSON.stringify(itinerary) : null,
         faqs: faqs.length ? JSON.stringify(faqs) : null, pickupIncluded: false,
-        activityProvider: typeof t.activityProvider === 'string' && t.activityProvider.trim() ? t.activityProvider.trim().slice(0, 120) : null,
+        activityProvider: typeof t.activityProvider === 'string' && t.activityProvider.trim() && !/get\s?your\s?guide|viator|tripadvisor|civitatis|headout/i.test(t.activityProvider) ? t.activityProvider.trim().slice(0, 120) : null,
         supplierId: supplier.id, status: st, approvedAt: st === 'approved' ? new Date() : null,
       };
       const rs = t.reviewSummary;
