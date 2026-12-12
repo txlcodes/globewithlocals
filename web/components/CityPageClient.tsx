@@ -863,7 +863,7 @@ export default function CityPageClient({ tours: initialTours, moreLinks = [], ci
               Everything You Need to Know Before Visiting {city}
             </h2>
             <p className="text-gray-600 font-medium mb-8">
-              Researched guides on timing, tides, queues and what each place is really like.
+              Guides on what to book, when to go, queues and getting around.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {CITY_GUIDES[citySlug].map((guide) => (
@@ -874,7 +874,13 @@ export default function CityPageClient({ tours: initialTours, moreLinks = [], ci
                 >
                   <div className="flex items-center gap-4 relative z-10">
                     <div className="w-14 h-14 rounded-xl overflow-hidden flex-shrink-0 shadow-sm">
-                      <img src={imageLoader({ src: guide.image, width: 128 })} alt={guide.name} className="w-full h-full object-cover" loading="lazy" />
+                      {guide.image ? (
+                        <img src={imageLoader({ src: guide.image, width: 128 })} alt={guide.name} className="w-full h-full object-cover" loading="lazy" />
+                      ) : (
+                        <div className="w-full h-full flex items-center justify-center bg-[#10B981]/10 text-[#10B981]" aria-hidden="true">
+                          <Info size={22} />
+                        </div>
+                      )}
                     </div>
                     <span className="font-black text-[#001A33] group-hover:text-[#10B981] transition-colors text-[16px] tracking-tight">{guide.name}</span>
                   </div>
