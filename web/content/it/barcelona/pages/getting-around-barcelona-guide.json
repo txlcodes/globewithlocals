@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-barcelona-guide",
+ "title": "Come spostarsi a Barcellona",
+ "seoTitle": "Come spostarsi a Barcellona: metro, biglietti, collegamenti con l'aeroporto e consigli di sicurezza",
+ "description": "Come spostarsi a Barcellona: la metro, le carte T-casual e Hola Barcelona, il treno per l'aeroporto, metro e Aerobús, servizi notturni e sicurezza.",
+ "intro": [
+  "Il centro di Barcellona si gira a piedi e la metro copre ciò che i tuoi piedi non raggiungono. I treni arrivano anche all'aeroporto e a Montserrat.",
+  "Tipi di biglietto e tariffe cambiano, quindi controllali presso gli operatori ufficiali dei trasporti."
+ ],
+ "sections": [
+  {
+   "h": "Biglietti e carte",
+   "p": [
+    "TMB descrive la T-casual come un biglietto per dieci viaggi per una persona, con prezzo in base alle zone, che può essere caricato su una carta o su un telefono. L'Hola Barcelona Travel Card offre viaggi illimitati per un certo numero di giorni. Controlla quale si adatta ai tuoi programmi."
+   ]
+  },
+  {
+   "h": "Dall'aeroporto",
+   "p": [
+    "ATM indica il treno Rodalies R2 Nord dal Terminal 2 a Barcelona Sants e a Passeig de Gràcia, con un servizio navetta gratuito tra i terminal. La metro L9 Sud serve entrambi i terminal e anche l'autobus 46 e l'Aerobús collegano l'aeroporto alla città."
+   ]
+  },
+  {
+   "h": "Un avviso sui biglietti",
+   "p": [
+    "TMB dice che la T-casual non è valida alle stazioni della metro Aeroport T1 e T2. La carta Hola Barcelona è valida lì e per gli altri è disponibile un Airport Ticket. Controlla prima di partire."
+   ]
+  },
+  {
+   "h": "Notte e sicurezza",
+   "p": [
+    "La metro funziona più a lungo nei fine settimana e ci sono servizi notturni, quindi controlla l'operatore per le tue date. Fai attenzione ai borseggiatori sulle linee affollate e intorno ai luoghi principali."
+   ]
+  }
+ ],
+ "choose": [
+  "Pianifica il percorso prima di uscire.",
+  "Controlla che il biglietto sia valido per le stazioni dell'aeroporto.",
+  "Tieni le borse chiuse e davanti a te.",
+  "Controlla gli avvisi su lavori e scioperi."
+ ],
+ "faqs": [
+  {
+   "q": "Mi serve un'auto a Barcellona?",
+   "a": "No. Parcheggio e traffico rendono l'auto più un problema che un aiuto per visitare la città."
+  },
+  {
+   "q": "Come arrivo a Montserrat senza un tour?",
+   "a": "Prendi la linea FGC R5 da Plaça Espanya e collegati alla ferrovia a cremagliera o alla funivia. Controlla gli orari aggiornati sui siti ufficiali."
+  }
+ ]
+}

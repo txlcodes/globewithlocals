@@ -83,6 +83,17 @@ const PARIS: Record<Lang, Record<string, string>> = {
     hubDesc: 'I tour di Parigi con più recensioni: Torre Eiffel, Louvre, crociere sulla Senna, Versailles, Montmartre e gastronomia, con prezzi aggiornati.' },
 };
 
-const BY_CITY: Partial<Record<City, Record<Lang, Record<string, string>>>> = { venice: VENICE, rome: ROME, milan: MILAN, naples: NAPLES, paris: PARIS };
+const BARCELONA: Record<Lang, Record<string, string>> = {
+  fr: { hubLink: 'Visites à Barcelone', hubTitle: 'Meilleures visites à Barcelone : Sagrada Família, parc Güell, Montserrat et tapas', hubH1: 'Les meilleures visites à Barcelone', guides: 'Guides de Barcelone',
+    hubDesc: 'Les visites de Barcelone les plus commentées : Sagrada Família, parc Güell, maisons de Gaudí, Montserrat, flamenco, tapas et voile, avec les prix à jour.' },
+  de: { hubLink: 'Touren in Barcelona', hubTitle: 'Die besten Touren in Barcelona: Sagrada Família, Park Güell, Montserrat und Tapas', hubH1: 'Die besten Touren in Barcelona', guides: 'Barcelona-Ratgeber',
+    hubDesc: 'Die meistbewerteten Touren in Barcelona: Sagrada Família, Park Güell, Gaudí-Häuser, Montserrat, Flamenco, Tapas und Segeln, mit aktuellen Preisen.' },
+  es: { hubLink: 'Tours en Barcelona', hubTitle: 'Los mejores tours en Barcelona: Sagrada Familia, Park Güell, Montserrat y tapas', hubH1: 'Los mejores tours en Barcelona', guides: 'Guías de Barcelona',
+    hubDesc: 'Los tours de Barcelona con más opiniones: Sagrada Familia, Park Güell, casas de Gaudí, Montserrat, flamenco, tapas y vela, con precios actualizados.' },
+  it: { hubLink: 'Tour a Barcellona', hubTitle: 'I migliori tour a Barcellona: Sagrada Família, Park Güell, Montserrat e tapas', hubH1: 'I migliori tour a Barcellona', guides: 'Guide di Barcellona',
+    hubDesc: 'I tour di Barcellona con più recensioni: Sagrada Família, Park Güell, case di Gaudí, Montserrat, flamenco, tapas e vela, con prezzi aggiornati.' },
+};
+
+const BY_CITY: Partial<Record<City, Record<Lang, Record<string, string>>>> = { venice: VENICE, rome: ROME, milan: MILAN, naples: NAPLES, paris: PARIS, barcelona: BARCELONA };
 
 export const ui = (l: Lang, city: City = 'florence'): Record<string, string> => ({ ...UI[l], ...BY_CITY[city]?.[l] });

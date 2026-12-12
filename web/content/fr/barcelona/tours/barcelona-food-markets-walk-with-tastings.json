@@ -1,0 +1,68 @@
+{
+ "slug": "barcelona-food-markets-walk-with-tastings",
+ "title": "Balade dans les marchés de Barcelone avec dégustations",
+ "shortDescription": "Balade guidée de deux heures dans les marchés de la Boqueria, de Santa Caterina et d'El Born, avec petites dégustations et histoires culinaires.",
+ "description": "Les marchés sont l'endroit où les habitudes alimentaires d'une ville se voient le mieux, et cette balade guidée vous fait traverser plusieurs des plus beaux de Barcelone. La visite dure environ deux heures et commence à la Boqueria, l'un des marchés alimentaires les plus connus au monde. Votre guide vous fait parcourir ses allées colorées, vous parle de la façon dont mangent les Catalans et organise deux petites dégustations, dont du touron et des olives, pour que vous goûtiez les saveurs locales tout en apprenant.\n\nVous flânez ensuite sur la Rambla, ancien site de marché désormais connu pour ses cafés en terrasse, ses étals de fleurs et une mosaïque inhabituelle de Joan Miró sous vos pieds. En entrant dans le quartier gothique, vous arrivez à Santa Caterina, le premier marché de Barcelone à avoir été couvert, reconnaissable à sa toiture ondulante multicolore et aux vestiges d'un monastère médiéval en dessous. Le groupe fait aussi un saut dans une boutique de caganers, où le guide explique l'une des coutumes de Noël les plus insolites de Catalogne.\n\nLa balade se termine à la basilique Santa Maria del Mar et à la halle du marché d'El Born, un bâtiment de fer saisissant qui protège aujourd'hui les vestiges fouillés d'un quartier médiéval. Une dégustation d'huile d'olive y est incluse.\n\nCette réservation comprend la balade dans les marchés avec les petites dégustations, mais pas la formule supérieure facultative qui termine la visite par charcuterie, fromage, pain à la tomate et vin avec un sommelier. Les produits que vous souhaitez acheter aux étals et les pourboires ne sont pas inclus : prévoyez donc un peu d'argent liquide pour les stands. Portez des chaussures confortables, et consultez votre e-mail de confirmation pour le point de rendez-vous et l'heure de début.",
+ "highlights": [
+  "Traversée de la célèbre halle de la Boqueria",
+  "Dégustation de touron et d'olives avec les explications du guide",
+  "Promenade sur la Rambla et mosaïque de Miró",
+  "Toit ondulant de Santa Caterina et ruines d'El Born",
+  "Dégustation d'huile d'olive à El Born"
+ ],
+ "itinerary": [
+  {
+   "title": "Marché de la Boqueria",
+   "description": "Promenade dans les allées du marché avec deux petites dégustations."
+  },
+  {
+   "title": "La Rambla",
+   "description": "Balade sur la promenade ombragée de cafés, d'étals de fleurs et d'une mosaïque de Joan Miró."
+  },
+  {
+   "title": "Marché de Santa Caterina",
+   "description": "Admirez la toiture ondulante colorée et les vestiges d'un monastère médiéval."
+  },
+  {
+   "title": "Boutique de caganers",
+   "description": "Découverte d'une coutume catalane insolite."
+  },
+  {
+   "title": "Santa Maria del Mar et marché d'El Born",
+   "description": "Visite de la basilique et de la halle construite au-dessus des ruines d'un ancien quartier, avec une dégustation d'huile d'olive."
+  }
+ ],
+ "inclusions": [
+  "Visite à pied des marchés",
+  "Guide expert",
+  "Deux petites dégustations à la Boqueria",
+  "Dégustation d'huile d'olive à El Born"
+ ],
+ "exclusions": [
+  "Tout produit que vous souhaitez acheter dans les marchés",
+  "Pourboires"
+ ],
+ "meetingPoint": "",
+ "faqs": [
+  {
+   "question": "Quelles dégustations sont incluses ?",
+   "answer": "Vous avez droit à deux petites dégustations à la Boqueria, comme du touron et des olives, et à une dégustation d'huile d'olive à El Born. La dégustation avec sommelier est une formule supérieure à part."
+  },
+  {
+   "question": "Combien de temps dure la visite ?",
+   "answer": "La visite à pied dure environ deux heures et passe par trois marchés, la Rambla et la basilique Santa Maria del Mar, avec des arrêts pour des dégustations et des histoires."
+  },
+  {
+   "question": "La formule supérieure avec nourriture et vin est-elle incluse ?",
+   "answer": "Non, cette formule ne comprend pas la version avec charcuterie, fromage, pain à la tomate et vin, proposée séparément comme dégustation de fin de visite."
+  },
+  {
+   "question": "Puis-je acheter de la nourriture dans les marchés ?",
+   "answer": "Oui, mais tout ce que vous achetez aux étals se règle séparément : prévoyez donc de l'argent liquide. Le guide peut vous indiquer les étals qui valent le détour."
+  },
+  {
+   "question": "Qu'est-ce qu'un caganer ?",
+   "answer": "Un caganer est une petite figurine issue d'une tradition de Noël catalane. Le groupe s'arrête dans une boutique qui en vend pour que le guide explique cette coutume insolite."
+  }
+ ]
+}

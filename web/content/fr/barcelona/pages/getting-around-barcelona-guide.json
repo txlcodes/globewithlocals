@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-barcelona-guide",
+ "title": "Se déplacer à Barcelone",
+ "seoTitle": "Se déplacer à Barcelone : métro, billets, liaisons avec l'aéroport et conseils de sécurité",
+ "description": "Comment se déplacer à Barcelone : le métro, les cartes T-casual et Hola Barcelona, le train de l'aéroport, le métro et l'Aerobús, les services de nuit et la sécurité.",
+ "intro": [
+  "Le centre de Barcelone se parcourt à pied, et le métro couvre ce que vos pieds ne peuvent pas faire. Des trains desservent aussi l'aéroport et Montserrat.",
+  "Les types de billets et les tarifs changent : vérifiez-les auprès des opérateurs de transport officiels."
+ ],
+ "sections": [
+  {
+   "h": "Billets et cartes",
+   "p": [
+    "TMB décrit la T-casual comme un titre de dix trajets pour une personne, tarifé par zones, qui peut être chargé sur une carte ou un téléphone. La Hola Barcelona Travel Card donne des trajets illimités pour un nombre de jours déterminé. Vérifiez laquelle convient à vos projets."
+   ]
+  },
+  {
+   "h": "Depuis l'aéroport",
+   "p": [
+    "L'ATM indique le train Rodalies R2 Nord depuis le terminal 2 vers Barcelona Sants et Passeig de Gràcia, avec une navette gratuite entre les terminaux. Le métro L9 Sud dessert les deux terminaux, et le bus 46 et l'Aerobús relient aussi l'aéroport à la ville."
+   ]
+  },
+  {
+   "h": "Un avertissement sur les billets",
+   "p": [
+    "TMB indique que la T-casual n'est pas valable aux stations de métro Aeroport T1 et T2. La carte Hola Barcelona y est valable, et un Airport Ticket est disponible pour les autres. Vérifiez avant de voyager."
+   ]
+  },
+  {
+   "h": "Nuits et sécurité",
+   "p": [
+    "Le métro circule plus tard le week-end et des services de nuit existent : vérifiez auprès de l'opérateur pour vos dates. Méfiez-vous des pickpockets sur les lignes très fréquentées et autour des grands sites."
+   ]
+  }
+ ],
+ "choose": [
+  "Planifiez l'itinéraire avant de partir.",
+  "Vérifiez que votre billet est valable pour les stations de l'aéroport.",
+  "Gardez vos sacs fermés et devant vous.",
+  "Consultez les avis de travaux et de grève."
+ ],
+ "faqs": [
+  {
+   "q": "Ai-je besoin d'une voiture à Barcelone ?",
+   "a": "Non. Le stationnement et la circulation font de la voiture plus un problème qu'une aide pour les visites."
+  },
+  {
+   "q": "Comment aller à Montserrat sans visite organisée ?",
+   "a": "Prenez la ligne FGC R5 depuis la plaça Espanya et prenez la correspondance pour le train à crémaillère ou le téléphérique. Consultez les horaires actuels sur les sites officiels."
+  }
+ ]
+}

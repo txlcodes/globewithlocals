@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-barcelona",
+ "title": "Dónde alojarse en Barcelona",
+ "seoTitle": "Dónde alojarse en Barcelona: mejores zonas para turismo, comida y transporte",
+ "description": "Dónde alojarse en Barcelona: el Barrio Gótico y el Born, el Eixample, Gràcia, la Barceloneta, el Poble Sec y cerca de la estación de Sants.",
+ "intro": [
+  "Cada barrio de Barcelona tiene un carácter distinto. Una buena base está cerca de una estación de metro y encaja con cómo te gusta pasar las tardes.",
+  "Consulta tú mismo los datos actuales de los hoteles, ya que no vendemos habitaciones."
+ ],
+ "sections": [
+  {
+   "h": "Barrio Gótico y el Born",
+   "p": [
+    "Céntrico y con ambiente, con el casco antiguo a tu puerta. Puede ser ruidoso por la noche, así que comprueba la calle exacta."
+   ]
+  },
+  {
+   "h": "Eixample",
+   "p": [
+    "Una cuadrícula de calles anchas con muchos edificios modernistas, tiendas y restaurantes. Bueno para los lugares de Gaudí y para las conexiones de transporte."
+   ]
+  },
+  {
+   "h": "Gràcia y la Barceloneta",
+   "p": [
+    "Gràcia tiene aire de pueblo, con plazas y cafés. La Barceloneta está junto a la playa y tiene mucha vida en verano."
+   ]
+  },
+  {
+   "h": "Poble Sec y cerca de Sants",
+   "p": [
+    "El Poble Sec es práctico para Montjuïc y los bares de tapas. Cerca de la estación de Sants tienes enlaces rápidos de tren y el tren al aeropuerto."
+   ]
+  }
+ ],
+ "choose": [
+  "Comprueba cuánto hay andando hasta la estación más cercana.",
+  "Pregunta si hay ascensor si llevas maletas pesadas.",
+  "Comprueba el aire acondicionado en verano.",
+  "Lee opiniones recientes."
+ ],
+ "faqs": [
+  {
+   "q": "¿Cuál es la mejor zona para una primera visita?",
+   "a": "El Eixample o el borde del Barrio Gótico te dejan cerca de muchos lugares de interés."
+  },
+  {
+   "q": "¿Debo alojarme fuera del centro para ahorrar?",
+   "a": "Puede funcionar si estás cerca de una estación de metro o de tren. Compara el tiempo de viaje con el ahorro."
+  }
+ ]
+}

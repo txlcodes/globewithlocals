@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-barcelona-guide",
+ "title": "Fortbewegung in Barcelona",
+ "seoTitle": "Fortbewegung in Barcelona: Metro, Tickets, Flughafenanbindung und Sicherheitstipps",
+ "description": "Wie Sie sich in Barcelona fortbewegen: die Metro, die Karten T-casual und Hola Barcelona, der Flughafenzug, Metro und Aerobús, Nachtverkehr und Sicherheit.",
+ "intro": [
+  "Das Zentrum Barcelonas ist zu Fuß erkundbar, und die Metro deckt ab, was Ihre Füße nicht schaffen. Züge erreichen auch den Flughafen und Montserrat.",
+  "Tickettypen und Fahrpreise ändern sich, prüfen Sie sie daher bei den offiziellen Verkehrsbetreibern."
+ ],
+ "sections": [
+  {
+   "h": "Tickets und Karten",
+   "p": [
+    "TMB beschreibt das T-casual als Ticket für zehn Fahrten für eine Person, nach Zonen bepreist, das auf eine Karte oder ein Handy geladen werden kann. Die Hola Barcelona Travel Card bietet unbegrenzte Fahrten für eine festgelegte Zahl von Tagen. Prüfen Sie, was zu Ihren Plänen passt."
+   ]
+  },
+  {
+   "h": "Vom Flughafen",
+   "p": [
+    "ATM nennt den Zug Rodalies R2 Nord von Terminal 2 nach Barcelona Sants und Passeig de Gràcia, mit einem kostenlosen Shuttlebus zwischen den Terminals. Die Metro L9 Sud bedient beide Terminals, und der Bus 46 und der Aerobús verbinden den Flughafen ebenfalls mit der Stadt."
+   ]
+  },
+  {
+   "h": "Ein Hinweis zu Tickets",
+   "p": [
+    "TMB gibt an, dass das T-casual an den Metrostationen Aeroport T1 und T2 nicht gültig ist. Die Hola-Barcelona-Karte ist dort gültig, und für andere gibt es ein Airport Ticket. Prüfen Sie dies vor der Reise."
+   ]
+  },
+  {
+   "h": "Nachts und Sicherheit",
+   "p": [
+    "Die Metro fährt am Wochenende länger, und es gibt Nachtverbindungen, prüfen Sie also beim Betreiber die Angaben für Ihre Daten. Achten Sie auf Taschendiebe in vollen Linien und an großen Sehenswürdigkeiten."
+   ]
+  }
+ ],
+ "choose": [
+  "Planen Sie die Route vor dem Aufbruch.",
+  "Prüfen Sie, ob Ihr Ticket an den Flughafenstationen gültig ist.",
+  "Halten Sie Taschen geschlossen und vor sich.",
+  "Prüfen Sie Hinweise zu Bauarbeiten und Streiks."
+ ],
+ "faqs": [
+  {
+   "q": "Brauche ich in Barcelona ein Auto?",
+   "a": "Nein. Parkplatzsuche und Verkehr machen ein Auto für Sightseeing eher zur Last als zur Hilfe."
+  },
+  {
+   "q": "Wie komme ich ohne Tour nach Montserrat?",
+   "a": "Nehmen Sie die FGC-Linie R5 ab Plaça Espanya und steigen Sie auf die Zahnradbahn oder die Seilbahn um. Prüfen Sie die aktuellen Fahrpläne bei den offiziellen Stellen."
+  }
+ ]
+}

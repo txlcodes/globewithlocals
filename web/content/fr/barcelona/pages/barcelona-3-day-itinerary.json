@@ -1,0 +1,52 @@
+{
+ "slug": "barcelona-3-day-itinerary",
+ "title": "Itinéraire de 3 jours à Barcelone",
+ "seoTitle": "Itinéraire de 3 jours à Barcelone : Gaudí, quartier gothique, Montjuïc et mer",
+ "description": "Un programme de trois jours à Barcelone : la Sagrada Família et le parc Güell, le quartier gothique et les tapas, Montjuïc, le front de mer et une soirée flamenco.",
+ "intro": [
+  "Trois jours offrent un premier aperçu satisfaisant de Barcelone. Ce programme regroupe les sites proches pour limiter les trajets.",
+  "Vérifiez les jours d'ouverture et les règles d'entrée à horaire fixe avant de fixer l'ordre."
+ ],
+ "sections": [
+  {
+   "h": "Jour 1 : Gaudí",
+   "p": [
+    "Commencez par la Sagrada Família avec un billet à horaire, puis rendez-vous à la Casa Batlló ou dans une autre maison du quadrillage de l'Eixample. L'après-midi, visitez le parc Güell."
+   ]
+  },
+  {
+   "h": "Jour 2 : vieille ville et tapas",
+   "p": [
+    "Promenez-vous dans le quartier gothique et El Born le matin, puis faites une visite de tapas. Terminez la journée avec un spectacle de flamenco."
+   ]
+  },
+  {
+   "h": "Jour 3 : Montjuïc et la mer",
+   "p": [
+    "Passez la matinée à Montjuïc, puis allez sur le front de mer. Terminez par une sortie en voilier au coucher du soleil."
+   ]
+  },
+  {
+   "h": "Si vous avez un quatrième jour",
+   "p": [
+    "Ajoutez Montserrat ou une journée à Gérone et sur la Costa Brava."
+   ]
+  }
+ ],
+ "choose": [
+  "Fixez d'abord les billets à horaire.",
+  "Regroupez les sites par quartier.",
+  "Laissez un repas non planifié.",
+  "Emportez des chaussures confortables."
+ ],
+ "faqs": [
+  {
+   "q": "Trois jours suffisent-ils pour Barcelone ?",
+   "a": "Assez pour les grands sites. Un quatrième ou cinquième jour permet de ralentir et d'ajouter une excursion."
+  },
+  {
+   "q": "Puis-je caser Montserrat en trois jours ?",
+   "a": "Oui, en lui consacrant une journée et en écourtant quelque chose en ville."
+  }
+ ]
+}

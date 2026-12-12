@@ -1,0 +1,52 @@
+{
+ "slug": "where-to-stay-in-barcelona",
+ "title": "Où loger à Barcelone",
+ "seoTitle": "Où loger à Barcelone : les meilleurs quartiers pour les visites, la gastronomie et les transports",
+ "description": "Où loger à Barcelone : quartier gothique et El Born, Eixample, Gràcia, Barceloneta, Poble-sec et près de la gare de Sants.",
+ "intro": [
+  "Chaque quartier de Barcelone a son atmosphère. Un bon point de chute est proche d'une station de métro et convient à votre façon de passer les soirées.",
+  "Vérifiez vous-même les informations actuelles des hôtels, car nous ne vendons pas de chambres."
+ ],
+ "sections": [
+  {
+   "h": "Quartier gothique et El Born",
+   "p": [
+    "Central et plein d'atmosphère, avec la vieille ville à votre porte. Il peut être bruyant la nuit : vérifiez donc la rue exacte."
+   ]
+  },
+  {
+   "h": "L'Eixample",
+   "p": [
+    "Un quadrillage de larges rues avec de nombreux édifices modernistes, des boutiques et des restaurants. Idéal pour les sites de Gaudí et pour les liaisons de transport."
+   ]
+  },
+  {
+   "h": "Gràcia et la Barceloneta",
+   "p": [
+    "Gràcia a un air de village, avec ses places et ses cafés. La Barceloneta est au bord de la plage, animée en été."
+   ]
+  },
+  {
+   "h": "Poble-sec et près de Sants",
+   "p": [
+    "Poble-sec est pratique pour Montjuïc et les bars à tapas. Près de la gare de Sants, vous profitez de liaisons ferroviaires rapides et du train de l'aéroport."
+   ]
+  }
+ ],
+ "choose": [
+  "Vérifiez la marche jusqu'à la station la plus proche.",
+  "Demandez s'il y a un ascenseur si vous avez des bagages lourds.",
+  "Vérifiez la climatisation en été.",
+  "Lisez les avis récents."
+ ],
+ "faqs": [
+  {
+   "q": "Quel est le meilleur quartier pour une première visite ?",
+   "a": "L'Eixample ou la lisière du quartier gothique vous placent près de nombreux sites."
+  },
+  {
+   "q": "Dois-je loger hors du centre pour économiser ?",
+   "a": "Cela peut fonctionner si vous êtes près d'une station de métro ou de train. Comparez le temps de trajet avec l'économie réalisée."
+  }
+ ]
+}

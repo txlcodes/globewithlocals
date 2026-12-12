@@ -1,0 +1,52 @@
+{
+ "slug": "getting-around-barcelona-guide",
+ "title": "Cómo moverse por Barcelona",
+ "seoTitle": "Cómo moverse por Barcelona: metro, billetes, conexiones con el aeropuerto y seguridad",
+ "description": "Cómo moverse por Barcelona: el metro, las tarjetas T-casual y Hola Barcelona, el tren al aeropuerto, el metro y el Aerobús, servicios nocturnos y seguridad.",
+ "intro": [
+  "El centro de Barcelona se puede recorrer a pie, y el metro cubre lo que tus pies no alcanzan. Los trenes también llegan al aeropuerto y a Montserrat.",
+  "Los tipos de billete y las tarifas cambian, así que compruébalos con los operadores oficiales de transporte."
+ ],
+ "sections": [
+  {
+   "h": "Billetes y tarjetas",
+   "p": [
+    "TMB describe la T-casual como un billete de diez viajes para una persona, con precio según las zonas, que se puede cargar en una tarjeta o en un móvil. La Hola Barcelona Travel Card da viajes ilimitados durante un número fijo de días. Comprueba cuál encaja con tus planes."
+   ]
+  },
+  {
+   "h": "Desde el aeropuerto",
+   "p": [
+    "ATM indica el tren R2 Nord de Rodalies desde la Terminal 2 hasta Barcelona Sants y paseo de Gracia, con un autobús lanzadera gratuito entre terminales. El metro L9 Sud da servicio a ambas terminales, y el autobús 46 y el Aerobús también conectan el aeropuerto con la ciudad."
+   ]
+  },
+  {
+   "h": "Una advertencia sobre los billetes",
+   "p": [
+    "TMB dice que la T-casual no es válida en las estaciones de metro Aeroport T1 y T2. La tarjeta Hola Barcelona sí es válida allí, y hay un Billete Aeropuerto disponible para el resto. Compruébalo antes de viajar."
+   ]
+  },
+  {
+   "h": "Noches y seguridad",
+   "p": [
+    "El metro funciona hasta más tarde los fines de semana y hay servicios nocturnos, así que consulta al operador para tus fechas. Ten cuidado con los carteristas en las líneas concurridas y alrededor de los lugares principales."
+   ]
+  }
+ ],
+ "choose": [
+  "Planifica la ruta antes de salir.",
+  "Comprueba que tu billete es válido para las estaciones del aeropuerto.",
+  "Lleva las bolsas cerradas y por delante.",
+  "Consulta los avisos de obras y huelgas."
+ ],
+ "faqs": [
+  {
+   "q": "¿Necesito coche en Barcelona?",
+   "a": "No. El aparcamiento y el tráfico hacen que un coche dé más problemas que ayuda para hacer turismo."
+  },
+  {
+   "q": "¿Cómo llego a Montserrat sin tour?",
+   "a": "Toma la línea R5 de FGC desde plaza de España y enlaza con el tren cremallera o el teleférico. Consulta los horarios actuales en las webs oficiales."
+  }
+ ]
+}
