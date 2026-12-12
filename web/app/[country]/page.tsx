@@ -54,11 +54,11 @@ const COUNTRY_META: Record<string, {
     ],
   },
   spain: {
-    title: 'Spain Tours & Experiences | Madrid, Barcelona, Seville, Valencia & Granada | GlobeWithLocals',
-    description: 'Book Spain tours and tickets in Madrid, Barcelona, Seville, Valencia and Granada: Sagrada Familia and Park Guell, the Alhambra, the Alcazar, flamenco nights, tapas walks and Andalusian day trips.',
+    title: 'Spain Tours & Experiences | Barcelona | GlobeWithLocals',
+    description: 'Book Barcelona tours and tickets: Sagrada Familia and Park Guell, Gaudi walks, tapas and food tours, flamenco shows, Montserrat and Girona day trips.',
     cities: [
       { name: 'Madrid', slug: 'madrid', image: PLACEHOLDER_IMG, tagline: 'The Prado, the Royal Palace and Toledo day trips' },
-      { name: 'Barcelona', slug: 'barcelona', image: PLACEHOLDER_IMG, tagline: 'Sagrada Familia, Park Guell and the Gothic Quarter' },
+      { name: 'Barcelona', slug: 'barcelona', image: 'https://images.globewithlocals.com/site/city-barcelona/1600.webp', tagline: 'Sagrada Familia, Park Guell and the Gothic Quarter' },
       { name: 'Seville', slug: 'seville', image: PLACEHOLDER_IMG, tagline: 'The Alcazar, flamenco and the cathedral' },
       { name: 'Valencia', slug: 'valencia', image: PLACEHOLDER_IMG, tagline: 'The old town, paella and the City of Arts and Sciences' },
       { name: 'Granada', slug: 'granada', image: PLACEHOLDER_IMG, tagline: 'The Alhambra, the Albaicin and the Sierra Nevada' },
@@ -165,7 +165,7 @@ const COUNTRY_META: Record<string, {
     title: 'France Tours & Experiences | Paris | GlobeWithLocals',
     description: 'Book Paris tours and tickets: Eiffel Tower and Louvre entry, Seine cruises, Versailles and Giverny day trips, Montmartre walks and food tours.',
     cities: [
-      { name: 'Paris', slug: 'paris', image: PLACEHOLDER_IMG, tagline: 'The Eiffel Tower, the Louvre and Versailles day trips' },
+      { name: 'Paris', slug: 'paris', image: 'https://images.globewithlocals.com/site/city-paris/1600.webp', tagline: 'The Eiffel Tower, the Louvre and Versailles day trips' },
       { name: 'Nice', slug: 'nice', image: PLACEHOLDER_IMG, tagline: 'The Promenade des Anglais, Monaco and Riviera day trips' },
       { name: 'Bordeaux', slug: 'bordeaux', image: PLACEHOLDER_IMG, tagline: 'Wine tastings, Saint-Emilion and the old port' },
       { name: 'Marseille', slug: 'marseille', image: PLACEHOLDER_IMG, tagline: 'The old port, Calanques boat trips and Cassis' },
@@ -219,9 +219,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const ogImage: string | undefined = undefined;
 
+  // A country with no launched city renders an empty list: keep it out of the index.
+  const live = await getLiveCitySlugs();
+  const isEmpty = live !== null && !meta.cities.some((ci) => live.has(`${c}/${ci.slug}`));
+
   return {
     title: meta.title,
     description: meta.description,
+    ...(isEmpty ? { robots: { index: false, follow: true } } : {}),
     alternates: {
       canonical: `https://www.globewithlocals.com/${c}`,
     },
