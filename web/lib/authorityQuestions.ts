@@ -387,9 +387,7 @@ export const QUESTION_PAGES: AuthorityPage[] = [
         "a": "Lunch gives daylight views and is usually cheaper. Dinner gives the lights."
       }
     ],
-    "terms": [
-      "dinner cruise"
-    ],
+    "terms": ["dinner cruise", "seine dinner", "dinner on the seine", "cruise with dinner", "dinner sail"],
     "related": [
       "best-seine-river-cruises-paris",
       "best-eiffel-tower-tours-paris",
