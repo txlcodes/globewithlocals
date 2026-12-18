@@ -26,11 +26,13 @@ import { MILAN_PAGES } from './authorityMilan';
 import { NAPLES_PAGES } from './authorityNaples';
 import { PARIS_PAGES } from './authorityParis';
 import { BARCELONA_PAGES } from './authorityBarcelona';
+import { QUESTION_PAGES } from './authorityQuestions';
 
 const R = { country: 'italy', city: 'rome' };
 
 export const AUTHORITY_PAGES: AuthorityPage[] = [
   ...GUIDE_PAGES,
+  ...QUESTION_PAGES,
   {
     ...R, slug: 'best-tours-in-rome', title: 'Best Tours in Rome', seoTitle: 'Best Tours in Rome: Top-Reviewed Guided Tours and Tickets',
     description: 'How to pick the best tours in Rome: what is worth booking, what to book ahead, and the most-reviewed guided tours, tickets and day trips from local operators.',
