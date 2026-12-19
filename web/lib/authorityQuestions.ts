@@ -85,6 +85,14 @@ export const QUESTION_PAGES: AuthorityPage[] = [
       {
         "q": "Is a private guide worth the extra cost?",
         "a": "It can be for families or travellers with limited mobility, because the pace and route adapt to you. Couples on a budget are usually fine in a small group."
+      },
+      {
+        "q": "What if my plans change?",
+        "a": "Cancellation terms differ between tours, and timed tickets are often less flexible than walking tours. Read the policy on the tour page before paying, and message us if anything is unclear."
+      },
+      {
+        "q": "Is an audio guide a good compromise?",
+        "a": "For many independent travellers it is. You keep your own pace and still learn what each area was used for, although you cannot ask follow-up questions."
       }
     ],
     "terms": [
@@ -180,6 +188,18 @@ export const QUESTION_PAGES: AuthorityPage[] = [
       {
         "q": "Do I still see the upper levels?",
         "a": "Most tours with special access also include time on the standard levels, but this varies. The tour page lists the areas covered."
+      },
+      {
+        "q": "What happens if access is closed on the day?",
+        "a": "Weather or conservation work can close areas at short notice. Ask the operator what alternative or refund applies before you book, so there is no surprise at the meeting point."
+      },
+      {
+        "q": "Which gives better photographs?",
+        "a": "The arena floor usually does, because you have open views of the whole interior. The underground is darker and narrower, with more interest in the details than in wide views."
+      },
+      {
+        "q": "How far ahead should I book?",
+        "a": "As soon as your dates are fixed. Special access is limited, and popular time slots are usually the first to be taken in spring and summer."
       }
     ],
     "terms": [
@@ -276,6 +296,14 @@ export const QUESTION_PAGES: AuthorityPage[] = [
       {
         "q": "Is early entry worth paying for?",
         "a": "If crowds bother you, often yes. The galleries are noticeably easier to walk before general entry, though they are never empty for long."
+      },
+      {
+        "q": "Is the Vatican suitable for wheelchair users?",
+        "a": "The museums have accessible routes, but they can differ from the standard tour route. Tell the operator in advance and check the official museum guidance before you book."
+      },
+      {
+        "q": "Can I leave the group early?",
+        "a": "Yes, though you may not be able to return to areas you have left, because much of the route runs in one direction. Tell your guide before you go."
       }
     ],
     "terms": [
@@ -372,6 +400,14 @@ export const QUESTION_PAGES: AuthorityPage[] = [
       {
         "q": "Does a ticket include the David?",
         "a": "No. Michelangelo's David is in the Accademia Gallery, which needs its own entry unless a combined tour states that it is included."
+      },
+      {
+        "q": "Can I take photographs?",
+        "a": "Photography without flash is generally allowed for personal use, while tripods and selfie sticks are not. Temporary exhibitions can have their own rules, so follow the signs."
+      },
+      {
+        "q": "Is there a café inside?",
+        "a": "There has been a café on the terrace near the end of the route, but facilities can close for works. Eat beforehand if you have an early slot."
       }
     ],
     "terms": [
@@ -466,6 +502,10 @@ export const QUESTION_PAGES: AuthorityPage[] = [
       {
         "q": "Is the church included?",
         "a": "The church has its own entrance and can be visited separately. A tour may include a stop there, which will be stated in the itinerary."
+      },
+      {
+        "q": "Do children need a ticket?",
+        "a": "Yes, every visitor needs a place in the timed group, including children, even when the price is reduced or free. Add them to the booking from the start."
       }
     ],
     "terms": [
@@ -560,6 +600,14 @@ export const QUESTION_PAGES: AuthorityPage[] = [
       {
         "q": "Should I book a small group?",
         "a": "A small group helps on both trips, since smaller vehicles and boats move more easily and give you a little more time at each stop."
+      },
+      {
+        "q": "What happens if the boat is cancelled?",
+        "a": "Operators usually offer another date, a changed route or a refund, depending on their terms. Check this before booking, especially outside the summer months."
+      },
+      {
+        "q": "Can I swim on these trips?",
+        "a": "Only if the tour includes a swimming stop or enough free time at a beach. Read the itinerary and bring a towel if swimming is listed."
       }
     ],
     "terms": [
@@ -656,6 +704,14 @@ export const QUESTION_PAGES: AuthorityPage[] = [
       {
         "q": "How early should I arrive?",
         "a": "Aim to reach the pier at the boarding time printed on your ticket. Boats leave on schedule and late guests generally cannot join."
+      },
+      {
+        "q": "Can I cancel if my plans change?",
+        "a": "Terms vary by operator and package, and some special dates such as holidays are stricter. Read the cancellation policy on the tour page before you pay."
+      },
+      {
+        "q": "Is it a good choice for a proposal?",
+        "a": "It can be, especially with a window table on a later departure. Ask the operator in advance what can be arranged, since extras and table choice are not guaranteed unless confirmed."
       }
     ],
     "terms": [
@@ -759,6 +815,18 @@ export const QUESTION_PAGES: AuthorityPage[] = [
       {
         "q": "Are the gardens free?",
         "a": "Entry rules for the gardens change on days with fountain or music shows. Check the official site for your date before you go."
+      },
+      {
+        "q": "What happens in bad weather?",
+        "a": "The palace visit is unaffected for the most part, but the gardens and the Trianon walk are much less pleasant in rain. If the forecast is poor, a half day focused on the interior is often the better plan."
+      },
+      {
+        "q": "Where can I eat?",
+        "a": "There are cafés and restaurants in the estate and many more in the town near the palace. In busy months queues at lunch can be long, so eat early or bring a snack where permitted."
+      },
+      {
+        "q": "Can I visit Versailles and do something else the same day?",
+        "a": "Yes, if you take a morning visit. Keep the afternoon plan flexible, such as a neighbourhood walk or an evening cruise, in case queues or trains run late."
       }
     ],
     "terms": [
@@ -854,6 +922,18 @@ export const QUESTION_PAGES: AuthorityPage[] = [
       {
         "q": "Is the view worth it?",
         "a": "The view is pleasant and the close look at the spires is the real reward. There are higher viewpoints in Barcelona if city views are your main aim."
+      },
+      {
+        "q": "What should I do if towers are closed?",
+        "a": "Closures for weather or maintenance can happen. Check the terms of your ticket for how a partial refund is handled, and keep the basilica visit as planned."
+      },
+      {
+        "q": "Can I take photographs inside?",
+        "a": "Personal photography is generally allowed in the basilica without tripods or professional equipment. Be considerate, particularly during services, and follow staff instructions."
+      },
+      {
+        "q": "Is the basilica open during religious services?",
+        "a": "Visiting can be restricted at certain times, including for Mass and special celebrations. Check the official calendar when choosing your date."
       }
     ],
     "terms": [
@@ -953,6 +1033,18 @@ export const QUESTION_PAGES: AuthorityPage[] = [
       {
         "q": "Should I book basilica entry?",
         "a": "Entry arrangements and choir times are managed by the abbey and can require booking. Check the official website or the inclusions of your tour."
+      },
+      {
+        "q": "What should I bring?",
+        "a": "Bring comfortable walking shoes, water, a light jacket and sun protection. Food on the mountain is limited and can be busy at lunchtime, so a snack is useful."
+      },
+      {
+        "q": "Can I combine it with a winery?",
+        "a": "Some tours add a winery or cellar visit on the return, which makes a fuller day. Check that the tasting is listed in the inclusions, and remember there are age rules for alcohol."
+      },
+      {
+        "q": "Is it worth going in winter?",
+        "a": "Yes on a clear day, when the views can be excellent and crowds are thinner. Some funiculars or paths may have reduced service, so check before setting off."
       }
     ],
     "terms": [
